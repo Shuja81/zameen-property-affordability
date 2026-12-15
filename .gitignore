@@ -1,0 +1,21 @@
+# Raw downloads (large; re-download per README)
+raw/
+*.zip
+*.rar
+Property.csv.zip
+# Big generated table: regenerate with pipeline/clean_zameen.py
+data/clean/zameen_clean.csv
+# Tableau extracts / temp
+*.hyper
+*.tmp
+~$*
+__pycache__/
+
+# course paperwork and local-only files
+Lab 14 Manual.pdf
+Zameen Project Plan*.docx
+*.docx
+Property.csv.zip
+dashboards/base.twb
+dashboards/~*.twbr
+docs/figures/

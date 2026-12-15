@@ -1,0 +1,14 @@
+step,rule,rows_before,rows_after
+1a load 2019,sep=';' (Kaggle preview misreads it),191393,191393
+1b load 2022,"details table, comma separated",29078,29078
+2 scope 2019,houses in Lahore/Karachi/Islamabad/Peshawar only (2022 is houses only),191393,95962
+3 merge years,"union on matching columns + snapshot_year; dates parsed (2019 MM-DD-YYYY, 2022 M/D/YYYY)",125040,125040
+4 join nearby places,count schools/hospitals/parks/restaurants per property (2022 only),125040,125040
+5a duplicate IDs,same property_id within a snapshot (a listing live in both years is kept),125040,125040
+5b duplicate listings,same coords+price+area+beds+agent(+description 2022): same ad posted twice,125040,104548
+6 area to marla,1 kanal=20 marla; 25 sq yd=1 marla (225 sq ft marla); drop unparsable/zero,104548,104538
+7 invalid price,drop price <= 0 (numeric price column used),104538,104538
+8 missing values,blank agency -> 'Individual seller'; 0 bedrooms/baths -> null; broken amenities column dropped,104538,104538
+9 derived fields,"price/marla, size band, date parts, 272.25 sq ft sensitivity, keyword flags",104538,104538
+10 outlier flag,"IQR x1.5 on price/marla per city, purpose, size band, year (flagged, kept)",104538,104538
+11 CPI adjust,SKIPPED: data/external/cpi.csv not present yet,104538,104538
