@@ -1,0 +1,1871 @@
+year,month,city,item,price_per_unit,monthly_qty,cost
+2018,10,Islamabad,wheat flour,39.25,40,1570.0
+2018,10,Lahore,wheat flour,39.25,40,1570.0
+2018,10,Islamabad,rice,96.88,8,775.04
+2018,10,Lahore,rice,74.82,8,598.56
+2018,10,Islamabad,chicken,148.81,6,892.86
+2018,10,Lahore,chicken,138.0,6,828.0
+2018,10,Islamabad,milk,102.5,30,3075.0
+2018,10,Lahore,milk,77.21,30,2316.2999999999997
+2018,10,Islamabad,eggs,117.81,4,471.24
+2018,10,Lahore,eggs,112.0,4,448.0
+2018,10,Islamabad,pulse masoor,131.25,2,262.5
+2018,10,Lahore,pulse masoor,133.93,2,267.86
+2018,10,Islamabad,pulse gram,136.25,2,272.5
+2018,10,Lahore,pulse gram,118.93,2,237.86
+2018,10,Islamabad,potatoes,45.0,6,270.0
+2018,10,Lahore,potatoes,28.93,6,173.57999999999998
+2018,10,Islamabad,onions,48.75,5,243.75
+2018,10,Lahore,onions,28.93,5,144.65
+2018,10,Islamabad,tomatoes,93.75,4,375.0
+2018,10,Lahore,tomatoes,76.43,4,305.72
+2018,10,Islamabad,sugar,60.5,6,363.0
+2018,10,Lahore,sugar,56.64,6,339.84000000000003
+2018,10,Karachi,wheat flour,44.23,40,1769.1999999999998
+2018,10,Peshawar,wheat flour,39.92,40,1596.8000000000002
+2018,10,Karachi,rice,83.37,8,666.96
+2018,10,Peshawar,rice,82.5,8,660.0
+2018,10,Karachi,chicken,187.5,6,1125.0
+2018,10,Peshawar,chicken,147.0,6,882.0
+2018,10,Karachi,milk,94.19,30,2825.7
+2018,10,Peshawar,milk,91.67,30,2750.1
+2018,10,Karachi,eggs,118.85,4,475.4
+2018,10,Peshawar,eggs,113.33,4,453.32
+2018,10,Karachi,pulse masoor,99.81,2,199.62
+2018,10,Peshawar,pulse masoor,90.0,2,180.0
+2018,10,Karachi,pulse gram,120.38,2,240.76
+2018,10,Peshawar,pulse gram,118.33,2,236.66
+2018,10,Karachi,potatoes,26.35,6,158.10000000000002
+2018,10,Peshawar,potatoes,32.5,6,195.0
+2018,10,Karachi,onions,33.65,5,168.25
+2018,10,Peshawar,onions,40.0,5,200.0
+2018,10,Karachi,tomatoes,51.35,4,205.4
+2018,10,Peshawar,tomatoes,59.17,4,236.68
+2018,10,Karachi,sugar,54.9,6,329.4
+2018,10,Peshawar,sugar,54.5,6,327.0
+2018,11,Islamabad,wheat flour,39.25,40,1570.0
+2018,11,Lahore,wheat flour,39.25,40,1570.0
+2018,11,Islamabad,rice,96.88,8,775.04
+2018,11,Lahore,rice,74.82,8,598.56
+2018,11,Islamabad,chicken,190.88,6,1145.28
+2018,11,Lahore,chicken,178.0,6,1068.0
+2018,11,Islamabad,milk,102.5,30,3075.0
+2018,11,Lahore,milk,77.21,30,2316.2999999999997
+2018,11,Islamabad,eggs,123.5,4,494.0
+2018,11,Lahore,eggs,118.0,4,472.0
+2018,11,Islamabad,pulse masoor,131.25,2,262.5
+2018,11,Lahore,pulse masoor,133.93,2,267.86
+2018,11,Islamabad,pulse gram,133.75,2,267.5
+2018,11,Lahore,pulse gram,118.93,2,237.86
+2018,11,Islamabad,potatoes,50.63,6,303.78000000000003
+2018,11,Lahore,potatoes,43.21,6,259.26
+2018,11,Islamabad,onions,43.75,5,218.75
+2018,11,Lahore,onions,38.04,5,190.2
+2018,11,Islamabad,tomatoes,49.38,4,197.52
+2018,11,Lahore,tomatoes,51.43,4,205.72
+2018,11,Islamabad,sugar,60.5,6,363.0
+2018,11,Lahore,sugar,55.64,6,333.84000000000003
+2018,11,Karachi,wheat flour,44.33,40,1773.1999999999998
+2018,11,Peshawar,wheat flour,39.92,40,1596.8000000000002
+2018,11,Karachi,rice,85.38,8,683.04
+2018,11,Peshawar,rice,82.5,8,660.0
+2018,11,Karachi,chicken,200.0,6,1200.0
+2018,11,Peshawar,chicken,195.0,6,1170.0
+2018,11,Karachi,milk,94.19,30,2825.7
+2018,11,Peshawar,milk,91.67,30,2750.1
+2018,11,Karachi,eggs,129.81,4,519.24
+2018,11,Peshawar,eggs,123.33,4,493.32
+2018,11,Karachi,pulse masoor,106.35,2,212.7
+2018,11,Peshawar,pulse masoor,88.33,2,176.66
+2018,11,Karachi,pulse gram,123.27,2,246.54
+2018,11,Peshawar,pulse gram,119.17,2,238.34
+2018,11,Karachi,potatoes,28.37,6,170.22
+2018,11,Peshawar,potatoes,30.83,6,184.98
+2018,11,Karachi,onions,29.33,5,146.64999999999998
+2018,11,Peshawar,onions,40.0,5,200.0
+2018,11,Karachi,tomatoes,26.15,4,104.6
+2018,11,Peshawar,tomatoes,40.0,4,160.0
+2018,11,Karachi,sugar,55.08,6,330.48
+2018,11,Peshawar,sugar,55.17,6,331.02
+2018,12,Islamabad,wheat flour,39.25,40,1570.0
+2018,12,Lahore,wheat flour,39.25,40,1570.0
+2018,12,Islamabad,rice,96.88,8,775.04
+2018,12,Lahore,rice,74.82,8,598.56
+2018,12,Islamabad,chicken,166.94,6,1001.64
+2018,12,Lahore,chicken,153.0,6,918.0
+2018,12,Islamabad,milk,102.5,30,3075.0
+2018,12,Lahore,milk,77.21,30,2316.2999999999997
+2018,12,Islamabad,eggs,113.38,4,453.52
+2018,12,Lahore,eggs,104.0,4,416.0
+2018,12,Islamabad,pulse masoor,131.25,2,262.5
+2018,12,Lahore,pulse masoor,133.93,2,267.86
+2018,12,Islamabad,pulse gram,138.13,2,276.26
+2018,12,Lahore,pulse gram,118.93,2,237.86
+2018,12,Islamabad,potatoes,41.25,6,247.5
+2018,12,Lahore,potatoes,21.79,6,130.74
+2018,12,Islamabad,onions,41.88,5,209.4
+2018,12,Lahore,onions,23.75,5,118.75
+2018,12,Islamabad,tomatoes,46.25,4,185.0
+2018,12,Lahore,tomatoes,30.71,4,122.84
+2018,12,Islamabad,sugar,61.0,6,366.0
+2018,12,Lahore,sugar,55.64,6,333.84000000000003
+2018,12,Karachi,wheat flour,44.73,40,1789.1999999999998
+2018,12,Peshawar,wheat flour,39.58,40,1583.1999999999998
+2018,12,Karachi,rice,85.38,8,683.04
+2018,12,Peshawar,rice,82.5,8,660.0
+2018,12,Karachi,chicken,174.42,6,1046.52
+2018,12,Peshawar,chicken,161.0,6,966.0
+2018,12,Karachi,milk,94.19,30,2825.7
+2018,12,Peshawar,milk,91.67,30,2750.1
+2018,12,Karachi,eggs,118.13,4,472.52
+2018,12,Peshawar,eggs,120.0,4,480.0
+2018,12,Karachi,pulse masoor,108.08,2,216.16
+2018,12,Peshawar,pulse masoor,93.33,2,186.66
+2018,12,Karachi,pulse gram,127.88,2,255.76
+2018,12,Peshawar,pulse gram,124.17,2,248.34
+2018,12,Karachi,potatoes,27.6,6,165.60000000000002
+2018,12,Peshawar,potatoes,30.0,6,180.0
+2018,12,Karachi,onions,26.73,5,133.65
+2018,12,Peshawar,onions,33.33,5,166.64999999999998
+2018,12,Karachi,tomatoes,25.96,4,103.84
+2018,12,Peshawar,tomatoes,31.67,4,126.68
+2018,12,Karachi,sugar,55.19,6,331.14
+2018,12,Peshawar,sugar,57.33,6,343.98
+2019,1,Islamabad,wheat flour,39.38,40,1575.2
+2019,1,Lahore,wheat flour,39.25,40,1570.0
+2019,1,Islamabad,rice,96.88,8,775.04
+2019,1,Lahore,rice,74.82,8,598.56
+2019,1,Islamabad,chicken,127.81,6,766.86
+2019,1,Lahore,chicken,129.0,6,774.0
+2019,1,Islamabad,milk,102.5,30,3075.0
+2019,1,Lahore,milk,78.0,30,2340.0
+2019,1,Islamabad,eggs,114.69,4,458.76
+2019,1,Lahore,eggs,108.0,4,432.0
+2019,1,Islamabad,pulse masoor,138.75,2,277.5
+2019,1,Lahore,pulse masoor,133.93,2,267.86
+2019,1,Islamabad,pulse gram,145.0,2,290.0
+2019,1,Lahore,pulse gram,120.71,2,241.42
+2019,1,Islamabad,potatoes,35.0,6,210.0
+2019,1,Lahore,potatoes,21.61,6,129.66
+2019,1,Islamabad,onions,41.25,5,206.25
+2019,1,Lahore,onions,29.11,5,145.55
+2019,1,Islamabad,tomatoes,61.25,4,245.0
+2019,1,Lahore,tomatoes,53.93,4,215.72
+2019,1,Islamabad,sugar,64.75,6,388.5
+2019,1,Lahore,sugar,58.29,6,349.74
+2019,1,Karachi,wheat flour,45.18,40,1807.2
+2019,1,Peshawar,wheat flour,39.08,40,1563.1999999999998
+2019,1,Karachi,rice,85.58,8,684.64
+2019,1,Peshawar,rice,84.17,8,673.36
+2019,1,Karachi,chicken,145.88,6,875.28
+2019,1,Peshawar,chicken,128.0,6,768.0
+2019,1,Karachi,milk,94.19,30,2825.7
+2019,1,Peshawar,milk,95.0,30,2850.0
+2019,1,Karachi,eggs,119.23,4,476.92
+2019,1,Peshawar,eggs,118.33,4,473.32
+2019,1,Karachi,pulse masoor,113.46,2,226.92
+2019,1,Peshawar,pulse masoor,98.33,2,196.66
+2019,1,Karachi,pulse gram,131.73,2,263.46
+2019,1,Peshawar,pulse gram,128.33,2,256.66
+2019,1,Karachi,potatoes,25.19,6,151.14000000000001
+2019,1,Peshawar,potatoes,27.5,6,165.0
+2019,1,Karachi,onions,25.29,5,126.44999999999999
+2019,1,Peshawar,onions,33.33,5,166.64999999999998
+2019,1,Karachi,tomatoes,41.54,4,166.16
+2019,1,Peshawar,tomatoes,48.33,4,193.32
+2019,1,Karachi,sugar,59.08,6,354.48
+2019,1,Peshawar,sugar,60.0,6,360.0
+2019,2,Islamabad,wheat flour,39.38,40,1575.2
+2019,2,Lahore,wheat flour,39.25,40,1570.0
+2019,2,Islamabad,rice,96.88,8,775.04
+2019,2,Lahore,rice,74.82,8,598.56
+2019,2,Islamabad,chicken,147.56,6,885.36
+2019,2,Lahore,chicken,146.0,6,876.0
+2019,2,Islamabad,milk,102.5,30,3075.0
+2019,2,Lahore,milk,78.0,30,2340.0
+2019,2,Islamabad,eggs,113.19,4,452.76
+2019,2,Lahore,eggs,105.0,4,420.0
+2019,2,Islamabad,pulse masoor,135.63,2,271.26
+2019,2,Lahore,pulse masoor,133.93,2,267.86
+2019,2,Islamabad,pulse gram,141.25,2,282.5
+2019,2,Lahore,pulse gram,120.71,2,241.42
+2019,2,Islamabad,potatoes,33.75,6,202.5
+2019,2,Lahore,potatoes,17.86,6,107.16
+2019,2,Islamabad,onions,42.5,5,212.5
+2019,2,Lahore,onions,28.21,5,141.05
+2019,2,Islamabad,tomatoes,147.5,4,590.0
+2019,2,Lahore,tomatoes,136.43,4,545.72
+2019,2,Islamabad,sugar,64.63,6,387.78
+2019,2,Lahore,sugar,60.29,6,361.74
+2019,2,Karachi,wheat flour,45.11,40,1804.4
+2019,2,Peshawar,wheat flour,39.08,40,1563.1999999999998
+2019,2,Karachi,rice,85.58,8,684.64
+2019,2,Peshawar,rice,84.17,8,673.36
+2019,2,Karachi,chicken,153.54,6,921.24
+2019,2,Peshawar,chicken,156.0,6,936.0
+2019,2,Karachi,milk,94.19,30,2825.7
+2019,2,Peshawar,milk,95.0,30,2850.0
+2019,2,Karachi,eggs,116.92,4,467.68
+2019,2,Peshawar,eggs,115.0,4,460.0
+2019,2,Karachi,pulse masoor,110.58,2,221.16
+2019,2,Peshawar,pulse masoor,91.67,2,183.34
+2019,2,Karachi,pulse gram,134.23,2,268.46
+2019,2,Peshawar,pulse gram,128.33,2,256.66
+2019,2,Karachi,potatoes,23.56,6,141.35999999999999
+2019,2,Peshawar,potatoes,27.5,6,165.0
+2019,2,Karachi,onions,25.29,5,126.44999999999999
+2019,2,Peshawar,onions,33.33,5,166.64999999999998
+2019,2,Karachi,tomatoes,115.0,4,460.0
+2019,2,Peshawar,tomatoes,113.33,4,453.32
+2019,2,Karachi,sugar,59.94,6,359.64
+2019,2,Peshawar,sugar,60.0,6,360.0
+2019,3,Islamabad,wheat flour,39.38,40,1575.2
+2019,3,Lahore,wheat flour,39.25,40,1570.0
+2019,3,Islamabad,rice,96.88,8,775.04
+2019,3,Lahore,rice,74.82,8,598.56
+2019,3,Islamabad,chicken,170.94,6,1025.6399999999999
+2019,3,Lahore,chicken,164.0,6,984.0
+2019,3,Islamabad,milk,102.5,30,3075.0
+2019,3,Lahore,milk,78.0,30,2340.0
+2019,3,Islamabad,eggs,95.63,4,382.52
+2019,3,Lahore,eggs,89.0,4,356.0
+2019,3,Islamabad,pulse masoor,133.75,2,267.5
+2019,3,Lahore,pulse masoor,133.93,2,267.86
+2019,3,Islamabad,pulse gram,143.13,2,286.26
+2019,3,Lahore,pulse gram,120.71,2,241.42
+2019,3,Islamabad,potatoes,33.75,6,202.5
+2019,3,Lahore,potatoes,19.11,6,114.66
+2019,3,Islamabad,onions,53.75,5,268.75
+2019,3,Lahore,onions,33.57,5,167.85
+2019,3,Islamabad,tomatoes,109.38,4,437.52
+2019,3,Lahore,tomatoes,97.86,4,391.44
+2019,3,Islamabad,sugar,65.0,6,390.0
+2019,3,Lahore,sugar,62.29,6,373.74
+2019,3,Karachi,wheat flour,45.02,40,1800.8000000000002
+2019,3,Peshawar,wheat flour,39.08,40,1563.1999999999998
+2019,3,Karachi,rice,85.77,8,686.16
+2019,3,Peshawar,rice,84.17,8,673.36
+2019,3,Karachi,chicken,198.21,6,1189.26
+2019,3,Peshawar,chicken,170.0,6,1020.0
+2019,3,Karachi,milk,94.19,30,2825.7
+2019,3,Peshawar,milk,95.0,30,2850.0
+2019,3,Karachi,eggs,99.08,4,396.32
+2019,3,Peshawar,eggs,101.67,4,406.68
+2019,3,Karachi,pulse masoor,104.04,2,208.08
+2019,3,Peshawar,pulse masoor,95.0,2,190.0
+2019,3,Karachi,pulse gram,129.42,2,258.84
+2019,3,Peshawar,pulse gram,128.33,2,256.66
+2019,3,Karachi,potatoes,23.17,6,139.02
+2019,3,Peshawar,potatoes,25.83,6,154.98
+2019,3,Karachi,onions,33.46,5,167.3
+2019,3,Peshawar,onions,45.42,5,227.10000000000002
+2019,3,Karachi,tomatoes,79.23,4,316.92
+2019,3,Peshawar,tomatoes,83.33,4,333.32
+2019,3,Karachi,sugar,62.29,6,373.74
+2019,3,Peshawar,sugar,62.0,6,372.0
+2019,4,Islamabad,wheat flour,39.38,40,1575.2
+2019,4,Lahore,wheat flour,39.25,40,1570.0
+2019,4,Islamabad,rice,96.88,8,775.04
+2019,4,Lahore,rice,74.82,8,598.56
+2019,4,Islamabad,chicken,194.69,6,1168.1399999999999
+2019,4,Lahore,chicken,183.0,6,1098.0
+2019,4,Islamabad,milk,102.5,30,3075.0
+2019,4,Lahore,milk,78.0,30,2340.0
+2019,4,Islamabad,eggs,86.56,4,346.24
+2019,4,Lahore,eggs,77.64,4,310.56
+2019,4,Islamabad,pulse masoor,133.75,2,267.5
+2019,4,Lahore,pulse masoor,133.93,2,267.86
+2019,4,Islamabad,pulse gram,143.13,2,286.26
+2019,4,Lahore,pulse gram,120.71,2,241.42
+2019,4,Islamabad,potatoes,33.75,6,202.5
+2019,4,Lahore,potatoes,16.96,6,101.76
+2019,4,Islamabad,onions,75.63,5,378.15
+2019,4,Lahore,onions,53.21,5,266.05
+2019,4,Islamabad,tomatoes,80.0,4,320.0
+2019,4,Lahore,tomatoes,67.14,4,268.56
+2019,4,Islamabad,sugar,71.0,6,426.0
+2019,4,Lahore,sugar,65.14,6,390.84000000000003
+2019,4,Karachi,wheat flour,42.43,40,1697.2
+2019,4,Peshawar,wheat flour,39.08,40,1563.1999999999998
+2019,4,Karachi,rice,85.77,8,686.16
+2019,4,Peshawar,rice,84.17,8,673.36
+2019,4,Karachi,chicken,220.62,6,1323.72
+2019,4,Peshawar,chicken,197.0,6,1182.0
+2019,4,Karachi,milk,94.85,30,2845.5
+2019,4,Peshawar,milk,95.0,30,2850.0
+2019,4,Karachi,eggs,80.58,4,322.32
+2019,4,Peshawar,eggs,90.0,4,360.0
+2019,4,Karachi,pulse masoor,106.92,2,213.84
+2019,4,Peshawar,pulse masoor,95.0,2,190.0
+2019,4,Karachi,pulse gram,128.46,2,256.92
+2019,4,Peshawar,pulse gram,128.33,2,256.66
+2019,4,Karachi,potatoes,26.15,6,156.89999999999998
+2019,4,Peshawar,potatoes,27.5,6,165.0
+2019,4,Karachi,onions,53.08,5,265.4
+2019,4,Peshawar,onions,55.83,5,279.15
+2019,4,Karachi,tomatoes,53.85,4,215.4
+2019,4,Peshawar,tomatoes,83.33,4,333.32
+2019,4,Karachi,sugar,65.6,6,393.59999999999997
+2019,4,Peshawar,sugar,66.67,6,400.02
+2019,5,Islamabad,wheat flour,41.25,40,1650.0
+2019,5,Lahore,wheat flour,40.0,40,1600.0
+2019,5,Islamabad,rice,96.88,8,775.04
+2019,5,Lahore,rice,74.82,8,598.56
+2019,5,Islamabad,chicken,170.94,6,1025.6399999999999
+2019,5,Lahore,chicken,160.0,6,960.0
+2019,5,Islamabad,milk,102.5,30,3075.0
+2019,5,Lahore,milk,78.0,30,2340.0
+2019,5,Islamabad,eggs,82.31,4,329.24
+2019,5,Lahore,eggs,76.0,4,304.0
+2019,5,Islamabad,pulse masoor,133.75,2,267.5
+2019,5,Lahore,pulse masoor,133.93,2,267.86
+2019,5,Islamabad,pulse gram,143.13,2,286.26
+2019,5,Lahore,pulse gram,120.71,2,241.42
+2019,5,Islamabad,potatoes,40.94,6,245.64
+2019,5,Lahore,potatoes,27.86,6,167.16
+2019,5,Islamabad,onions,66.25,5,331.25
+2019,5,Lahore,onions,48.21,5,241.05
+2019,5,Islamabad,tomatoes,57.5,4,230.0
+2019,5,Lahore,tomatoes,35.71,4,142.84
+2019,5,Islamabad,sugar,72.31,6,433.86
+2019,5,Lahore,sugar,68.29,6,409.74
+2019,5,Karachi,wheat flour,44.39,40,1775.6
+2019,5,Peshawar,wheat flour,41.5,40,1660.0
+2019,5,Karachi,rice,85.77,8,686.16
+2019,5,Peshawar,rice,84.17,8,673.36
+2019,5,Karachi,chicken,207.21,6,1243.26
+2019,5,Peshawar,chicken,178.0,6,1068.0
+2019,5,Karachi,milk,94.88,30,2846.3999999999996
+2019,5,Peshawar,milk,98.33,30,2949.9
+2019,5,Karachi,eggs,80.96,4,323.84
+2019,5,Peshawar,eggs,85.83,4,343.32
+2019,5,Karachi,pulse masoor,109.04,2,218.08
+2019,5,Peshawar,pulse masoor,93.0,2,186.0
+2019,5,Karachi,pulse gram,129.81,2,259.62
+2019,5,Peshawar,pulse gram,128.33,2,256.66
+2019,5,Karachi,potatoes,29.81,6,178.85999999999999
+2019,5,Peshawar,potatoes,28.33,6,169.98
+2019,5,Karachi,onions,57.31,5,286.55
+2019,5,Peshawar,onions,53.33,5,266.65
+2019,5,Karachi,tomatoes,51.92,4,207.68
+2019,5,Peshawar,tomatoes,48.33,4,193.32
+2019,5,Karachi,sugar,68.85,6,413.09999999999997
+2019,5,Peshawar,sugar,69.0,6,414.0
+2019,6,Islamabad,wheat flour,42.12,40,1684.8
+2019,6,Lahore,wheat flour,40.0,40,1600.0
+2019,6,Islamabad,rice,96.88,8,775.04
+2019,6,Lahore,rice,74.82,8,598.56
+2019,6,Islamabad,chicken,157.5,6,945.0
+2019,6,Lahore,chicken,161.0,6,966.0
+2019,6,Islamabad,milk,108.75,30,3262.5
+2019,6,Lahore,milk,78.0,30,2340.0
+2019,6,Islamabad,eggs,83.81,4,335.24
+2019,6,Lahore,eggs,75.0,4,300.0
+2019,6,Islamabad,pulse masoor,133.75,2,267.5
+2019,6,Lahore,pulse masoor,133.93,2,267.86
+2019,6,Islamabad,pulse gram,143.13,2,286.26
+2019,6,Lahore,pulse gram,120.71,2,241.42
+2019,6,Islamabad,potatoes,43.13,6,258.78000000000003
+2019,6,Lahore,potatoes,35.18,6,211.07999999999998
+2019,6,Islamabad,onions,71.25,5,356.25
+2019,6,Lahore,onions,61.43,5,307.15
+2019,6,Islamabad,tomatoes,53.75,4,215.0
+2019,6,Lahore,tomatoes,38.21,4,152.84
+2019,6,Islamabad,sugar,76.69,6,460.14
+2019,6,Lahore,sugar,70.0,6,420.0
+2019,6,Karachi,wheat flour,45.56,40,1822.4
+2019,6,Peshawar,wheat flour,41.5,40,1660.0
+2019,6,Karachi,rice,85.77,8,686.16
+2019,6,Peshawar,rice,84.17,8,673.36
+2019,6,Karachi,chicken,178.94,6,1073.6399999999999
+2019,6,Peshawar,chicken,166.0,6,996.0
+2019,6,Karachi,milk,94.88,30,2846.3999999999996
+2019,6,Peshawar,milk,98.33,30,2949.9
+2019,6,Karachi,eggs,78.04,4,312.16
+2019,6,Peshawar,eggs,86.67,4,346.68
+2019,6,Karachi,pulse masoor,110.19,2,220.38
+2019,6,Peshawar,pulse masoor,98.0,2,196.0
+2019,6,Karachi,pulse gram,130.38,2,260.76
+2019,6,Peshawar,pulse gram,130.0,2,260.0
+2019,6,Karachi,potatoes,34.81,6,208.86
+2019,6,Peshawar,potatoes,29.17,6,175.02
+2019,6,Karachi,onions,53.27,5,266.35
+2019,6,Peshawar,onions,51.67,5,258.35
+2019,6,Karachi,tomatoes,52.31,4,209.24
+2019,6,Peshawar,tomatoes,35.83,4,143.32
+2019,6,Karachi,sugar,70.04,6,420.24
+2019,6,Peshawar,sugar,74.5,6,447.0
+2019,7,Islamabad,wheat flour,43.59,40,1743.6000000000001
+2019,7,Lahore,wheat flour,41.0,40,1640.0
+2019,7,Islamabad,rice,100.63,8,805.04
+2019,7,Lahore,rice,74.82,8,598.56
+2019,7,Islamabad,chicken,160.0,6,960.0
+2019,7,Lahore,chicken,141.0,6,846.0
+2019,7,Islamabad,milk,108.75,30,3262.5
+2019,7,Lahore,milk,78.0,30,2340.0
+2019,7,Islamabad,eggs,99.69,4,398.76
+2019,7,Lahore,eggs,96.0,4,384.0
+2019,7,Islamabad,pulse masoor,133.75,2,267.5
+2019,7,Lahore,pulse masoor,133.93,2,267.86
+2019,7,Islamabad,pulse gram,143.13,2,286.26
+2019,7,Lahore,pulse gram,120.71,2,241.42
+2019,7,Islamabad,potatoes,43.75,6,262.5
+2019,7,Lahore,potatoes,39.11,6,234.66
+2019,7,Islamabad,onions,66.25,5,331.25
+2019,7,Lahore,onions,56.43,5,282.15
+2019,7,Islamabad,tomatoes,60.63,4,242.52
+2019,7,Lahore,tomatoes,65.71,4,262.84
+2019,7,Islamabad,sugar,77.5,6,465.0
+2019,7,Lahore,sugar,74.14,6,444.84000000000003
+2019,8,Islamabad,wheat flour,43.59,40,1743.6000000000001
+2019,8,Lahore,wheat flour,42.0,40,1680.0
+2019,8,Islamabad,rice,100.63,8,805.04
+2019,8,Lahore,rice,74.82,8,598.56
+2019,8,Islamabad,chicken,233.75,6,1402.5
+2019,8,Lahore,chicken,198.0,6,1188.0
+2019,8,Islamabad,milk,108.75,30,3262.5
+2019,8,Lahore,milk,78.0,30,2340.0
+2019,8,Islamabad,eggs,98.75,4,395.0
+2019,8,Lahore,eggs,92.0,4,368.0
+2019,8,Islamabad,pulse masoor,133.75,2,267.5
+2019,8,Lahore,pulse masoor,133.93,2,267.86
+2019,8,Islamabad,pulse gram,145.63,2,291.26
+2019,8,Lahore,pulse gram,120.71,2,241.42
+2019,8,Islamabad,potatoes,50.63,6,303.78000000000003
+2019,8,Lahore,potatoes,37.86,6,227.16
+2019,8,Islamabad,onions,81.88,5,409.4
+2019,8,Lahore,onions,73.21,5,366.04999999999995
+2019,8,Islamabad,tomatoes,77.5,4,310.0
+2019,8,Lahore,tomatoes,76.43,4,305.72
+2019,8,Islamabad,sugar,80.13,6,480.78
+2019,8,Lahore,sugar,75.64,6,453.84000000000003
+2019,8,Karachi,wheat flour,47.58,40,1903.1999999999998
+2019,8,Peshawar,wheat flour,42.75,40,1710.0
+2019,8,Karachi,rice,87.31,8,698.48
+2019,8,Peshawar,rice,84.17,8,673.36
+2019,8,Karachi,chicken,219.04,6,1314.24
+2019,8,Peshawar,chicken,225.0,6,1350.0
+2019,8,Karachi,milk,95.42,30,2862.6
+2019,8,Peshawar,milk,100.83,30,3024.9
+2019,8,Karachi,eggs,106.54,4,426.16
+2019,8,Peshawar,eggs,98.33,4,393.32
+2019,8,Karachi,pulse masoor,124.04,2,248.08
+2019,8,Peshawar,pulse masoor,105.0,2,210.0
+2019,8,Karachi,pulse gram,132.88,2,265.76
+2019,8,Peshawar,pulse gram,136.67,2,273.34
+2019,8,Karachi,potatoes,38.85,6,233.10000000000002
+2019,8,Peshawar,potatoes,38.33,6,229.98
+2019,8,Karachi,onions,65.19,5,325.95
+2019,8,Peshawar,onions,75.0,5,375.0
+2019,8,Karachi,tomatoes,60.0,4,240.0
+2019,8,Peshawar,tomatoes,58.33,4,233.32
+2019,8,Karachi,sugar,74.65,6,447.90000000000003
+2019,8,Peshawar,sugar,75.0,6,450.0
+2019,9,Islamabad,wheat flour,43.69,40,1747.6
+2019,9,Lahore,wheat flour,40.5,40,1620.0
+2019,9,Islamabad,rice,101.52,8,812.16
+2019,9,Lahore,rice,74.71,8,597.68
+2019,9,Islamabad,chicken,205.26,6,1231.56
+2019,9,Lahore,chicken,175.0,6,1050.0
+2019,9,Islamabad,milk,109.05,30,3271.5
+2019,9,Lahore,milk,79.03,30,2370.9
+2019,9,Islamabad,eggs,98.64,4,394.56
+2019,9,Lahore,eggs,93.0,4,372.0
+2019,9,Islamabad,pulse masoor,132.06,2,264.12
+2019,9,Lahore,pulse masoor,133.06,2,266.12
+2019,9,Islamabad,pulse gram,156.59,2,313.18
+2019,9,Lahore,pulse gram,120.47,2,240.94
+2019,9,Islamabad,potatoes,52.15,6,312.9
+2019,9,Lahore,potatoes,37.54,6,225.24
+2019,9,Islamabad,onions,97.17,5,485.85
+2019,9,Lahore,onions,75.07,5,375.34999999999997
+2019,9,Islamabad,tomatoes,70.54,4,282.16
+2019,9,Lahore,tomatoes,54.06,4,216.24
+2019,9,Islamabad,sugar,80.3,6,481.79999999999995
+2019,9,Lahore,sugar,75.43,6,452.58000000000004
+2019,9,Karachi,wheat flour,50.8,40,2032.0
+2019,9,Peshawar,wheat flour,43.53,40,1741.2
+2019,9,Karachi,rice,87.99,8,703.92
+2019,9,Peshawar,rice,84.83,8,678.64
+2019,9,Karachi,chicken,206.24,6,1237.44
+2019,9,Peshawar,chicken,191.0,6,1146.0
+2019,9,Karachi,milk,102.25,30,3067.5
+2019,9,Peshawar,milk,100.13,30,3003.8999999999996
+2019,9,Karachi,eggs,92.49,4,369.96
+2019,9,Peshawar,eggs,103.23,4,412.92
+2019,9,Karachi,pulse masoor,128.18,2,256.36
+2019,9,Peshawar,pulse masoor,109.41,2,218.82
+2019,9,Karachi,pulse gram,137.92,2,275.84
+2019,9,Peshawar,pulse gram,148.22,2,296.44
+2019,9,Karachi,potatoes,38.83,6,232.98
+2019,9,Peshawar,potatoes,37.52,6,225.12
+2019,9,Karachi,onions,70.4,5,352.0
+2019,9,Peshawar,onions,78.26,5,391.3
+2019,9,Karachi,tomatoes,52.29,4,209.16
+2019,9,Peshawar,tomatoes,50.56,4,202.24
+2019,9,Karachi,sugar,75.8,6,454.79999999999995
+2019,9,Peshawar,sugar,77.2,6,463.20000000000005
+2019,10,Islamabad,wheat flour,44.8,40,1792.0
+2019,10,Lahore,wheat flour,40.5,40,1620.0
+2019,10,Islamabad,rice,101.52,8,812.16
+2019,10,Lahore,rice,74.71,8,597.68
+2019,10,Islamabad,chicken,163.1,6,978.5999999999999
+2019,10,Lahore,chicken,154.0,6,924.0
+2019,10,Islamabad,milk,109.05,30,3271.5
+2019,10,Lahore,milk,80.0,30,2400.0
+2019,10,Islamabad,eggs,117.89,4,471.56
+2019,10,Lahore,eggs,115.0,4,460.0
+2019,10,Islamabad,pulse masoor,132.06,2,264.12
+2019,10,Lahore,pulse masoor,133.06,2,266.12
+2019,10,Islamabad,pulse gram,156.59,2,313.18
+2019,10,Lahore,pulse gram,120.47,2,240.94
+2019,10,Islamabad,potatoes,59.72,6,358.32
+2019,10,Lahore,potatoes,47.08,6,282.48
+2019,10,Islamabad,onions,94.77,5,473.84999999999997
+2019,10,Lahore,onions,74.12,5,370.6
+2019,10,Islamabad,tomatoes,93.02,4,372.08
+2019,10,Lahore,tomatoes,84.14,4,336.56
+2019,10,Islamabad,sugar,79.19,6,475.14
+2019,10,Lahore,sugar,75.43,6,452.58000000000004
+2019,10,Karachi,wheat flour,52.43,40,2097.2
+2019,10,Peshawar,wheat flour,44.25,40,1770.0
+2019,10,Karachi,rice,88.3,8,706.4
+2019,10,Peshawar,rice,85.99,8,687.92
+2019,10,Karachi,chicken,187.17,6,1123.02
+2019,10,Peshawar,chicken,166.0,6,996.0
+2019,10,Karachi,milk,108.11,30,3243.3
+2019,10,Peshawar,milk,100.13,30,3003.8999999999996
+2019,10,Karachi,eggs,119.3,4,477.2
+2019,10,Peshawar,eggs,117.61,4,470.44
+2019,10,Karachi,pulse masoor,128.47,2,256.94
+2019,10,Peshawar,pulse masoor,114.04,2,228.08
+2019,10,Karachi,pulse gram,138.85,2,277.7
+2019,10,Peshawar,pulse gram,152.61,2,305.22
+2019,10,Karachi,potatoes,38.99,6,233.94
+2019,10,Peshawar,potatoes,37.52,6,225.12
+2019,10,Karachi,onions,79.86,5,399.3
+2019,10,Peshawar,onions,76.52,5,382.59999999999997
+2019,10,Karachi,tomatoes,112.3,4,449.2
+2019,10,Peshawar,tomatoes,63.16,4,252.64
+2019,10,Karachi,sugar,73.65,6,441.90000000000003
+2019,10,Peshawar,sugar,75.52,6,453.12
+2020,1,Islamabad,wheat flour,52.29,40,2091.6
+2020,1,Lahore,wheat flour,40.5,40,1620.0
+2020,1,Islamabad,rice,101.52,8,812.16
+2020,1,Lahore,rice,74.71,8,597.68
+2020,1,Islamabad,chicken,184.89,6,1109.34
+2020,1,Lahore,chicken,158.0,6,948.0
+2020,1,Islamabad,milk,109.05,30,3271.5
+2020,1,Lahore,milk,80.0,30,2400.0
+2020,1,Islamabad,eggs,131.53,4,526.12
+2020,1,Lahore,eggs,126.0,4,504.0
+2020,1,Islamabad,pulse masoor,159.84,2,319.68
+2020,1,Lahore,pulse masoor,138.5,2,277.0
+2020,1,Islamabad,pulse gram,171.78,2,343.56
+2020,1,Lahore,pulse gram,155.16,2,310.32
+2020,1,Islamabad,potatoes,63.83,6,382.98
+2020,1,Lahore,potatoes,44.96,6,269.76
+2020,1,Islamabad,onions,79.01,5,395.05
+2020,1,Lahore,onions,54.06,5,270.3
+2020,1,Islamabad,tomatoes,135.62,4,542.48
+2020,1,Lahore,tomatoes,109.33,4,437.32
+2020,1,Islamabad,sugar,79.45,6,476.70000000000005
+2020,1,Lahore,sugar,75.0,6,450.0
+2020,1,Karachi,wheat flour,63.82,40,2552.8
+2020,1,Peshawar,wheat flour,54.48,40,2179.2
+2020,1,Karachi,rice,91.96,8,735.68
+2020,1,Peshawar,rice,86.53,8,692.24
+2020,1,Karachi,chicken,189.11,6,1134.66
+2020,1,Peshawar,chicken,171.0,6,1026.0
+2020,1,Karachi,milk,108.74,30,3262.2
+2020,1,Peshawar,milk,103.64,30,3109.2
+2020,1,Karachi,eggs,139.82,4,559.28
+2020,1,Peshawar,eggs,136.58,4,546.32
+2020,1,Karachi,pulse masoor,140.48,2,280.96
+2020,1,Peshawar,pulse masoor,130.9,2,261.8
+2020,1,Karachi,pulse gram,161.87,2,323.74
+2020,1,Peshawar,pulse gram,164.31,2,328.62
+2020,1,Karachi,potatoes,41.94,6,251.64
+2020,1,Peshawar,potatoes,42.78,6,256.68
+2020,1,Karachi,onions,55.23,5,276.15
+2020,1,Peshawar,onions,69.84,5,349.20000000000005
+2020,1,Karachi,tomatoes,98.17,4,392.68
+2020,1,Peshawar,tomatoes,105.88,4,423.52
+2020,1,Karachi,sugar,73.31,6,439.86
+2020,1,Peshawar,sugar,75.54,6,453.24
+2020,2,Islamabad,wheat flour,42.28,40,1691.2
+2020,2,Lahore,wheat flour,40.25,40,1610.0
+2020,2,Islamabad,rice,101.52,8,812.16
+2020,2,Lahore,rice,74.71,8,597.68
+2020,2,Islamabad,chicken,172.23,6,1033.3799999999999
+2020,2,Lahore,chicken,160.0,6,960.0
+2020,2,Islamabad,milk,109.05,30,3271.5
+2020,2,Lahore,milk,80.0,30,2400.0
+2020,2,Islamabad,eggs,104.44,4,417.76
+2020,2,Lahore,eggs,94.0,4,376.0
+2020,2,Islamabad,pulse masoor,159.84,2,319.68
+2020,2,Lahore,pulse masoor,138.5,2,277.0
+2020,2,Islamabad,pulse gram,171.83,2,343.66
+2020,2,Lahore,pulse gram,144.2,2,288.4
+2020,2,Islamabad,potatoes,53.95,6,323.70000000000005
+2020,2,Lahore,potatoes,37.54,6,225.24
+2020,2,Islamabad,onions,73.19,5,365.95
+2020,2,Lahore,onions,50.88,5,254.4
+2020,2,Islamabad,tomatoes,62.51,4,250.04
+2020,2,Lahore,tomatoes,44.96,4,179.84
+2020,2,Islamabad,sugar,85.13,6,510.78
+2020,2,Lahore,sugar,82.38,6,494.28
+2020,2,Karachi,wheat flour,57.54,40,2301.6
+2020,2,Peshawar,wheat flour,45.72,40,1828.8
+2020,2,Karachi,rice,92.28,8,738.24
+2020,2,Peshawar,rice,86.53,8,692.24
+2020,2,Karachi,chicken,171.26,6,1027.56
+2020,2,Peshawar,chicken,186.0,6,1116.0
+2020,2,Karachi,milk,108.74,30,3262.2
+2020,2,Peshawar,milk,103.64,30,3109.2
+2020,2,Karachi,eggs,101.3,4,405.2
+2020,2,Peshawar,eggs,101.83,4,407.32
+2020,2,Karachi,pulse masoor,143.95,2,287.9
+2020,2,Peshawar,pulse masoor,137.64,2,275.28
+2020,2,Karachi,pulse gram,164.86,2,329.72
+2020,2,Peshawar,pulse gram,166.41,2,332.82
+2020,2,Karachi,potatoes,40.54,6,243.24
+2020,2,Peshawar,potatoes,43.85,6,263.1
+2020,2,Karachi,onions,58.04,5,290.2
+2020,2,Peshawar,onions,58.8,5,294.0
+2020,2,Karachi,tomatoes,38.02,4,152.08
+2020,2,Peshawar,tomatoes,49.77,4,199.08
+2020,2,Karachi,sugar,79.77,6,478.62
+2020,2,Peshawar,sugar,84.36,6,506.15999999999997
+2020,3,Islamabad,wheat flour,41.65,40,1666.0
+2020,3,Lahore,wheat flour,40.25,40,1610.0
+2020,3,Islamabad,rice,101.52,8,812.16
+2020,3,Lahore,rice,74.71,8,597.68
+2020,3,Islamabad,chicken,162.61,6,975.6600000000001
+2020,3,Lahore,chicken,152.0,6,912.0
+2020,3,Islamabad,milk,109.92,30,3297.6
+2020,3,Lahore,milk,83.2,30,2496.0
+2020,3,Islamabad,eggs,104.85,4,419.4
+2020,3,Lahore,eggs,100.0,4,400.0
+2020,3,Islamabad,pulse masoor,159.84,2,319.68
+2020,3,Lahore,pulse masoor,133.97,2,267.94
+2020,3,Islamabad,pulse gram,164.78,2,329.56
+2020,3,Lahore,pulse gram,140.46,2,280.92
+2020,3,Islamabad,potatoes,55.61,6,333.65999999999997
+2020,3,Lahore,potatoes,49.38,6,296.28000000000003
+2020,3,Islamabad,onions,87.86,5,439.3
+2020,3,Lahore,onions,70.9,5,354.5
+2020,3,Islamabad,tomatoes,52.95,4,211.8
+2020,3,Lahore,tomatoes,41.3,4,165.2
+2020,3,Islamabad,sugar,85.71,6,514.26
+2020,3,Lahore,sugar,82.51,6,495.06000000000006
+2020,3,Karachi,wheat flour,54.92,40,2196.8
+2020,3,Peshawar,wheat flour,44.99,40,1799.6000000000001
+2020,3,Karachi,rice,92.28,8,738.24
+2020,3,Peshawar,rice,86.53,8,692.24
+2020,3,Karachi,chicken,175.98,6,1055.8799999999999
+2020,3,Peshawar,chicken,163.0,6,978.0
+2020,3,Karachi,milk,109.05,30,3271.5
+2020,3,Peshawar,milk,105.67,30,3170.1
+2020,3,Karachi,eggs,105.39,4,421.56
+2020,3,Peshawar,eggs,103.23,4,412.92
+2020,3,Karachi,pulse masoor,132.06,2,264.12
+2020,3,Peshawar,pulse masoor,133.0,2,266.0
+2020,3,Karachi,pulse gram,152.14,2,304.28
+2020,3,Peshawar,pulse gram,161.97,2,323.94
+2020,3,Karachi,potatoes,43.83,6,262.98
+2020,3,Peshawar,potatoes,46.42,6,278.52
+2020,3,Karachi,onions,70.63,5,353.15
+2020,3,Peshawar,onions,76.52,5,382.59999999999997
+2020,3,Karachi,tomatoes,30.49,4,121.96
+2020,3,Peshawar,tomatoes,46.42,4,185.68
+2020,3,Karachi,sugar,83.05,6,498.29999999999995
+2020,3,Peshawar,sugar,83.66,6,501.96
+2020,4,Islamabad,wheat flour,42.54,40,1701.6
+2020,4,Lahore,wheat flour,40.25,40,1610.0
+2020,4,Islamabad,rice,101.52,8,812.16
+2020,4,Lahore,rice,74.71,8,597.68
+2020,4,Islamabad,chicken,135.94,6,815.64
+2020,4,Lahore,chicken,122.0,6,732.0
+2020,4,Islamabad,milk,111.53,30,3345.9
+2020,4,Lahore,milk,83.2,30,2496.0
+2020,4,Islamabad,eggs,117.06,4,468.24
+2020,4,Lahore,eggs,114.0,4,456.0
+2020,4,Islamabad,pulse masoor,178.15,2,356.3
+2020,4,Lahore,pulse masoor,173.27,2,346.54
+2020,4,Islamabad,pulse gram,176.32,2,352.64
+2020,4,Lahore,pulse gram,161.16,2,322.32
+2020,4,Islamabad,potatoes,52.21,6,313.26
+2020,4,Lahore,potatoes,43.09,6,258.54
+2020,4,Islamabad,onions,59.15,5,295.75
+2020,4,Lahore,onions,47.49,5,237.45000000000002
+2020,4,Islamabad,tomatoes,49.98,4,199.92
+2020,4,Lahore,tomatoes,41.04,4,164.16
+2020,4,Islamabad,sugar,87.05,6,522.3
+2020,4,Lahore,sugar,84.28,6,505.68
+2020,4,Karachi,wheat flour,52.63,40,2105.2000000000003
+2020,4,Peshawar,wheat flour,44.41,40,1776.3999999999999
+2020,4,Karachi,rice,92.6,8,740.8
+2020,4,Peshawar,rice,86.53,8,692.24
+2020,4,Karachi,chicken,161.75,6,970.5
+2020,4,Peshawar,chicken,136.0,6,816.0
+2020,4,Karachi,milk,94.59,30,2837.7000000000003
+2020,4,Peshawar,milk,108.32,30,3249.6
+2020,4,Karachi,eggs,119.06,4,476.24
+2020,4,Peshawar,eggs,116.57,4,466.28
+2020,4,Karachi,pulse masoor,170.28,2,340.56
+2020,4,Peshawar,pulse masoor,156.59,2,313.18
+2020,4,Karachi,pulse gram,171.32,2,342.64
+2020,4,Peshawar,pulse gram,167.66,2,335.32
+2020,4,Karachi,potatoes,40.82,6,244.92000000000002
+2020,4,Peshawar,potatoes,51.02,6,306.12
+2020,4,Karachi,onions,51.4,5,257.0
+2020,4,Peshawar,onions,66.49,5,332.45
+2020,4,Karachi,tomatoes,21.03,4,84.12
+2020,4,Peshawar,tomatoes,41.0,4,164.0
+2020,4,Karachi,sugar,82.49,6,494.93999999999994
+2020,4,Peshawar,sugar,83.97,6,503.82
+2020,5,Islamabad,wheat flour,41.79,40,1671.6
+2020,5,Lahore,wheat flour,40.25,40,1610.0
+2020,5,Islamabad,rice,101.52,8,812.16
+2020,5,Lahore,rice,74.71,8,597.68
+2020,5,Islamabad,chicken,185.56,6,1113.3600000000001
+2020,5,Lahore,chicken,172.0,6,1032.0
+2020,5,Islamabad,milk,112.34,30,3370.2000000000003
+2020,5,Lahore,milk,83.2,30,2496.0
+2020,5,Islamabad,eggs,104.88,4,419.52
+2020,5,Lahore,eggs,89.0,4,356.0
+2020,5,Islamabad,pulse masoor,178.15,2,356.3
+2020,5,Lahore,pulse masoor,173.27,2,346.54
+2020,5,Islamabad,pulse gram,167.1,2,334.2
+2020,5,Lahore,pulse gram,142.34,2,284.68
+2020,5,Islamabad,potatoes,71.47,6,428.82
+2020,5,Lahore,potatoes,63.16,6,378.96
+2020,5,Islamabad,onions,54.17,5,270.85
+2020,5,Lahore,onions,38.39,5,191.95
+2020,5,Islamabad,tomatoes,42.71,4,170.84
+2020,5,Lahore,tomatoes,28.12,4,112.48
+2020,5,Islamabad,sugar,85.0,6,510.0
+2020,5,Lahore,sugar,84.28,6,505.68
+2020,5,Karachi,wheat flour,53.68,40,2147.2
+2020,5,Peshawar,wheat flour,44.67,40,1786.8000000000002
+2020,5,Karachi,rice,93.63,8,749.04
+2020,5,Peshawar,rice,86.53,8,692.24
+2020,5,Karachi,chicken,231.11,6,1386.66
+2020,5,Peshawar,chicken,186.0,6,1116.0
+2020,5,Karachi,milk,107.49,30,3224.7
+2020,5,Peshawar,milk,114.13,30,3423.8999999999996
+2020,5,Karachi,eggs,98.15,4,392.6
+2020,5,Peshawar,eggs,98.59,4,394.36
+2020,5,Karachi,pulse masoor,168.85,2,337.7
+2020,5,Peshawar,pulse masoor,157.72,2,315.44
+2020,5,Karachi,pulse gram,167.7,2,335.4
+2020,5,Peshawar,pulse gram,160.81,2,321.62
+2020,5,Karachi,potatoes,49.33,6,295.98
+2020,5,Peshawar,potatoes,65.36,6,392.15999999999997
+2020,5,Karachi,onions,42.51,5,212.54999999999998
+2020,5,Peshawar,onions,52.07,5,260.35
+2020,5,Karachi,tomatoes,31.16,4,124.64
+2020,5,Peshawar,tomatoes,34.09,4,136.36
+2020,5,Karachi,sugar,81.7,6,490.20000000000005
+2020,5,Peshawar,sugar,83.97,6,503.82
+2020,6,Islamabad,wheat flour,55.05,40,2202.0
+2020,6,Lahore,wheat flour,52.5,40,2100.0
+2020,6,Islamabad,rice,101.52,8,812.16
+2020,6,Lahore,rice,74.71,8,597.68
+2020,6,Islamabad,chicken,205.95,6,1235.6999999999998
+2020,6,Lahore,chicken,186.0,6,1116.0
+2020,6,Islamabad,milk,112.34,30,3370.2000000000003
+2020,6,Lahore,milk,83.2,30,2496.0
+2020,6,Islamabad,eggs,122.06,4,488.24
+2020,6,Lahore,eggs,118.0,4,472.0
+2020,6,Islamabad,pulse masoor,170.71,2,341.42
+2020,6,Lahore,pulse masoor,173.27,2,346.54
+2020,6,Islamabad,pulse gram,167.1,2,334.2
+2020,6,Lahore,pulse gram,133.72,2,267.44
+2020,6,Islamabad,potatoes,68.63,6,411.78
+2020,6,Lahore,potatoes,62.7,6,376.20000000000005
+2020,6,Islamabad,onions,46.56,5,232.8
+2020,6,Lahore,onions,32.57,5,162.85
+2020,6,Islamabad,tomatoes,48.58,4,194.32
+2020,6,Lahore,tomatoes,27.03,4,108.12
+2020,6,Islamabad,sugar,85.0,6,510.0
+2020,6,Lahore,sugar,81.42,6,488.52
+2020,6,Karachi,wheat flour,56.89,40,2275.6
+2020,6,Peshawar,wheat flour,54.66,40,2186.3999999999996
+2020,6,Karachi,rice,94.12,8,752.96
+2020,6,Peshawar,rice,86.53,8,692.24
+2020,6,Karachi,chicken,223.17,6,1339.02
+2020,6,Peshawar,chicken,211.0,6,1266.0
+2020,6,Karachi,milk,109.05,30,3271.5
+2020,6,Peshawar,milk,116.46,30,3493.7999999999997
+2020,6,Karachi,eggs,120.17,4,480.68
+2020,6,Peshawar,eggs,116.57,4,466.28
+2020,6,Karachi,pulse masoor,153.44,2,306.88
+2020,6,Peshawar,pulse masoor,146.52,2,293.04
+2020,6,Karachi,pulse gram,154.36,2,308.72
+2020,6,Peshawar,pulse gram,151.94,2,303.88
+2020,6,Karachi,potatoes,50.0,6,300.0
+2020,6,Peshawar,potatoes,66.91,6,401.46
+2020,6,Karachi,onions,40.77,5,203.85000000000002
+2020,6,Peshawar,onions,40.0,5,200.0
+2020,6,Karachi,tomatoes,55.47,4,221.88
+2020,6,Peshawar,tomatoes,33.02,4,132.08
+2020,6,Karachi,sugar,82.31,6,493.86
+2020,6,Peshawar,sugar,83.05,6,498.29999999999995
+2020,7,Islamabad,wheat flour,43.25,40,1730.0
+2020,7,Lahore,wheat flour,43.0,40,1720.0
+2020,7,Islamabad,rice,101.52,8,812.16
+2020,7,Lahore,rice,74.71,8,597.68
+2020,7,Islamabad,chicken,207.29,6,1243.74
+2020,7,Lahore,chicken,190.0,6,1140.0
+2020,7,Islamabad,milk,114.89,30,3446.7
+2020,7,Lahore,milk,83.2,30,2496.0
+2020,7,Islamabad,eggs,130.41,4,521.64
+2020,7,Lahore,eggs,128.0,4,512.0
+2020,7,Islamabad,pulse masoor,163.94,2,327.88
+2020,7,Lahore,pulse masoor,141.42,2,282.84
+2020,7,Islamabad,pulse gram,163.11,2,326.22
+2020,7,Lahore,pulse gram,124.66,2,249.32
+2020,7,Islamabad,potatoes,79.9,6,479.40000000000003
+2020,7,Lahore,potatoes,59.81,6,358.86
+2020,7,Islamabad,onions,56.33,5,281.65
+2020,7,Lahore,onions,44.96,5,224.8
+2020,7,Islamabad,tomatoes,96.55,4,386.2
+2020,7,Lahore,tomatoes,90.19,4,360.76
+2020,7,Islamabad,sugar,87.31,6,523.86
+2020,7,Lahore,sugar,83.7,6,502.20000000000005
+2020,7,Karachi,wheat flour,60.48,40,2419.2
+2020,7,Peshawar,wheat flour,55.33,40,2213.2
+2020,7,Karachi,rice,94.61,8,756.88
+2020,7,Peshawar,rice,89.43,8,715.44
+2020,7,Karachi,chicken,212.94,6,1277.6399999999999
+2020,7,Peshawar,chicken,201.0,6,1206.0
+2020,7,Karachi,milk,114.44,30,3433.2
+2020,7,Peshawar,milk,116.46,30,3493.7999999999997
+2020,7,Karachi,eggs,130.75,4,523.0
+2020,7,Peshawar,eggs,136.58,4,546.32
+2020,7,Karachi,pulse masoor,150.3,2,300.6
+2020,7,Peshawar,pulse masoor,148.63,2,297.26
+2020,7,Karachi,pulse gram,149.21,2,298.42
+2020,7,Peshawar,pulse gram,149.78,2,299.56
+2020,7,Karachi,potatoes,50.0,6,300.0
+2020,7,Peshawar,potatoes,65.16,6,390.96
+2020,7,Karachi,onions,40.27,5,201.35000000000002
+2020,7,Peshawar,onions,50.0,5,250.0
+2020,7,Karachi,tomatoes,91.58,4,366.32
+2020,7,Peshawar,tomatoes,78.82,4,315.28
+2020,7,Karachi,sugar,85.78,6,514.6800000000001
+2020,7,Peshawar,sugar,88.3,6,529.8
+2020,8,Islamabad,wheat flour,43.37,40,1734.8
+2020,8,Lahore,wheat flour,43.0,40,1720.0
+2020,8,Islamabad,rice,101.52,8,812.16
+2020,8,Lahore,rice,74.71,8,597.68
+2020,8,Islamabad,chicken,119.84,6,719.04
+2020,8,Lahore,chicken,111.0,6,666.0
+2020,8,Islamabad,milk,117.42,30,3522.6
+2020,8,Lahore,milk,90.0,30,2700.0
+2020,8,Islamabad,eggs,130.85,4,523.4
+2020,8,Lahore,eggs,124.0,4,496.0
+2020,8,Islamabad,pulse masoor,163.94,2,327.88
+2020,8,Lahore,pulse masoor,141.42,2,282.84
+2020,8,Islamabad,pulse gram,159.73,2,319.46
+2020,8,Lahore,pulse gram,124.66,2,249.32
+2020,8,Islamabad,potatoes,83.2,6,499.20000000000005
+2020,8,Lahore,potatoes,71.8,6,430.79999999999995
+2020,8,Islamabad,onions,60.78,5,303.9
+2020,8,Lahore,onions,48.95,5,244.75
+2020,8,Islamabad,tomatoes,80.79,4,323.16
+2020,8,Lahore,tomatoes,68.78,4,275.12
+2020,8,Islamabad,sugar,99.57,6,597.42
+2020,8,Lahore,sugar,96.87,6,581.22
+2020,8,Karachi,wheat flour,67.42,40,2696.8
+2020,8,Peshawar,wheat flour,55.08,40,2203.2
+2020,8,Karachi,rice,95.44,8,763.52
+2020,8,Peshawar,rice,90.0,8,720.0
+2020,8,Karachi,chicken,159.99,6,959.94
+2020,8,Peshawar,chicken,131.0,6,786.0
+2020,8,Karachi,milk,118.43,30,3552.9
+2020,8,Peshawar,milk,119.7,30,3591.0
+2020,8,Karachi,eggs,139.11,4,556.44
+2020,8,Peshawar,eggs,124.55,4,498.2
+2020,8,Karachi,pulse masoor,148.94,2,297.88
+2020,8,Peshawar,pulse masoor,146.37,2,292.74
+2020,8,Karachi,pulse gram,150.45,2,300.9
+2020,8,Peshawar,pulse gram,147.49,2,294.98
+2020,8,Karachi,potatoes,51.69,6,310.14
+2020,8,Peshawar,potatoes,76.52,6,459.12
+2020,8,Karachi,onions,45.37,5,226.85
+2020,8,Peshawar,onions,50.0,5,250.0
+2020,8,Karachi,tomatoes,64.36,4,257.44
+2020,8,Peshawar,tomatoes,58.8,4,235.2
+2020,8,Karachi,sugar,96.55,6,579.3
+2020,8,Peshawar,sugar,99.59,6,597.54
+2020,9,Islamabad,wheat flour,43.37,40,1734.8
+2020,9,Lahore,wheat flour,43.0,40,1720.0
+2020,9,Islamabad,rice,106.56,8,852.48
+2020,9,Lahore,rice,76.87,8,614.96
+2020,9,Islamabad,chicken,166.12,6,996.72
+2020,9,Lahore,chicken,151.0,6,906.0
+2020,9,Islamabad,milk,118.68,30,3560.4
+2020,9,Lahore,milk,90.0,30,2700.0
+2020,9,Islamabad,eggs,139.33,4,557.32
+2020,9,Lahore,eggs,137.0,4,548.0
+2020,9,Islamabad,pulse masoor,169.0,2,338.0
+2020,9,Lahore,pulse masoor,141.92,2,283.84
+2020,9,Islamabad,pulse gram,169.22,2,338.44
+2020,9,Lahore,pulse gram,133.72,2,267.44
+2020,9,Islamabad,potatoes,84.85,6,509.09999999999997
+2020,9,Lahore,potatoes,72.72,6,436.32
+2020,9,Islamabad,onions,72.38,5,361.9
+2020,9,Lahore,onions,58.81,5,294.05
+2020,9,Islamabad,tomatoes,103.91,4,415.64
+2020,9,Lahore,tomatoes,97.92,4,391.68
+2020,9,Islamabad,sugar,97.72,6,586.3199999999999
+2020,9,Lahore,sugar,94.66,6,567.96
+2020,9,Karachi,wheat flour,67.33,40,2693.2
+2020,9,Peshawar,wheat flour,56.0,40,2240.0
+2020,9,Karachi,rice,95.74,8,765.92
+2020,9,Peshawar,rice,90.0,8,720.0
+2020,9,Karachi,chicken,169.71,6,1018.26
+2020,9,Peshawar,chicken,176.0,6,1056.0
+2020,9,Karachi,milk,120.0,30,3600.0
+2020,9,Peshawar,milk,119.7,30,3591.0
+2020,9,Karachi,eggs,140.0,4,560.0
+2020,9,Peshawar,eggs,142.68,4,570.72
+2020,9,Karachi,pulse masoor,156.77,2,313.54
+2020,9,Peshawar,pulse masoor,152.17,2,304.34
+2020,9,Karachi,pulse gram,156.75,2,313.5
+2020,9,Peshawar,pulse gram,155.48,2,310.96
+2020,9,Karachi,potatoes,54.92,6,329.52
+2020,9,Peshawar,potatoes,80.0,6,480.0
+2020,9,Karachi,onions,49.15,5,245.75
+2020,9,Peshawar,onions,58.8,5,294.0
+2020,9,Karachi,tomatoes,96.12,4,384.48
+2020,9,Peshawar,tomatoes,80.91,4,323.64
+2020,9,Karachi,sugar,94.29,6,565.74
+2020,9,Peshawar,sugar,98.65,6,591.9000000000001
+2020,10,Islamabad,wheat flour,43.37,40,1734.8
+2020,10,Lahore,wheat flour,43.0,40,1720.0
+2020,10,Islamabad,rice,106.56,8,852.48
+2020,10,Lahore,rice,76.87,8,614.96
+2020,10,Islamabad,chicken,194.45,6,1166.6999999999998
+2020,10,Lahore,chicken,174.0,6,1044.0
+2020,10,Islamabad,milk,120.41,30,3612.2999999999997
+2020,10,Lahore,milk,90.0,30,2700.0
+2020,10,Islamabad,eggs,168.15,4,672.6
+2020,10,Lahore,eggs,162.0,4,648.0
+2020,10,Islamabad,pulse masoor,169.0,2,338.0
+2020,10,Lahore,pulse masoor,141.92,2,283.84
+2020,10,Islamabad,pulse gram,171.15,2,342.3
+2020,10,Lahore,pulse gram,133.72,2,267.44
+2020,10,Islamabad,potatoes,87.3,6,523.8
+2020,10,Lahore,potatoes,72.72,6,436.32
+2020,10,Islamabad,onions,96.55,5,482.75
+2020,10,Lahore,onions,71.35,5,356.75
+2020,10,Islamabad,tomatoes,153.26,4,613.04
+2020,10,Lahore,tomatoes,124.66,4,498.64
+2020,10,Islamabad,sugar,103.36,6,620.16
+2020,10,Lahore,sugar,99.04,6,594.24
+2020,10,Karachi,wheat flour,73.14,40,2925.6
+2020,10,Peshawar,wheat flour,67.44,40,2697.6
+2020,10,Karachi,rice,98.44,8,787.52
+2020,10,Peshawar,rice,94.31,8,754.48
+2020,10,Karachi,chicken,223.85,6,1343.1
+2020,10,Peshawar,chicken,196.0,6,1176.0
+2020,10,Karachi,milk,120.0,30,3600.0
+2020,10,Peshawar,milk,124.04,30,3721.2000000000003
+2020,10,Karachi,eggs,162.65,4,650.6
+2020,10,Peshawar,eggs,180.0,4,720.0
+2020,10,Karachi,pulse masoor,157.75,2,315.5
+2020,10,Peshawar,pulse masoor,153.26,2,306.52
+2020,10,Karachi,pulse gram,159.83,2,319.66
+2020,10,Peshawar,pulse gram,155.48,2,310.96
+2020,10,Karachi,potatoes,55.44,6,332.64
+2020,10,Peshawar,potatoes,80.0,6,480.0
+2020,10,Karachi,onions,76.52,5,382.59999999999997
+2020,10,Peshawar,onions,69.52,5,347.59999999999997
+2020,10,Karachi,tomatoes,171.54,4,686.16
+2020,10,Peshawar,tomatoes,100.95,4,403.8
+2020,10,Karachi,sugar,97.49,6,584.9399999999999
+2020,10,Peshawar,sugar,105.18,6,631.08
+2020,11,Islamabad,wheat flour,43.21,40,1728.4
+2020,11,Lahore,wheat flour,43.0,40,1720.0
+2020,11,Islamabad,rice,106.56,8,852.48
+2020,11,Lahore,rice,76.87,8,614.96
+2020,11,Islamabad,chicken,234.45,6,1406.6999999999998
+2020,11,Lahore,chicken,211.0,6,1266.0
+2020,11,Islamabad,milk,120.41,30,3612.2999999999997
+2020,11,Lahore,milk,90.0,30,2700.0
+2020,11,Islamabad,eggs,171.37,4,685.48
+2020,11,Lahore,eggs,166.0,4,664.0
+2020,11,Islamabad,pulse masoor,169.0,2,338.0
+2020,11,Lahore,pulse masoor,141.92,2,283.84
+2020,11,Islamabad,pulse gram,167.9,2,335.8
+2020,11,Lahore,pulse gram,128.9,2,257.8
+2020,11,Islamabad,potatoes,90.7,6,544.2
+2020,11,Lahore,potatoes,81.01,6,486.06000000000006
+2020,11,Islamabad,onions,88.94,5,444.7
+2020,11,Lahore,onions,77.5,5,387.5
+2020,11,Islamabad,tomatoes,149.73,4,598.92
+2020,11,Lahore,tomatoes,141.1,4,564.4
+2020,11,Islamabad,sugar,109.41,6,656.46
+2020,11,Lahore,sugar,95.7,6,574.2
+2020,11,Karachi,wheat flour,59.38,40,2375.2000000000003
+2020,11,Peshawar,wheat flour,57.79,40,2311.6
+2020,11,Karachi,rice,99.43,8,795.44
+2020,11,Peshawar,rice,80.0,8,640.0
+2020,11,Karachi,chicken,257.16,6,1542.96
+2020,11,Peshawar,chicken,226.0,6,1356.0
+2020,11,Karachi,milk,120.0,30,3600.0
+2020,11,Peshawar,milk,124.04,30,3721.2000000000003
+2020,11,Karachi,eggs,171.2,4,684.8
+2020,11,Peshawar,eggs,173.27,4,693.08
+2020,11,Karachi,pulse masoor,157.46,2,314.92
+2020,11,Peshawar,pulse masoor,160.0,2,320.0
+2020,11,Karachi,pulse gram,158.06,2,316.12
+2020,11,Peshawar,pulse gram,150.0,2,300.0
+2020,11,Karachi,potatoes,59.47,6,356.82
+2020,11,Peshawar,potatoes,72.11,6,432.65999999999997
+2020,11,Karachi,onions,76.21,5,381.04999999999995
+2020,11,Peshawar,onions,73.19,5,365.95
+2020,11,Karachi,tomatoes,152.5,4,610.0
+2020,11,Peshawar,tomatoes,120.68,4,482.72
+2020,11,Karachi,sugar,101.72,6,610.3199999999999
+2020,11,Peshawar,sugar,108.82,6,652.92
+2020,12,Islamabad,wheat flour,43.21,40,1728.4
+2020,12,Lahore,wheat flour,43.0,40,1720.0
+2020,12,Islamabad,rice,106.56,8,852.48
+2020,12,Lahore,rice,76.87,8,614.96
+2020,12,Islamabad,chicken,234.45,6,1406.6999999999998
+2020,12,Lahore,chicken,209.0,6,1254.0
+2020,12,Islamabad,milk,120.41,30,3612.2999999999997
+2020,12,Lahore,milk,90.0,30,2700.0
+2020,12,Islamabad,eggs,201.88,4,807.52
+2020,12,Lahore,eggs,195.0,4,780.0
+2020,12,Islamabad,pulse masoor,178.2,2,356.4
+2020,12,Lahore,pulse masoor,141.92,2,283.84
+2020,12,Islamabad,pulse gram,164.62,2,329.24
+2020,12,Lahore,pulse gram,121.3,2,242.6
+2020,12,Islamabad,potatoes,67.12,6,402.72
+2020,12,Lahore,potatoes,56.46,6,338.76
+2020,12,Islamabad,onions,67.87,5,339.35
+2020,12,Lahore,onions,52.57,5,262.85
+2020,12,Islamabad,tomatoes,99.42,4,397.68
+2020,12,Lahore,tomatoes,93.05,4,372.2
+2020,12,Islamabad,sugar,86.64,6,519.84
+2020,12,Lahore,sugar,83.06,6,498.36
+2020,12,Karachi,wheat flour,60.08,40,2403.2
+2020,12,Peshawar,wheat flour,51.01,40,2040.3999999999999
+2020,12,Karachi,rice,99.43,8,795.44
+2020,12,Peshawar,rice,80.0,8,640.0
+2020,12,Karachi,chicken,264.76,6,1588.56
+2020,12,Peshawar,chicken,221.0,6,1326.0
+2020,12,Karachi,milk,120.0,30,3600.0
+2020,12,Peshawar,milk,122.94,30,3688.2
+2020,12,Karachi,eggs,198.35,4,793.4
+2020,12,Peshawar,eggs,203.28,4,813.12
+2020,12,Karachi,pulse masoor,157.75,2,315.5
+2020,12,Peshawar,pulse masoor,158.66,2,317.32
+2020,12,Karachi,pulse gram,157.75,2,315.5
+2020,12,Peshawar,pulse gram,148.99,2,297.98
+2020,12,Karachi,potatoes,56.01,6,336.06
+2020,12,Peshawar,potatoes,56.29,6,337.74
+2020,12,Karachi,onions,49.11,5,245.55
+2020,12,Peshawar,onions,59.81,5,299.05
+2020,12,Karachi,tomatoes,84.79,4,339.16
+2020,12,Peshawar,tomatoes,70.56,4,282.24
+2020,12,Karachi,sugar,80.36,6,482.15999999999997
+2020,12,Peshawar,sugar,86.09,6,516.54
+2021,1,Islamabad,wheat flour,43.21,40,1728.4
+2021,1,Lahore,wheat flour,43.0,40,1720.0
+2021,1,Islamabad,rice,106.56,8,852.48
+2021,1,Lahore,rice,76.87,8,614.96
+2021,1,Islamabad,chicken,165.9,6,995.4000000000001
+2021,1,Lahore,chicken,151.0,6,906.0
+2021,1,Islamabad,milk,120.41,30,3612.2999999999997
+2021,1,Lahore,milk,100.0,30,3000.0
+2021,1,Islamabad,eggs,162.46,4,649.84
+2021,1,Lahore,eggs,146.0,4,584.0
+2021,1,Islamabad,pulse masoor,178.2,2,356.4
+2021,1,Lahore,pulse masoor,141.92,2,283.84
+2021,1,Islamabad,pulse gram,172.16,2,344.32
+2021,1,Lahore,pulse gram,121.3,2,242.6
+2021,1,Islamabad,potatoes,59.72,6,358.32
+2021,1,Lahore,potatoes,41.74,6,250.44
+2021,1,Islamabad,onions,58.82,5,294.1
+2021,1,Lahore,onions,40.05,5,200.25
+2021,1,Islamabad,tomatoes,94.51,4,378.04
+2021,1,Lahore,tomatoes,85.09,4,340.36
+2021,1,Islamabad,sugar,96.23,6,577.38
+2021,1,Lahore,sugar,95.7,6,574.2
+2021,1,Karachi,wheat flour,62.44,40,2497.6
+2021,1,Peshawar,wheat flour,50.91,40,2036.3999999999999
+2021,1,Karachi,rice,99.43,8,795.44
+2021,1,Peshawar,rice,81.05,8,648.4
+2021,1,Karachi,chicken,186.85,6,1121.1
+2021,1,Peshawar,chicken,171.0,6,1026.0
+2021,1,Karachi,milk,120.0,30,3600.0
+2021,1,Peshawar,milk,121.85,30,3655.5
+2021,1,Karachi,eggs,180.41,4,721.64
+2021,1,Peshawar,eggs,180.0,4,720.0
+2021,1,Karachi,pulse masoor,157.77,2,315.54
+2021,1,Peshawar,pulse masoor,158.66,2,317.32
+2021,1,Karachi,pulse gram,157.71,2,315.42
+2021,1,Peshawar,pulse gram,150.0,2,300.0
+2021,1,Karachi,potatoes,40.58,6,243.48
+2021,1,Peshawar,potatoes,48.78,6,292.68
+2021,1,Karachi,onions,39.71,5,198.55
+2021,1,Peshawar,onions,48.78,5,243.9
+2021,1,Karachi,tomatoes,67.44,4,269.76
+2021,1,Peshawar,tomatoes,73.19,4,292.76
+2021,1,Karachi,sugar,94.17,6,565.02
+2021,1,Peshawar,sugar,95.0,6,570.0
+2021,2,Islamabad,wheat flour,43.21,40,1728.4
+2021,2,Lahore,wheat flour,43.0,40,1720.0
+2021,2,Islamabad,rice,109.0,8,872.0
+2021,2,Lahore,rice,76.87,8,614.96
+2021,2,Islamabad,chicken,241.54,6,1449.24
+2021,2,Lahore,chicken,218.0,6,1308.0
+2021,2,Islamabad,milk,120.41,30,3612.2999999999997
+2021,2,Lahore,milk,96.07,30,2882.1
+2021,2,Islamabad,eggs,153.68,4,614.72
+2021,2,Lahore,eggs,149.0,4,596.0
+2021,2,Islamabad,pulse masoor,178.2,2,356.4
+2021,2,Lahore,pulse masoor,158.44,2,316.88
+2021,2,Islamabad,pulse gram,173.86,2,347.72
+2021,2,Lahore,pulse gram,144.2,2,288.4
+2021,2,Islamabad,potatoes,53.13,6,318.78000000000003
+2021,2,Lahore,potatoes,39.46,6,236.76
+2021,2,Islamabad,onions,54.77,5,273.85
+2021,2,Lahore,onions,39.46,5,197.3
+2021,2,Islamabad,tomatoes,54.64,4,218.56
+2021,2,Lahore,tomatoes,38.39,4,153.56
+2021,2,Islamabad,sugar,97.72,6,586.3199999999999
+2021,2,Lahore,sugar,95.7,6,574.2
+2021,2,Karachi,wheat flour,64.6,40,2584.0
+2021,2,Peshawar,wheat flour,50.95,40,2038.0
+2021,2,Karachi,rice,104.95,8,839.6
+2021,2,Peshawar,rice,90.0,8,720.0
+2021,2,Karachi,chicken,271.15,6,1626.8999999999999
+2021,2,Peshawar,chicken,231.0,6,1386.0
+2021,2,Karachi,milk,120.0,30,3600.0
+2021,2,Peshawar,milk,121.85,30,3655.5
+2021,2,Karachi,eggs,157.84,4,631.36
+2021,2,Peshawar,eggs,150.0,4,600.0
+2021,2,Karachi,pulse masoor,157.46,2,314.92
+2021,2,Peshawar,pulse masoor,160.0,2,320.0
+2021,2,Karachi,pulse gram,158.35,2,316.7
+2021,2,Peshawar,pulse gram,150.0,2,300.0
+2021,2,Karachi,potatoes,33.1,6,198.60000000000002
+2021,2,Peshawar,potatoes,42.03,6,252.18
+2021,2,Karachi,onions,37.07,5,185.35
+2021,2,Peshawar,onions,42.03,5,210.15
+2021,2,Karachi,tomatoes,24.74,4,98.96
+2021,2,Peshawar,tomatoes,36.34,4,145.36
+2021,2,Karachi,sugar,94.84,6,569.04
+2021,2,Peshawar,sugar,95.0,6,570.0
+2021,3,Islamabad,wheat flour,43.33,40,1733.1999999999998
+2021,3,Lahore,wheat flour,43.0,40,1720.0
+2021,3,Islamabad,rice,109.0,8,872.0
+2021,3,Lahore,rice,80.46,8,643.68
+2021,3,Islamabad,chicken,230.26,6,1381.56
+2021,3,Lahore,chicken,206.0,6,1236.0
+2021,3,Islamabad,milk,127.01,30,3810.3
+2021,3,Lahore,milk,96.07,30,2882.1
+2021,3,Islamabad,eggs,170.0,4,680.0
+2021,3,Lahore,eggs,166.0,4,664.0
+2021,3,Islamabad,pulse masoor,179.86,2,359.72
+2021,3,Lahore,pulse masoor,158.44,2,316.88
+2021,3,Islamabad,pulse gram,177.22,2,354.44
+2021,3,Lahore,pulse gram,144.2,2,288.4
+2021,3,Islamabad,potatoes,60.0,6,360.0
+2021,3,Lahore,potatoes,46.82,6,280.92
+2021,3,Islamabad,onions,53.95,5,269.75
+2021,3,Lahore,onions,34.47,5,172.35
+2021,3,Islamabad,tomatoes,61.56,4,246.24
+2021,3,Lahore,tomatoes,44.4,4,177.6
+2021,3,Islamabad,sugar,101.64,6,609.84
+2021,3,Lahore,sugar,100.0,6,600.0
+2021,3,Karachi,wheat flour,64.66,40,2586.3999999999996
+2021,3,Peshawar,wheat flour,49.35,40,1974.0
+2021,3,Karachi,rice,108.65,8,869.2
+2021,3,Peshawar,rice,90.0,8,720.0
+2021,3,Karachi,chicken,265.66,6,1593.96
+2021,3,Peshawar,chicken,231.0,6,1386.0
+2021,3,Karachi,milk,126.88,30,3806.3999999999996
+2021,3,Peshawar,milk,121.85,30,3655.5
+2021,3,Karachi,eggs,164.67,4,658.68
+2021,3,Peshawar,eggs,180.0,4,720.0
+2021,3,Karachi,pulse masoor,161.27,2,322.54
+2021,3,Peshawar,pulse masoor,160.0,2,320.0
+2021,3,Karachi,pulse gram,163.59,2,327.18
+2021,3,Peshawar,pulse gram,160.0,2,320.0
+2021,3,Karachi,potatoes,36.46,6,218.76
+2021,3,Peshawar,potatoes,48.27,6,289.62
+2021,3,Karachi,onions,34.74,5,173.70000000000002
+2021,3,Peshawar,onions,45.28,5,226.4
+2021,3,Karachi,tomatoes,27.59,4,110.36
+2021,3,Peshawar,tomatoes,46.42,4,185.68
+2021,3,Karachi,sugar,100.47,6,602.8199999999999
+2021,3,Peshawar,sugar,100.0,6,600.0
+2021,4,Islamabad,wheat flour,43.21,40,1728.4
+2021,4,Lahore,wheat flour,43.0,40,1720.0
+2021,4,Islamabad,rice,109.0,8,872.0
+2021,4,Lahore,rice,80.46,8,643.68
+2021,4,Islamabad,chicken,265.67,6,1594.02
+2021,4,Lahore,chicken,242.0,6,1452.0
+2021,4,Islamabad,milk,127.01,30,3810.3
+2021,4,Lahore,milk,96.07,30,2882.1
+2021,4,Islamabad,eggs,170.56,4,682.24
+2021,4,Lahore,eggs,166.0,4,664.0
+2021,4,Islamabad,pulse masoor,174.93,2,349.86
+2021,4,Lahore,pulse masoor,158.44,2,316.88
+2021,4,Islamabad,pulse gram,168.9,2,337.8
+2021,4,Lahore,pulse gram,145.54,2,291.08
+2021,4,Islamabad,potatoes,64.7,6,388.20000000000005
+2021,4,Lahore,potatoes,57.8,6,346.79999999999995
+2021,4,Islamabad,onions,51.54,5,257.7
+2021,4,Lahore,onions,31.72,5,158.6
+2021,4,Islamabad,tomatoes,81.59,4,326.36
+2021,4,Lahore,tomatoes,73.1,4,292.4
+2021,4,Islamabad,sugar,100.0,6,600.0
+2021,4,Lahore,sugar,97.84,6,587.04
+2021,4,Karachi,wheat flour,59.9,40,2396.0
+2021,4,Peshawar,wheat flour,48.14,40,1925.6
+2021,4,Karachi,rice,110.79,8,886.32
+2021,4,Peshawar,rice,90.0,8,720.0
+2021,4,Karachi,chicken,298.72,6,1792.3200000000002
+2021,4,Peshawar,chicken,261.0,6,1566.0
+2021,4,Karachi,milk,127.81,30,3834.3
+2021,4,Peshawar,milk,125.15,30,3754.5
+2021,4,Karachi,eggs,166.03,4,664.12
+2021,4,Peshawar,eggs,170.0,4,680.0
+2021,4,Karachi,pulse masoor,162.23,2,324.46
+2021,4,Peshawar,pulse masoor,140.0,2,280.0
+2021,4,Karachi,pulse gram,163.14,2,326.28
+2021,4,Peshawar,pulse gram,150.0,2,300.0
+2021,4,Karachi,potatoes,39.29,6,235.74
+2021,4,Peshawar,potatoes,56.29,6,337.74
+2021,4,Karachi,onions,33.56,5,167.8
+2021,4,Peshawar,onions,42.25,5,211.25
+2021,4,Karachi,tomatoes,46.24,4,184.96
+2021,4,Peshawar,tomatoes,66.49,4,265.96
+2021,4,Karachi,sugar,98.67,6,592.02
+2021,4,Peshawar,sugar,100.0,6,600.0
+2021,5,Islamabad,wheat flour,54.94,40,2197.6
+2021,5,Lahore,wheat flour,53.07,40,2122.8
+2021,5,Islamabad,rice,109.0,8,872.0
+2021,5,Lahore,rice,88.78,8,710.24
+2021,5,Islamabad,chicken,285.71,6,1714.2599999999998
+2021,5,Lahore,chicken,267.0,6,1602.0
+2021,5,Islamabad,milk,127.01,30,3810.3
+2021,5,Lahore,milk,96.07,30,2882.1
+2021,5,Islamabad,eggs,146.22,4,584.88
+2021,5,Lahore,eggs,136.0,4,544.0
+2021,5,Islamabad,pulse masoor,174.93,2,349.86
+2021,5,Lahore,pulse masoor,158.44,2,316.88
+2021,5,Islamabad,pulse gram,168.9,2,337.8
+2021,5,Lahore,pulse gram,145.54,2,291.08
+2021,5,Islamabad,potatoes,62.25,6,373.5
+2021,5,Lahore,potatoes,51.32,6,307.92
+2021,5,Islamabad,onions,47.85,5,239.25
+2021,5,Lahore,onions,26.51,5,132.55
+2021,5,Islamabad,tomatoes,55.48,4,221.92
+2021,5,Lahore,tomatoes,29.96,4,119.84
+2021,5,Islamabad,sugar,100.82,6,604.92
+2021,5,Lahore,sugar,85.0,6,510.0
+2021,5,Karachi,wheat flour,64.51,40,2580.4
+2021,5,Peshawar,wheat flour,47.37,40,1894.8
+2021,5,Karachi,rice,110.79,8,886.32
+2021,5,Peshawar,rice,90.0,8,720.0
+2021,5,Karachi,chicken,317.28,6,1903.6799999999998
+2021,5,Peshawar,chicken,276.0,6,1656.0
+2021,5,Karachi,milk,128.43,30,3852.9
+2021,5,Peshawar,milk,125.15,30,3754.5
+2021,5,Karachi,eggs,145.33,4,581.32
+2021,5,Peshawar,eggs,153.26,4,613.04
+2021,5,Karachi,pulse masoor,158.7,2,317.4
+2021,5,Peshawar,pulse masoor,140.0,2,280.0
+2021,5,Karachi,pulse gram,159.91,2,319.82
+2021,5,Peshawar,pulse gram,150.0,2,300.0
+2021,5,Karachi,potatoes,40.0,6,240.0
+2021,5,Peshawar,potatoes,55.33,6,331.98
+2021,5,Karachi,onions,32.37,5,161.85
+2021,5,Peshawar,onions,35.2,5,176.0
+2021,5,Karachi,tomatoes,36.05,4,144.2
+2021,5,Peshawar,tomatoes,35.81,4,143.24
+2021,5,Karachi,sugar,99.94,6,599.64
+2021,5,Peshawar,sugar,100.0,6,600.0
+2021,6,Islamabad,wheat flour,57.92,40,2316.8
+2021,6,Lahore,wheat flour,53.5,40,2140.0
+2021,6,Islamabad,rice,109.0,8,872.0
+2021,6,Lahore,rice,88.78,8,710.24
+2021,6,Islamabad,chicken,213.25,6,1279.5
+2021,6,Lahore,chicken,189.0,6,1134.0
+2021,6,Islamabad,milk,129.51,30,3885.2999999999997
+2021,6,Lahore,milk,96.07,30,2882.1
+2021,6,Islamabad,eggs,155.24,4,620.96
+2021,6,Lahore,eggs,153.0,4,612.0
+2021,6,Islamabad,pulse masoor,173.22,2,346.44
+2021,6,Lahore,pulse masoor,158.44,2,316.88
+2021,6,Islamabad,pulse gram,159.8,2,319.6
+2021,6,Lahore,pulse gram,135.15,2,270.3
+2021,6,Islamabad,potatoes,58.2,6,349.20000000000005
+2021,6,Lahore,potatoes,53.6,6,321.6
+2021,6,Islamabad,onions,43.09,5,215.45000000000002
+2021,6,Lahore,onions,39.0,5,195.0
+2021,6,Islamabad,tomatoes,42.29,4,169.16
+2021,6,Lahore,tomatoes,31.75,4,127.0
+2021,6,Islamabad,sugar,100.0,6,600.0
+2021,6,Lahore,sugar,100.0,6,600.0
+2021,6,Karachi,wheat flour,61.44,40,2457.6
+2021,6,Peshawar,wheat flour,54.11,40,2164.4
+2021,6,Karachi,rice,112.94,8,903.52
+2021,6,Peshawar,rice,90.0,8,720.0
+2021,6,Karachi,chicken,204.07,6,1224.42
+2021,6,Peshawar,chicken,211.0,6,1266.0
+2021,6,Karachi,milk,128.43,30,3852.9
+2021,6,Peshawar,milk,126.48,30,3794.4
+2021,6,Karachi,eggs,155.27,4,621.08
+2021,6,Peshawar,eggs,150.0,4,600.0
+2021,6,Karachi,pulse masoor,158.04,2,316.08
+2021,6,Peshawar,pulse masoor,150.0,2,300.0
+2021,6,Karachi,pulse gram,158.7,2,317.4
+2021,6,Peshawar,pulse gram,150.0,2,300.0
+2021,6,Karachi,potatoes,38.29,6,229.74
+2021,6,Peshawar,potatoes,53.13,6,318.78000000000003
+2021,6,Karachi,onions,32.3,5,161.5
+2021,6,Peshawar,onions,30.97,5,154.85
+2021,6,Karachi,tomatoes,47.25,4,189.0
+2021,6,Peshawar,tomatoes,29.4,4,117.6
+2021,6,Karachi,sugar,100.64,6,603.84
+2021,6,Peshawar,sugar,96.0,6,576.0
+2021,7,Islamabad,wheat flour,58.58,40,2343.2
+2021,7,Lahore,wheat flour,54.93,40,2197.2
+2021,7,Islamabad,rice,109.0,8,872.0
+2021,7,Lahore,rice,88.78,8,710.24
+2021,7,Islamabad,chicken,192.25,6,1153.5
+2021,7,Lahore,chicken,169.0,6,1014.0
+2021,7,Islamabad,milk,129.51,30,3885.2999999999997
+2021,7,Lahore,milk,96.07,30,2882.1
+2021,7,Islamabad,eggs,162.86,4,651.44
+2021,7,Lahore,eggs,157.0,4,628.0
+2021,7,Islamabad,pulse masoor,173.22,2,346.44
+2021,7,Lahore,pulse masoor,158.44,2,316.88
+2021,7,Islamabad,pulse gram,159.8,2,319.6
+2021,7,Lahore,pulse gram,135.15,2,270.3
+2021,7,Islamabad,potatoes,64.7,6,388.20000000000005
+2021,7,Lahore,potatoes,55.49,6,332.94
+2021,7,Islamabad,onions,58.96,5,294.8
+2021,7,Lahore,onions,55.01,5,275.05
+2021,7,Islamabad,tomatoes,74.61,4,298.44
+2021,7,Lahore,tomatoes,73.65,4,294.6
+2021,7,Islamabad,sugar,106.14,6,636.84
+2021,7,Lahore,sugar,105.0,6,630.0
+2021,7,Karachi,wheat flour,62.01,40,2480.4
+2021,7,Peshawar,wheat flour,55.94,40,2237.6
+2021,7,Karachi,rice,116.19,8,929.52
+2021,7,Peshawar,rice,100.0,8,800.0
+2021,7,Karachi,chicken,183.1,6,1098.6
+2021,7,Peshawar,chicken,186.0,6,1116.0
+2021,7,Karachi,milk,128.43,30,3852.9
+2021,7,Peshawar,milk,126.48,30,3794.4
+2021,7,Karachi,eggs,161.78,4,647.12
+2021,7,Peshawar,eggs,163.27,4,653.08
+2021,7,Karachi,pulse masoor,156.21,2,312.42
+2021,7,Peshawar,pulse masoor,150.0,2,300.0
+2021,7,Karachi,pulse gram,155.66,2,311.32
+2021,7,Peshawar,pulse gram,150.0,2,300.0
+2021,7,Karachi,potatoes,40.47,6,242.82
+2021,7,Peshawar,potatoes,53.13,6,318.78000000000003
+2021,7,Karachi,onions,41.95,5,209.75
+2021,7,Peshawar,onions,41.0,5,205.0
+2021,7,Karachi,tomatoes,75.81,4,303.24
+2021,7,Peshawar,tomatoes,51.02,4,204.08
+2021,7,Karachi,sugar,106.64,6,639.84
+2021,7,Peshawar,sugar,103.55,6,621.3
+2021,8,Islamabad,wheat flour,58.33,40,2333.2
+2021,8,Lahore,wheat flour,55.02,40,2200.8
+2021,8,Islamabad,rice,109.0,8,872.0
+2021,8,Lahore,rice,88.78,8,710.24
+2021,8,Islamabad,chicken,160.15,6,960.9000000000001
+2021,8,Lahore,chicken,141.0,6,846.0
+2021,8,Islamabad,milk,129.51,30,3885.2999999999997
+2021,8,Lahore,milk,101.83,30,3054.9
+2021,8,Islamabad,eggs,158.56,4,634.24
+2021,8,Lahore,eggs,152.0,4,608.0
+2021,8,Islamabad,pulse masoor,171.53,2,343.06
+2021,8,Lahore,pulse masoor,166.54,2,333.08
+2021,8,Islamabad,pulse gram,156.49,2,312.98
+2021,8,Lahore,pulse gram,135.62,2,271.24
+2021,8,Islamabad,potatoes,66.27,6,397.62
+2021,8,Lahore,potatoes,54.54,6,327.24
+2021,8,Islamabad,onions,56.33,5,281.65
+2021,8,Lahore,onions,49.38,5,246.9
+2021,8,Islamabad,tomatoes,108.75,4,435.0
+2021,8,Lahore,tomatoes,84.57,4,338.28
+2021,8,Islamabad,sugar,108.31,6,649.86
+2021,8,Lahore,sugar,106.17,6,637.02
+2021,8,Karachi,wheat flour,62.74,40,2509.6
+2021,8,Peshawar,wheat flour,55.83,40,2233.2
+2021,8,Karachi,rice,116.19,8,929.52
+2021,8,Peshawar,rice,100.0,8,800.0
+2021,8,Karachi,chicken,167.9,6,1007.4000000000001
+2021,8,Peshawar,chicken,161.0,6,966.0
+2021,8,Karachi,milk,128.74,30,3862.2000000000003
+2021,8,Peshawar,milk,126.48,30,3794.4
+2021,8,Karachi,eggs,161.62,4,646.48
+2021,8,Peshawar,eggs,160.0,4,640.0
+2021,8,Karachi,pulse masoor,158.06,2,316.12
+2021,8,Peshawar,pulse masoor,150.0,2,300.0
+2021,8,Karachi,pulse gram,158.35,2,316.7
+2021,8,Peshawar,pulse gram,150.0,2,300.0
+2021,8,Karachi,potatoes,39.5,6,237.0
+2021,8,Peshawar,potatoes,55.33,6,331.98
+2021,8,Karachi,onions,40.82,5,204.1
+2021,8,Peshawar,onions,50.0,5,250.0
+2021,8,Karachi,tomatoes,79.92,4,319.68
+2021,8,Peshawar,tomatoes,72.11,4,288.44
+2021,8,Karachi,sugar,107.64,6,645.84
+2021,8,Peshawar,sugar,103.55,6,621.3
+2021,9,Islamabad,wheat flour,63.54,40,2541.6
+2021,9,Lahore,wheat flour,60.81,40,2432.4
+2021,9,Islamabad,rice,109.0,8,872.0
+2021,9,Lahore,rice,89.51,8,716.08
+2021,9,Islamabad,chicken,213.67,6,1282.02
+2021,9,Lahore,chicken,201.0,6,1206.0
+2021,9,Islamabad,milk,129.51,30,3885.2999999999997
+2021,9,Lahore,milk,101.83,30,3054.9
+2021,9,Islamabad,eggs,180.63,4,722.52
+2021,9,Lahore,eggs,179.0,4,716.0
+2021,9,Islamabad,pulse masoor,193.89,2,387.78
+2021,9,Lahore,pulse masoor,185.62,2,371.24
+2021,9,Islamabad,pulse gram,162.24,2,324.48
+2021,9,Lahore,pulse gram,142.79,2,285.58
+2021,9,Islamabad,potatoes,62.36,6,374.15999999999997
+2021,9,Lahore,potatoes,50.44,6,302.64
+2021,9,Islamabad,onions,76.52,5,382.59999999999997
+2021,9,Lahore,onions,60.44,5,302.2
+2021,9,Islamabad,tomatoes,63.46,4,253.84
+2021,9,Lahore,tomatoes,58.89,4,235.56
+2021,9,Islamabad,sugar,109.66,6,657.96
+2021,9,Lahore,sugar,110.0,6,660.0
+2021,9,Karachi,wheat flour,69.29,40,2771.6000000000004
+2021,9,Peshawar,wheat flour,61.5,40,2460.0
+2021,9,Karachi,rice,116.19,8,929.52
+2021,9,Peshawar,rice,95.0,8,760.0
+2021,9,Karachi,chicken,236.85,6,1421.1
+2021,9,Peshawar,chicken,211.0,6,1266.0
+2021,9,Karachi,milk,128.74,30,3862.2000000000003
+2021,9,Peshawar,milk,126.48,30,3794.4
+2021,9,Karachi,eggs,179.39,4,717.56
+2021,9,Peshawar,eggs,180.0,4,720.0
+2021,9,Karachi,pulse masoor,187.05,2,374.1
+2021,9,Peshawar,pulse masoor,180.0,2,360.0
+2021,9,Karachi,pulse gram,166.01,2,332.02
+2021,9,Peshawar,pulse gram,150.0,2,300.0
+2021,9,Karachi,potatoes,39.84,6,239.04000000000002
+2021,9,Peshawar,potatoes,46.0,6,276.0
+2021,9,Karachi,onions,56.77,5,283.85
+2021,9,Peshawar,onions,57.3,5,286.5
+2021,9,Karachi,tomatoes,64.73,4,258.92
+2021,9,Peshawar,tomatoes,46.0,4,184.0
+2021,9,Karachi,sugar,110.89,6,665.34
+2021,9,Peshawar,sugar,108.66,6,651.96
+2021,10,Islamabad,wheat flour,55.0,40,2200.0
+2021,10,Lahore,wheat flour,55.0,40,2200.0
+2021,10,Islamabad,rice,109.0,8,872.0
+2021,10,Lahore,rice,91.14,8,729.12
+2021,10,Islamabad,chicken,255.83,6,1534.98
+2021,10,Lahore,chicken,240.0,6,1440.0
+2021,10,Islamabad,milk,129.51,30,3885.2999999999997
+2021,10,Lahore,milk,102.3,30,3069.0
+2021,10,Islamabad,eggs,168.56,4,674.24
+2021,10,Lahore,eggs,162.0,4,648.0
+2021,10,Islamabad,pulse masoor,197.37,2,394.74
+2021,10,Lahore,pulse masoor,185.62,2,371.24
+2021,10,Islamabad,pulse gram,158.09,2,316.18
+2021,10,Lahore,pulse gram,142.79,2,285.58
+2021,10,Islamabad,potatoes,69.64,6,417.84000000000003
+2021,10,Lahore,potatoes,62.7,6,376.20000000000005
+2021,10,Islamabad,onions,61.56,5,307.8
+2021,10,Lahore,onions,52.67,5,263.35
+2021,10,Islamabad,tomatoes,64.95,4,259.8
+2021,10,Lahore,tomatoes,65.52,4,262.08
+2021,10,Islamabad,sugar,107.73,6,646.38
+2021,10,Lahore,sugar,96.85,6,581.0999999999999
+2021,10,Karachi,wheat flour,73.47,40,2938.8
+2021,10,Peshawar,wheat flour,55.0,40,2200.0
+2021,10,Karachi,rice,116.8,8,934.4
+2021,10,Peshawar,rice,95.0,8,760.0
+2021,10,Karachi,chicken,283.12,6,1698.72
+2021,10,Peshawar,chicken,261.0,6,1566.0
+2021,10,Karachi,milk,129.06,30,3871.8
+2021,10,Peshawar,milk,127.53,30,3825.9
+2021,10,Karachi,eggs,174.78,4,699.12
+2021,10,Peshawar,eggs,180.0,4,720.0
+2021,10,Karachi,pulse masoor,190.96,2,381.92
+2021,10,Peshawar,pulse masoor,180.0,2,360.0
+2021,10,Karachi,pulse gram,163.95,2,327.9
+2021,10,Peshawar,pulse gram,150.0,2,300.0
+2021,10,Karachi,potatoes,44.87,6,269.21999999999997
+2021,10,Peshawar,potatoes,60.0,6,360.0
+2021,10,Karachi,onions,54.92,5,274.6
+2021,10,Peshawar,onions,51.02,5,255.10000000000002
+2021,10,Karachi,tomatoes,74.42,4,297.68
+2021,10,Peshawar,tomatoes,60.0,4,240.0
+2021,10,Karachi,sugar,108.68,6,652.08
+2021,10,Peshawar,sugar,103.0,6,618.0
+2022,2,Islamabad,wheat flour,55.0,40,2200.0
+2022,2,Lahore,wheat flour,55.0,40,2200.0
+2022,2,Islamabad,rice,112.36,8,898.88
+2022,2,Lahore,rice,98.51,8,788.08
+2022,2,Islamabad,chicken,220.82,6,1324.92
+2022,2,Lahore,chicken,206.0,6,1236.0
+2022,2,Islamabad,milk,134.91,30,4047.2999999999997
+2022,2,Lahore,milk,110.7,30,3321.0
+2022,2,Islamabad,eggs,148.65,4,594.6
+2022,2,Lahore,eggs,144.0,4,576.0
+2022,2,Islamabad,pulse masoor,223.14,2,446.28
+2022,2,Lahore,pulse masoor,217.99,2,435.98
+2022,2,Islamabad,pulse gram,179.69,2,359.38
+2022,2,Lahore,pulse gram,160.7,2,321.4
+2022,2,Islamabad,potatoes,46.71,6,280.26
+2022,2,Lahore,potatoes,41.74,6,250.44
+2022,2,Islamabad,onions,42.29,5,211.45
+2022,2,Lahore,onions,39.41,5,197.04999999999998
+2022,2,Islamabad,tomatoes,131.72,4,526.88
+2022,2,Lahore,tomatoes,146.08,4,584.32
+2022,2,Islamabad,sugar,89.74,6,538.4399999999999
+2022,2,Lahore,sugar,90.0,6,540.0
+2022,2,Karachi,wheat flour,55.59,40,2223.6000000000004
+2022,2,Peshawar,wheat flour,55.0,40,2200.0
+2022,2,Karachi,rice,123.14,8,985.12
+2022,2,Peshawar,rice,115.0,8,920.0
+2022,2,Karachi,chicken,252.04,6,1512.24
+2022,2,Peshawar,chicken,221.0,6,1326.0
+2022,2,Karachi,milk,139.37,30,4181.1
+2022,2,Peshawar,milk,133.98,30,4019.3999999999996
+2022,2,Karachi,eggs,153.42,4,613.68
+2022,2,Peshawar,eggs,166.6,4,666.4
+2022,2,Karachi,pulse masoor,227.96,2,455.92
+2022,2,Peshawar,pulse masoor,205.0,2,410.0
+2022,2,Karachi,pulse gram,177.17,2,354.34
+2022,2,Peshawar,pulse gram,165.0,2,330.0
+2022,2,Karachi,potatoes,35.95,6,215.70000000000002
+2022,2,Peshawar,potatoes,40.0,6,240.0
+2022,2,Karachi,onions,34.72,5,173.6
+2022,2,Peshawar,onions,38.62,5,193.1
+2022,2,Karachi,tomatoes,142.23,4,568.92
+2022,2,Peshawar,tomatoes,128.76,4,515.04
+2022,2,Karachi,sugar,87.83,6,526.98
+2022,2,Peshawar,sugar,88.0,6,528.0
+2022,3,Islamabad,wheat flour,55.0,40,2200.0
+2022,3,Lahore,wheat flour,55.0,40,2200.0
+2022,3,Islamabad,rice,112.36,8,898.88
+2022,3,Lahore,rice,98.51,8,788.08
+2022,3,Islamabad,chicken,270.83,6,1624.98
+2022,3,Lahore,chicken,254.0,6,1524.0
+2022,3,Islamabad,milk,138.28,30,4148.4
+2022,3,Lahore,milk,110.7,30,3321.0
+2022,3,Islamabad,eggs,140.05,4,560.2
+2022,3,Lahore,eggs,136.0,4,544.0
+2022,3,Islamabad,pulse masoor,223.14,2,446.28
+2022,3,Lahore,pulse masoor,217.99,2,435.98
+2022,3,Islamabad,pulse gram,179.69,2,359.38
+2022,3,Lahore,pulse gram,160.7,2,321.4
+2022,3,Islamabad,potatoes,49.83,6,298.98
+2022,3,Lahore,potatoes,35.85,6,215.10000000000002
+2022,3,Islamabad,onions,52.33,5,261.65
+2022,3,Lahore,onions,39.49,5,197.45000000000002
+2022,3,Islamabad,tomatoes,85.42,4,341.68
+2022,3,Lahore,tomatoes,76.03,4,304.12
+2022,3,Islamabad,sugar,89.49,6,536.9399999999999
+2022,3,Lahore,sugar,90.0,6,540.0
+2022,3,Karachi,wheat flour,56.22,40,2248.8
+2022,3,Peshawar,wheat flour,55.0,40,2200.0
+2022,3,Karachi,rice,124.0,8,992.0
+2022,3,Peshawar,rice,115.0,8,920.0
+2022,3,Karachi,chicken,316.2,6,1897.1999999999998
+2022,3,Peshawar,chicken,266.0,6,1596.0
+2022,3,Karachi,milk,148.13,30,4443.9
+2022,3,Peshawar,milk,136.22,30,4086.6
+2022,3,Karachi,eggs,137.66,4,550.64
+2022,3,Peshawar,eggs,141.08,4,564.32
+2022,3,Karachi,pulse masoor,226.45,2,452.9
+2022,3,Peshawar,pulse masoor,205.0,2,410.0
+2022,3,Karachi,pulse gram,176.86,2,353.72
+2022,3,Peshawar,pulse gram,165.0,2,330.0
+2022,3,Karachi,potatoes,36.09,6,216.54000000000002
+2022,3,Peshawar,potatoes,41.0,6,246.0
+2022,3,Karachi,onions,35.49,5,177.45000000000002
+2022,3,Peshawar,onions,50.0,5,250.0
+2022,3,Karachi,tomatoes,66.95,4,267.8
+2022,3,Peshawar,tomatoes,72.11,4,288.44
+2022,3,Karachi,sugar,87.6,6,525.5999999999999
+2022,3,Peshawar,sugar,88.22,6,529.3199999999999
+2022,4,Islamabad,wheat flour,55.0,40,2200.0
+2022,4,Lahore,wheat flour,55.0,40,2200.0
+2022,4,Islamabad,rice,115.32,8,922.56
+2022,4,Lahore,rice,98.51,8,788.08
+2022,4,Islamabad,chicken,270.83,6,1624.98
+2022,4,Lahore,chicken,246.0,6,1476.0
+2022,4,Islamabad,milk,139.14,30,4174.2
+2022,4,Lahore,milk,110.7,30,3321.0
+2022,4,Islamabad,eggs,136.23,4,544.92
+2022,4,Lahore,eggs,134.0,4,536.0
+2022,4,Islamabad,pulse masoor,229.82,2,459.64
+2022,4,Lahore,pulse masoor,226.58,2,453.16
+2022,4,Islamabad,pulse gram,179.69,2,359.38
+2022,4,Lahore,pulse gram,160.7,2,321.4
+2022,4,Islamabad,potatoes,48.75,6,292.5
+2022,4,Lahore,potatoes,40.43,6,242.57999999999998
+2022,4,Islamabad,onions,78.72,5,393.6
+2022,4,Lahore,onions,59.4,5,297.0
+2022,4,Islamabad,tomatoes,131.51,4,526.04
+2022,4,Lahore,tomatoes,142.65,4,570.6
+2022,4,Islamabad,sugar,87.81,6,526.86
+2022,4,Lahore,sugar,90.0,6,540.0
+2022,4,Karachi,wheat flour,71.72,40,2868.8
+2022,4,Peshawar,wheat flour,40.0,40,1600.0
+2022,4,Karachi,rice,124.0,8,992.0
+2022,4,Peshawar,rice,105.0,8,840.0
+2022,4,Karachi,chicken,292.29,6,1753.7400000000002
+2022,4,Peshawar,chicken,261.0,6,1566.0
+2022,4,Karachi,milk,148.13,30,4443.9
+2022,4,Peshawar,milk,137.35,30,4120.5
+2022,4,Karachi,eggs,138.75,4,555.0
+2022,4,Peshawar,eggs,130.0,4,520.0
+2022,4,Karachi,pulse masoor,225.85,2,451.7
+2022,4,Peshawar,pulse masoor,205.0,2,410.0
+2022,4,Karachi,pulse gram,176.86,2,353.72
+2022,4,Peshawar,pulse gram,165.0,2,330.0
+2022,4,Karachi,potatoes,36.56,6,219.36
+2022,4,Peshawar,potatoes,47.58,6,285.48
+2022,4,Karachi,onions,48.39,5,241.95
+2022,4,Peshawar,onions,68.86,5,344.3
+2022,4,Karachi,tomatoes,120.24,4,480.96
+2022,4,Peshawar,tomatoes,99.67,4,398.68
+2022,4,Karachi,sugar,88.06,6,528.36
+2022,4,Peshawar,sugar,87.88,6,527.28
+2022,5,Islamabad,wheat flour,74.14,40,2965.6
+2022,5,Lahore,wheat flour,65.71,40,2628.3999999999996
+2022,5,Islamabad,rice,115.32,8,922.56
+2022,5,Lahore,rice,101.83,8,814.64
+2022,5,Islamabad,chicken,300.41,6,1802.46
+2022,5,Lahore,chicken,276.0,6,1656.0
+2022,5,Islamabad,milk,139.14,30,4174.2
+2022,5,Lahore,milk,110.7,30,3321.0
+2022,5,Islamabad,eggs,154.81,4,619.24
+2022,5,Lahore,eggs,152.0,4,608.0
+2022,5,Islamabad,pulse masoor,240.61,2,481.22
+2022,5,Lahore,pulse masoor,240.93,2,481.86
+2022,5,Islamabad,pulse gram,190.51,2,381.02
+2022,5,Lahore,pulse gram,160.7,2,321.4
+2022,5,Islamabad,potatoes,44.42,6,266.52
+2022,5,Lahore,potatoes,32.13,6,192.78000000000003
+2022,5,Islamabad,onions,85.51,5,427.55
+2022,5,Lahore,onions,80.45,5,402.25
+2022,5,Islamabad,tomatoes,105.09,4,420.36
+2022,5,Lahore,tomatoes,80.9,4,323.6
+2022,5,Islamabad,sugar,86.72,6,520.3199999999999
+2022,5,Lahore,sugar,87.11,6,522.66
+2022,5,Karachi,wheat flour,73.47,40,2938.8
+2022,5,Peshawar,wheat flour,68.89,40,2755.6
+2022,5,Karachi,rice,126.01,8,1008.08
+2022,5,Peshawar,rice,105.0,8,840.0
+2022,5,Karachi,chicken,345.38,6,2072.2799999999997
+2022,5,Peshawar,chicken,291.0,6,1746.0
+2022,5,Karachi,milk,147.51,30,4425.299999999999
+2022,5,Peshawar,milk,137.35,30,4120.5
+2022,5,Karachi,eggs,155.98,4,623.92
+2022,5,Peshawar,eggs,140.0,4,560.0
+2022,5,Karachi,pulse masoor,246.17,2,492.34
+2022,5,Peshawar,pulse masoor,228.88,2,457.76
+2022,5,Karachi,pulse gram,182.29,2,364.58
+2022,5,Peshawar,pulse gram,174.37,2,348.74
+2022,5,Karachi,potatoes,37.83,6,226.98
+2022,5,Peshawar,potatoes,47.58,6,285.48
+2022,5,Karachi,onions,70.33,5,351.65
+2022,5,Peshawar,onions,78.82,5,394.09999999999997
+2022,5,Karachi,tomatoes,80.98,4,323.92
+2022,5,Peshawar,tomatoes,83.2,4,332.8
+2022,5,Karachi,sugar,86.75,6,520.5
+2022,5,Peshawar,sugar,85.11,6,510.65999999999997
+2022,6,Islamabad,wheat flour,49.0,40,1960.0
+2022,6,Lahore,wheat flour,49.0,40,1960.0
+2022,6,Islamabad,rice,129.07,8,1032.56
+2022,6,Lahore,rice,122.78,8,982.24
+2022,6,Islamabad,chicken,320.83,6,1924.98
+2022,6,Lahore,chicken,294.0,6,1764.0
+2022,6,Islamabad,milk,147.43,30,4422.900000000001
+2022,6,Lahore,milk,119.51,30,3585.3
+2022,6,Islamabad,eggs,185.22,4,740.88
+2022,6,Lahore,eggs,180.0,4,720.0
+2022,6,Islamabad,pulse masoor,284.56,2,569.12
+2022,6,Lahore,pulse masoor,294.26,2,588.52
+2022,6,Islamabad,pulse gram,202.1,2,404.2
+2022,6,Lahore,pulse gram,195.92,2,391.84
+2022,6,Islamabad,potatoes,61.56,6,369.36
+2022,6,Lahore,potatoes,53.9,6,323.4
+2022,6,Islamabad,onions,91.5,5,457.5
+2022,6,Lahore,onions,79.45,5,397.25
+2022,6,Islamabad,tomatoes,85.51,4,342.04
+2022,6,Lahore,tomatoes,82.27,4,329.08
+2022,6,Islamabad,sugar,93.22,6,559.3199999999999
+2022,6,Lahore,sugar,87.35,6,524.0999999999999
+2022,6,Karachi,wheat flour,83.89,40,3355.6
+2022,6,Peshawar,wheat flour,57.82,40,2312.8
+2022,6,Karachi,rice,138.08,8,1104.64
+2022,6,Peshawar,rice,120.0,8,960.0
+2022,6,Karachi,chicken,292.77,6,1756.62
+2022,6,Peshawar,chicken,316.0,6,1896.0
+2022,6,Karachi,milk,168.14,30,5044.2
+2022,6,Peshawar,milk,149.77,30,4493.1
+2022,6,Karachi,eggs,188.35,4,753.4
+2022,6,Peshawar,eggs,183.27,4,733.08
+2022,6,Karachi,pulse masoor,287.59,2,575.18
+2022,6,Peshawar,pulse masoor,270.0,2,540.0
+2022,6,Karachi,pulse gram,199.96,2,399.92
+2022,6,Peshawar,pulse gram,210.0,2,420.0
+2022,6,Karachi,potatoes,44.57,6,267.42
+2022,6,Peshawar,potatoes,59.42,6,356.52
+2022,6,Karachi,onions,74.29,5,371.45000000000005
+2022,6,Peshawar,onions,72.11,5,360.55
+2022,6,Karachi,tomatoes,83.43,4,333.72
+2022,6,Peshawar,tomatoes,57.62,4,230.48
+2022,6,Karachi,sugar,89.75,6,538.5
+2022,6,Peshawar,sugar,88.66,6,531.96
+2022,7,Islamabad,wheat flour,49.0,40,1960.0
+2022,7,Lahore,wheat flour,49.0,40,1960.0
+2022,7,Islamabad,rice,141.5,8,1132.0
+2022,7,Lahore,rice,123.24,8,985.92
+2022,7,Islamabad,chicken,318.67,6,1912.02
+2022,7,Lahore,chicken,264.0,6,1584.0
+2022,7,Islamabad,milk,150.75,30,4522.5
+2022,7,Lahore,milk,123.69,30,3710.7
+2022,7,Islamabad,eggs,200.78,4,803.12
+2022,7,Lahore,eggs,194.0,4,776.0
+2022,7,Islamabad,pulse masoor,301.89,2,603.78
+2022,7,Lahore,pulse masoor,294.26,2,588.52
+2022,7,Islamabad,pulse gram,233.79,2,467.58
+2022,7,Lahore,pulse gram,213.71,2,427.42
+2022,7,Islamabad,potatoes,71.45,6,428.70000000000005
+2022,7,Lahore,potatoes,55.3,6,331.79999999999995
+2022,7,Islamabad,onions,102.91,5,514.55
+2022,7,Lahore,onions,86.98,5,434.90000000000003
+2022,7,Islamabad,tomatoes,93.12,4,372.48
+2022,7,Lahore,tomatoes,79.15,4,316.6
+2022,7,Islamabad,sugar,90.41,6,542.46
+2022,7,Lahore,sugar,90.0,6,540.0
+2022,7,Karachi,wheat flour,94.44,40,3777.6
+2022,7,Peshawar,wheat flour,60.01,40,2400.4
+2022,7,Karachi,rice,138.66,8,1109.28
+2022,7,Peshawar,rice,120.0,8,960.0
+2022,7,Karachi,chicken,283.77,6,1702.62
+2022,7,Peshawar,chicken,286.0,6,1716.0
+2022,7,Karachi,milk,169.07,30,5072.099999999999
+2022,7,Peshawar,milk,157.64,30,4729.2
+2022,7,Karachi,eggs,199.17,4,796.68
+2022,7,Peshawar,eggs,200.0,4,800.0
+2022,7,Karachi,pulse masoor,313.12,2,626.24
+2022,7,Peshawar,pulse masoor,300.0,2,600.0
+2022,7,Karachi,pulse gram,237.14,2,474.28
+2022,7,Peshawar,pulse gram,236.62,2,473.24
+2022,7,Karachi,potatoes,48.61,6,291.65999999999997
+2022,7,Peshawar,potatoes,69.68,6,418.08000000000004
+2022,7,Karachi,onions,92.82,5,464.09999999999997
+2022,7,Peshawar,onions,82.12,5,410.6
+2022,7,Karachi,tomatoes,83.4,4,333.6
+2022,7,Peshawar,tomatoes,53.13,4,212.52
+2022,7,Karachi,sugar,90.73,6,544.38
+2022,7,Peshawar,sugar,90.18,6,541.08
+2022,8,Islamabad,wheat flour,49.0,40,1960.0
+2022,8,Lahore,wheat flour,49.0,40,1960.0
+2022,8,Islamabad,rice,142.31,8,1138.48
+2022,8,Lahore,rice,124.9,8,999.2
+2022,8,Islamabad,chicken,283.29,6,1699.7400000000002
+2022,8,Lahore,chicken,236.0,6,1416.0
+2022,8,Islamabad,milk,156.59,30,4697.7
+2022,8,Lahore,milk,129.24,30,3877.2000000000003
+2022,8,Islamabad,eggs,215.82,4,863.28
+2022,8,Lahore,eggs,211.0,4,844.0
+2022,8,Islamabad,pulse masoor,365.6,2,731.2
+2022,8,Lahore,pulse masoor,321.28,2,642.56
+2022,8,Islamabad,pulse gram,259.47,2,518.94
+2022,8,Lahore,pulse gram,221.63,2,443.26
+2022,8,Islamabad,potatoes,78.24,6,469.43999999999994
+2022,8,Lahore,potatoes,61.79,6,370.74
+2022,8,Islamabad,onions,124.07,5,620.3499999999999
+2022,8,Lahore,onions,88.68,5,443.40000000000003
+2022,8,Islamabad,tomatoes,163.07,4,652.28
+2022,8,Lahore,tomatoes,121.13,4,484.52
+2022,8,Islamabad,sugar,93.68,6,562.08
+2022,8,Lahore,sugar,89.76,6,538.5600000000001
+2022,8,Karachi,wheat flour,95.6,40,3824.0
+2022,8,Peshawar,wheat flour,49.0,40,1960.0
+2022,8,Karachi,rice,145.9,8,1167.2
+2022,8,Peshawar,rice,120.0,8,960.0
+2022,8,Karachi,chicken,301.81,6,1810.8600000000001
+2022,8,Peshawar,chicken,285.0,6,1710.0
+2022,8,Karachi,milk,169.07,30,5072.099999999999
+2022,8,Peshawar,milk,157.64,30,4729.2
+2022,8,Karachi,eggs,218.13,4,872.52
+2022,8,Peshawar,eggs,223.28,4,893.12
+2022,8,Karachi,pulse masoor,357.41,2,714.82
+2022,8,Peshawar,pulse masoor,314.41,2,628.82
+2022,8,Karachi,pulse gram,250.12,2,500.24
+2022,8,Peshawar,pulse gram,246.62,2,493.24
+2022,8,Karachi,potatoes,46.73,6,280.38
+2022,8,Peshawar,potatoes,66.49,6,398.93999999999994
+2022,8,Karachi,onions,75.95,5,379.75
+2022,8,Peshawar,onions,107.6,5,538.0
+2022,8,Karachi,tomatoes,128.71,4,514.84
+2022,8,Peshawar,tomatoes,116.46,4,465.84
+2022,8,Karachi,sugar,90.47,6,542.8199999999999
+2022,8,Peshawar,sugar,90.18,6,541.08
+2022,9,Islamabad,wheat flour,49.0,40,1960.0
+2022,9,Lahore,wheat flour,49.0,40,1960.0
+2022,9,Islamabad,rice,142.31,8,1138.48
+2022,9,Lahore,rice,124.9,8,999.2
+2022,9,Islamabad,chicken,274.93,6,1649.58
+2022,9,Lahore,chicken,236.0,6,1416.0
+2022,9,Islamabad,milk,159.14,30,4774.2
+2022,9,Lahore,milk,130.23,30,3906.8999999999996
+2022,9,Islamabad,eggs,238.74,4,954.96
+2022,9,Lahore,eggs,236.0,4,944.0
+2022,9,Islamabad,pulse masoor,362.5,2,725.0
+2022,9,Lahore,pulse masoor,324.48,2,648.96
+2022,9,Islamabad,pulse gram,259.47,2,518.94
+2022,9,Lahore,pulse gram,241.87,2,483.74
+2022,9,Islamabad,potatoes,85.51,6,513.0600000000001
+2022,9,Lahore,potatoes,67.35,6,404.09999999999997
+2022,9,Islamabad,onions,118.7,5,593.5
+2022,9,Lahore,onions,82.52,5,412.59999999999997
+2022,9,Islamabad,tomatoes,188.68,4,754.72
+2022,9,Lahore,tomatoes,164.16,4,656.64
+2022,9,Islamabad,sugar,93.68,6,562.08
+2022,9,Lahore,sugar,89.76,6,538.5600000000001
+2022,9,Karachi,wheat flour,115.84,40,4633.6
+2022,9,Peshawar,wheat flour,49.0,40,1960.0
+2022,9,Karachi,rice,153.38,8,1227.04
+2022,9,Peshawar,rice,120.0,8,960.0
+2022,9,Karachi,chicken,335.31,6,2011.8600000000001
+2022,9,Peshawar,chicken,270.0,6,1620.0
+2022,9,Karachi,milk,179.07,30,5372.099999999999
+2022,9,Peshawar,milk,163.04,30,4891.2
+2022,9,Karachi,eggs,249.24,4,996.96
+2022,9,Peshawar,eggs,239.95,4,959.8
+2022,9,Karachi,pulse masoor,331.26,2,662.52
+2022,9,Peshawar,pulse masoor,293.3,2,586.6
+2022,9,Karachi,pulse gram,268.26,2,536.52
+2022,9,Peshawar,pulse gram,257.74,2,515.48
+2022,9,Karachi,potatoes,63.42,6,380.52
+2022,9,Peshawar,potatoes,76.52,6,459.12
+2022,9,Karachi,onions,77.24,5,386.2
+2022,9,Peshawar,onions,88.58,5,442.9
+2022,9,Karachi,tomatoes,139.67,4,558.68
+2022,9,Peshawar,tomatoes,124.35,4,497.4
+2022,9,Karachi,sugar,88.96,6,533.76
+2022,9,Peshawar,sugar,86.86,6,521.16

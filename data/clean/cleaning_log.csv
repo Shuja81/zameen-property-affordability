@@ -11,4 +11,4 @@ step,rule,rows_before,rows_after
 8 missing values,blank agency -> 'Individual seller'; 0 bedrooms/baths -> null; broken amenities column dropped,104538,104538
 9 derived fields,"price/marla, size band, date parts, 272.25 sq ft sensitivity, keyword flags",104538,104538
 10 outlier flag,"IQR x1.5 on price/marla per city, purpose, size band, year (flagged, kept)",104538,104538
-11 CPI adjust,SKIPPED: data/external/cpi.csv not present yet,104538,104538
+11 CPI adjust,real price = nominal * CPI(latest)/CPI(month),104538,104538

@@ -19,3 +19,12 @@ Property.csv.zip
 dashboards/base.twb
 dashboards/~*.twbr
 docs/figures/
+docs/*.docx
+
+# Lab 14 report builders and old screenshots (kept locally, not part of the project)
+pipeline/make_report.py
+pipeline/make_figures.py
+docs/screenshots/dashboard_page_a_final.jpg
+docs/screenshots/dashboard_page_a_v*.jpg
+docs/screenshots/nust_seecs_header.png
+docs/screenshots/tableau_*

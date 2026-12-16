@@ -64,6 +64,8 @@ cnt = poi.pivot_table(index="property_id", columns="type", aggfunc=len, fill_val
 cnt.columns = [f"nearby_{c.lower()}s" for c in cnt.columns]
 n = len(df)
 df = df.merge(cnt, how="left", left_on="property_id", right_index=True)
+# the nearby-places table belongs to 2022 only; a few 2019 ids collide with 2022 ids
+df.loc[df.snapshot_year != 2022, list(cnt.columns)] = np.nan
 step("4 join nearby places", "count schools/hospitals/parks/restaurants per property (2022 only)", n, len(df))
 
 # ---- 5. Duplicates ----------------------------------------------------------
@@ -119,7 +121,7 @@ step("10 outlier flag", "IQR x1.5 on price/marla per city, purpose, size band, y
 # ---- 11. Optional CPI join (data/external/cpi.csv: year_month,cpi) ------------
 cpi = ROOT / "data/external/cpi.csv"
 if cpi.exists():
-    c = pd.read_csv(cpi)
+    c = pd.read_csv(cpi)[["year_month", "cpi"]]
     df = df.merge(c, on="year_month", how="left")
     base = c.loc[c.year_month == c.year_month.max(), "cpi"].iloc[0]
     df["price_per_marla_real"] = df.price_per_marla * base / df.cpi
@@ -129,6 +131,9 @@ else:
 
 # ---- Save + scorecard -------------------------------------------------------
 df["listing_count"] = 1
+# Tableau reads the CSV by column position, so CPI columns go last
+late = [c for c in ("cpi", "price_per_marla_real") if c in df.columns]
+df = df[[c for c in df.columns if c not in late] + late]
 df.drop(columns=["area", "description"]).to_csv(OUT / "zameen_clean.csv", index=False)
 pd.DataFrame(log).to_csv(OUT / "cleaning_log.csv", index=False)
 sc = []

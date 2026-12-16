@@ -1,0 +1,47 @@
+# Findings
+
+All figures are median asking prices for houses, outliers excluded. Each insight gives what we saw, the evidence, a likely cause (our interpretation, not proven) and what to do with it.
+
+| # | Type | Observation | Evidence | Likely cause | Implication |
+|---|---|---|---|---|---|
+| 1 | Trend | Sale price per marla rose 43.8% in rupees from 2019 to 2022 | Dashboard page A; `analysis/12_cpi_sensitivity.png` | General inflation and currency weakness | Compare years only after adjusting for inflation |
+| 2 | Trend | After inflation the change is small and its sign depends on the CPI months: Lahore between +1% and +12% | `analysis/12_cpi_sensitivity.png` | Listings bunch in mid-2019 and Aug-Sep 2022 | Do not claim a real rise or fall until monthly CPI is added |
+| 3 | Anomaly | Karachi falls in real terms under both CPI choices (-7% to -16%) | same | Slower nominal growth (25.9%) than other cities | Karachi buyers lost less ground than Lahore or Islamabad buyers |
+| 4 | Pattern | Lahore has the lowest 2022 price per marla of the three large samples (3.25M) | `analysis/02_box_city_year.png` | Large supply: most listings are Lahore | Best starting point for a budget buyer |
+| 5 | Pattern | Rent for a 5-10 marla house is lowest in Karachi (PKR 50k a month) | `analysis/11_rent_income.png` | Small rental sample (83) | Treat as indicative |
+| 6 | Relationship | Area alone explains 76% of price variation; city, year and rooms raise it to 81% | `analysis/07_model_r2.png` | Land is the main cost | Size budget first, then location |
+| 7 | Relationship | With area and rooms held fixed, Karachi listings are about 23% dearer than Lahore | `analysis/results.txt` | Scarcer land in Karachi | A headline median can hide a like-for-like premium |
+| 8 | Relationship | Each extra bathroom goes with about 10% higher price; schools nearby add about 0.5% each | `analysis/results.txt` | Baths signal newer, larger builds | Amenities matter far less than size |
+| 9 | Anomaly | Price is extremely skewed (skew 5.8; log price -0.1) | `analysis/01_price_distribution.png` | A few very expensive houses | Use medians and log scale, never means |
+| 10 | Pattern | Adverts saying "brand new" list about 15% higher per marla; "corner" about 4% | `analysis/09_keywords.png` | Condition and plot position | Sellers can justify a premium for new builds, buyers can negotiate on older ones |
+| 11 | Anomaly | Among areas with 100+ listings, DHA Defence Karachi (5.31M) is about 3.4 times Hamza Town Lahore (1.55M) | `analysis/06_locations.png` | Neighbourhood status and services | Area matters as much as city |
+| 12 | Comparison | Rent plus 11 staple foods takes 52% of a PKR 150,000 income in Islamabad, 48% in Lahore, 43% in Karachi (2022) | Dashboard Page C; `analysis/13_food_basket.png` | Higher rents in Islamabad outweigh food differences | Of these three, Karachi is the cheapest for a renting family; Peshawar has no rental data |
+
+## Food against house prices, 2019 to 2022
+
+Nominal change in medians. Basket quantities are an assumption, and the months covered differ between the two years.
+
+| City | Staple-food basket | Asking price per marla |
+|---|---:|---:|
+| Islamabad | 46% | 48% |
+| Karachi | 66% | 26% |
+| Lahore | 53% | 52% |
+
+## Price model
+
+Ordinary least squares on log price, 80/20 random train and test split (seed 42).
+
+| Model | Test R-squared |
+|---|---:|
+| Area only | 0.757 |
+| + city | 0.761 |
+| + year | 0.794 |
+| + bedrooms and baths | 0.812 |
+
+A separate 2022 model with nearby amenities reaches 0.874 on 22,971 listings.
+
+**How far to trust it.** Train and test scores are close, so it is not overfitting. It describes asking prices, not sale prices, and it shows association, not cause. We do not forecast: there are only two snapshots with a two-year gap.
+
+## Raw-data audit
+
+See `data/clean/audit_checks.csv` and `analysis/audit_missing.png`. Highlights: the numeric and text prices agree on all 29,078 rows of 2022; the `amenities` column holds price text on every row and was dropped; 1,543 houses say 0 bedrooms, meaning not stated.

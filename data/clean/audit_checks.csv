@@ -1,0 +1,13 @@
+check,result
+2022 numeric price agrees with text price (within 1%),"29,078 of 29,078"
+2022 amenities column holds price text instead of amenities,"29,078"
+2022 houses with 0 bedrooms (means not stated),"1,543"
+2022 houses with 0 baths (means not stated),"1,867"
+2022 listings without agency,"10,926"
+2022 repeated coordinates+price+area+bedrooms,"7,383"
+2019 exact repeats ignoring property_id,0
+2019 price equal to zero,3
+2022 price range (PKR),"5,000 to 2,000,000,000"
+2022 areas written in Marla,"16,991"
+2022 areas written in Kanal,"6,435"
+2022 areas written in Sq. Yd.,"5,652"

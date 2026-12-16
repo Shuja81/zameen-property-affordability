@@ -1,0 +1,99 @@
+== skew of price, log price
+(np.float64(5.84), np.float64(-0.14))
+
+== spearman with price
+price                 1.00
+area_marla            0.92
+price_per_marla       0.54
+bedrooms              0.61
+baths                 0.71
+nearby_schools        0.14
+nearby_hospitals     -0.05
+nearby_parks          0.14
+nearby_restaurants    0.17
+
+== listings per month
+year_month
+2018-08      864
+2018-09     1142
+2018-10     1198
+2018-11     1082
+2018-12     1101
+2019-01     1492
+2019-02     2395
+2019-03     2708
+2019-04     4086
+2019-05     5780
+2019-06    23598
+2019-07    30534
+2019-08       15
+2021-10      654
+2021-11      630
+2021-12      297
+2022-01       82
+2022-02      119
+2022-03      395
+2022-04      895
+2022-05      741
+2022-06     1610
+2022-07     1849
+2022-08    11973
+2022-09     9298
+
+== cheapest areas
+                                           median  size
+city    location                                       
+Lahore  Hamza Town                   1.550505e+06   100
+Karachi Bin Qasim Town               2.031250e+06   101
+Lahore  Ferozepur Road               2.211538e+06   155
+Karachi Gadap Town                   2.232992e+06   428
+        Korangi                      2.338542e+06   210
+Lahore  Eden                         2.500000e+06   141
+        Al Rehman Garden             2.500000e+06   290
+        Central Park Housing Scheme  2.550000e+06   266
+        Marghzar Officers Colony     2.600000e+06   115
+        GT Road                      2.612500e+06   342
+
+== dearest areas
+                                    median  size
+city    location                                
+Lahore  Model Town            3.658333e+06   232
+        DHA 11 Rahbar         3.800000e+06   363
+        DHA Defence           3.875000e+06  4913
+        Askari                3.970588e+06   316
+        Gulberg               4.000000e+06   201
+Karachi Gulistan-e-Jauhar     4.000000e+06   472
+        Federal B Area        4.166667e+06   184
+        Cantt                 4.233333e+06   137
+        Gulshan-e-Iqbal Town  4.572917e+06   346
+        DHA Defence           5.312500e+06   470
+
+== model comparison (R2 train, test)
+            model  train  test
+        area only  0.755 0.757
+           + city  0.761 0.761
+           + year  0.792 0.794
++ bedrooms, baths  0.810 0.812
+
+== final coefficients
+intercept             14.117
+log_area               0.989
+bedrooms               0.010
+baths                  0.093
+city=Islamabad        -0.001
+city=Karachi           0.206
+city=Peshawar          0.002
+snapshot_year=2022     0.350
+
+== 2022 model with amenities
+train 0.874 test 0.874 n 22971
+intercept           14.5987
+log_area             1.0030
+bedrooms            -0.0398
+baths                0.1041
+nearby_schools       0.0051
+nearby_hospitals    -0.0036
+nearby_parks         0.0023
+city=Islamabad       0.1072
+city=Karachi         0.0190
+city=Peshawar        0.0858
