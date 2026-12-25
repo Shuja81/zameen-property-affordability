@@ -108,6 +108,7 @@ One script, `pipeline/clean_zameen.py`, logs the row count before and after ever
 | 6 Units | 1 kanal = 20 marla; 25 sq yd = 1 marla (225 sq ft) | 104,538 |
 | 7 Price check | Price must be above zero | 104,538 |
 | 8 Missing values | Blank agency becomes "Individual seller"; 0 bedrooms or baths become empty | 104,538 |
+| 8b Agency names | An e-mail address typed as an agency becomes "Unnamed agency"; three spellings of Syed Brothers are merged | 104,538 |
 | 9 Derived fields | Price per marla, size band, dates, keyword flags | 104,538 |
 | 10 Outliers | IQR x 1.5 per city, purpose, size band and year (flagged, not deleted) | 104,538 |
 | 11 Inflation | Real price in 2022 rupees | 104,538 |
@@ -142,7 +143,7 @@ One script, `pipeline/clean_zameen.py`, logs the row count before and after ever
 
 ## Dashboard
 
-`pipeline/build_workbook.py` generates `dashboards/Zameen_Dashboard.twb`.
+The workbook is `dashboards/Zameen_Dashboard.twb`.
 
 | Page | View | Question it answers | Why this chart |
 |---|---|---|---|
@@ -150,17 +151,17 @@ One script, `pipeline/clean_zameen.py`, logs the row count before and after ever
 | A | City map | Where is it expensive? | Position shows geography |
 | A | Price by city and year | Which city rose most? | Bars compare on a common scale |
 | A | Price histogram | What do most houses cost? | Shows the shape of the distribution |
-| B What Drives Price | Area against price, with trend line | How does size move price? | Scatter shows correlation |
+| B What Drives Price | Median price at each house size, one line per city | How does size move price? | Lines show the trend without thousands of overlapping dots |
 | B | Price per marla by size | Are small houses cheaper per marla? | Grouped bars |
 | B | Price by schools nearby | Do amenities matter? | Ordered groups |
 | B | Agency premium | Which large agencies list above the median? | Diverging from zero |
-| C Affordability | Nominal and real price | Did prices truly rise? | Two dot plots side by side |
+| C Affordability | Nominal and real price | Did prices truly rise? | One bar pair per city from a shared zero line |
 | C | Rent as % of price | Where is renting cheap compared with buying? | Bars by city and year |
 | C | Rent as % of income | Can my household afford it? | Driven by an income parameter |
 
 **Interactivity:** budget parameter (PKR 1-10M per marla), monthly income parameter (PKR 50k-600k), and click-to-filter on city charts.
 
-**Page A** (screenshot taken before the inflation KPI was added):
+**Page A**:
 
 ![Page A](docs/screenshots/dashboard_page_a.png)
 
@@ -174,7 +175,23 @@ One script, `pipeline/clean_zameen.py`, logs the row count before and after ever
 
 Rent plus staple food takes about 52% of a PKR 150,000 income in Islamabad, 48% in Lahore and 43% in Karachi (2022, 5-10 marla). Among these three, Karachi is the cheapest to rent and eat in. Peshawar has no rental listings, so it cannot be compared.
 
-![Food basket](docs/analysis/13_food_basket.png)
+From 2019 to 2022 the monthly cost of rent plus food rose 32% to 36%, against general price rises of about 50%. If pay rose 50%, the share of income fell (59% to 52% in Islamabad, 48% to 43% in Karachi, 52% to 48% in Lahore). If pay did not rise at all, it rose instead (39% to 52%, 32% to 43%, 35% to 48%). Pay is not in the data, so the dashboard has a slider for it.
+
+![Food cost trend](docs/screenshots/food_trend.png)
+
+**Page D: areas and condition.** Same-size comparison across cities, the premium for new houses, and a ranking of every area with 100+ sale listings.
+
+![Page D](docs/screenshots/page_d.png)
+
+**Drill-down (Page A):** point at the City heading and press + to open each city's areas.
+
+![City to area](docs/screenshots/drill_down.png)
+
+## Deploy and share
+
+1. Build the packaged workbook, which carries its own data: `python pipeline/package_twbx.py`
+2. Open `dashboards/Zameen_Dashboard.twbx` in Tableau Desktop or Tableau Reader.
+3. To put it online, sign in to Tableau Public from Tableau and use Server > Tableau Public > Save to Tableau Public As. Anything published there is visible to everyone.
 
 ## Run it yourself
 
@@ -190,24 +207,17 @@ python pipeline/audit.py               # profiles the raw files
 python pipeline/clean_zameen.py        # builds data/clean/
 python tests/test_data.py              # 8 data-quality checks
 python pipeline/analysis.py            # charts and price model
-python pipeline/findings_charts.py     # more finding charts
-python pipeline/build_workbook.py      # builds the Tableau workbook
-python pipeline/make_architecture.py   # redraws the architecture image
 ```
 
 4. Open `dashboards/Zameen_Dashboard.twb` in Tableau. If it cannot find the data, point it at your copy of `data/clean/zameen_clean.csv`.
-
-`build_workbook.py` reads `dashboards/base.twb`, a Tableau-saved connection to the CSV. It is not in the repository: connect Tableau to the CSV, set the data source filter `is_outlier = False`, and save it under that name.
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | `pipeline/clean_zameen.py` | Cleaning pipeline |
-| `pipeline/build_workbook.py` | Tableau workbook generator |
-| `pipeline/audit.py`, `analysis.py`, `findings_charts.py` | Raw audit, analysis, model, charts |
+| `pipeline/audit.py`, `analysis.py` | Raw audit, analysis, model, charts |
 | `tests/test_data.py` | Data-quality tests |
-| `pipeline/make_architecture.py` | Architecture diagram |
 | `data/clean/` | Cleaning log and quality scorecard (the large CSV is regenerated) |
 | `data/external/cpi.csv` | Inflation index |
 | `dashboards/` | Tableau workbook |
@@ -234,7 +244,7 @@ python pipeline/make_architecture.py   # redraws the architecture image
 | Page A and the Home Finder page | Done |
 | Pages B and C | Done |
 | Essentials basket from PBS weekly price reports | Done: in Page C |
-| Packaged `.twbx` and final report | Not started |
+| Packaged `.twbx` and final report | Done (submitted directly, not stored in git) |
 
 ## Team
 

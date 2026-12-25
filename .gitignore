@@ -28,3 +28,14 @@ docs/screenshots/dashboard_page_a_final.jpg
 docs/screenshots/dashboard_page_a_v*.jpg
 docs/screenshots/nust_seecs_header.png
 docs/screenshots/tableau_*
+
+# packaged workbook: rebuild with pipeline/package_twbx.py
+*.twbx
+pipeline/make_lab15.py
+pipeline/make_final_report.py
+pipeline/report_figures.py
+
+# chart generators (kept locally)
+pipeline/build_workbook.py
+pipeline/findings_charts.py
+pipeline/make_architecture.py

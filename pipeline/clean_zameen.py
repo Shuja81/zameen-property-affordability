@@ -95,6 +95,11 @@ for c in ("bedrooms", "baths"):
     df[c] = df[c].replace(0, np.nan)
 step("8 missing values", "blank agency -> 'Individual seller'; 0 bedrooms/baths -> null; broken amenities column dropped", len(df), len(df))
 
+# agency names: an e-mail address is not a name, and one firm is spelt several ways
+df.loc[df.agency.str.contains("@", regex=False), "agency"] = "Unnamed agency"
+df.loc[df.agency.str.match(r"(?i)syed brothers\b.*ltd"), "agency"] = "Syed Brothers"
+step("8b agency names", "e-mail typed as agency -> 'Unnamed agency'; Syed Brothers spellings/branches merged", len(df), len(df))
+
 # ---- 9. Derived fields ------------------------------------------------------
 df["year"] = df.date.dt.year
 df["month"] = df.date.dt.month

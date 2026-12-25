@@ -4,6 +4,8 @@
 <workbook _.fcp.WorkbookFingerprinting.true...author-id='5d60edec27f21bd448c446ba9502583aeeaa1151631e1169ebfd61c275982cdc' _.fcp.WorkbookFingerprinting.true...creator-author-id='5d60edec27f21bd448c446ba9502583aeeaa1151631e1169ebfd61c275982cdc' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='f15e87b9a1a3c6130bbff2b9b473430c78efb2d9277aa15469e934c1f2a6a6df' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='f15e87b9a1a3c6130bbff2b9b473430c78efb2d9277aa15469e934c1f2a6a6df' original-version='18.1' source-build='2026.2.3 (20262.26.0912.1023)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
   <document-format-change-manifest>
     <AnimationOnByDefault />
+    <BasicButtonObject />
+    <BasicButtonObjectTextSupport />
     <MarkAnimation />
     <ObjectModelEncapsulateLegacy />
     <ObjectModelTableType />
@@ -534,7 +536,12 @@
       <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
       <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
       <column caption='Is Outlier' datatype='boolean' name='[is_outlier]' role='dimension' type='nominal' />
-      <column caption='Kw Brand New' datatype='boolean' name='[kw_brand_new]' role='dimension' type='nominal' />
+      <column caption='Ad says brand new' datatype='boolean' name='[kw_brand_new]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='false' value='No' />
+          <alias key='true' value='Yes' />
+        </aliases>
+      </column>
       <column caption='Kw Corner' datatype='boolean' name='[kw_corner]' role='dimension' type='nominal' />
       <column caption='Kw Furnished' datatype='boolean' name='[kw_furnished]' role='dimension' type='nominal' />
       <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
@@ -555,14 +562,14 @@
       <column caption='Province' datatype='string' name='[province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
       <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
       <column caption='Quarter' datatype='integer' name='[quarter]' role='dimension' type='quantitative' />
-      <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+      <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
       <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
       <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
       <column caption='Year Month' datatype='string' name='[year_month]' role='dimension' type='nominal' />
       <column caption='Median price per marla (PKR M)' datatype='real' name='[Calc_KPI_Median]' role='measure' type='quantitative'>
-        <calculation class='tableau' formula='ROUND(MEDIAN([price_per_marla])/1000000,2)' />
+        <calculation class='tableau' formula='ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/1000000,2)' />
       </column>
-      <column caption='Nominal change 2019 to 2022 (%)' datatype='real' name='[Calc_KPI_Change]' role='measure' type='quantitative'>
+      <column caption='As listed' datatype='real' name='[Calc_KPI_Change]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla] END)-1)*100,1)' />
       </column>
       <column caption='Listings within budget (%)' datatype='real' name='[Calc_Budget_Share]' role='measure' type='quantitative'>
@@ -577,14 +584,14 @@
       <column caption='Real price per marla (2022 rupees)' datatype='real' name='[Calc_Real]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='[price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END)' />
       </column>
-      <column caption='Real change 2019 to 2022 (%)' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
+      <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
       </column>
       <column caption='House size' datatype='string' name='[Calc_Size]' role='dimension' type='nominal'>
-        <calculation class='tableau' formula='CASE [size_band] WHEN &apos;Under 5 marla&apos; THEN &apos;1. &lt;5 M&apos; WHEN &apos;5-10 marla&apos; THEN &apos;2. 5-10 M&apos; WHEN &apos;10-20 marla&apos; THEN &apos;3. 10-20 M&apos; ELSE &apos;4. 20+ M&apos; END' />
+        <calculation class='tableau' formula='CASE [size_band] WHEN &apos;Under 5 marla&apos; THEN &apos;1. under 5&apos; WHEN &apos;5-10 marla&apos; THEN &apos;2. 5-10&apos; WHEN &apos;10-20 marla&apos; THEN &apos;3. 10-20&apos; ELSE &apos;4. 20+&apos; END' />
       </column>
       <column caption='Schools nearby' datatype='string' name='[Calc_Schools]' role='dimension' type='nominal'>
-        <calculation class='tableau' formula='IF [nearby_schools]=0 THEN &apos;1. none&apos; ELSEIF [nearby_schools]&lt;=3 THEN &apos;2. 1-3&apos; ELSEIF [nearby_schools]&lt;=9 THEN &apos;3. 4-9&apos; ELSE &apos;4. 10+&apos; END' />
+        <calculation class='tableau' formula='IF ISNULL([nearby_schools]) THEN &apos;5. not recorded&apos; ELSEIF [nearby_schools]=0 THEN &apos;1. none&apos; ELSEIF [nearby_schools]&lt;=3 THEN &apos;2. 1-3&apos; ELSEIF [nearby_schools]&lt;=9 THEN &apos;3. 4-9&apos; ELSE &apos;4. 10+&apos; END' />
       </column>
       <column caption='Premium over city median (%)' datatype='real' name='[Calc_Premium]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='MEDIAN([price_per_marla]/{FIXED [city],[snapshot_year],[purpose]: MEDIAN([price_per_marla])}-1)*100' />
@@ -596,7 +603,7 @@
         <calculation class='tableau' formula='MEDIAN(IF [purpose]=&apos;For Rent&apos; THEN [price_per_marla] END)*12/MEDIAN(IF [purpose]=&apos;For Sale&apos; THEN [price_per_marla] END)*100' />
       </column>
       <column caption='Rent and staple food as % of income' datatype='real' name='[Calc_RentShare]' role='measure' type='quantitative'>
-        <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12981 WHEN &apos;Karachi&apos; THEN 14501 WHEN &apos;Lahore&apos; THEN 11566 WHEN &apos;Peshawar&apos; THEN 12834 END)/[Parameters].[Parameter 2]*100' />
+        <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END))/(IF MIN([snapshot_year])=2019 THEN [Parameters].[Parameter 2]/(1+[Parameters].[Parameter 5]/100) ELSE [Parameters].[Parameter 2] END)*100' />
       </column>
       <column caption='Monthly instalment (PKR)' datatype='real' name='[Calc_Installment]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND((MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240))),0)' />
@@ -604,24 +611,60 @@
       <column caption='Instalment as % of income' datatype='real' name='[Calc_InstShare]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND((MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/[Parameters].[Parameter 2]*100,0)' />
       </column>
+      <column caption='Monthly income needed (PKR)' datatype='real' name='[Calc_IncomeNeeded]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ROUND((MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/0.4,0)' />
+      </column>
       <column caption='Verdict' datatype='string' name='[Calc_Verdict]' role='measure' type='nominal'>
         <calculation class='tableau' formula='IF (MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/[Parameters].[Parameter 2]&lt;=0.4 THEN &apos;1. Can buy&apos; ELSEIF (MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/[Parameters].[Parameter 2]&lt;=0.6 THEN &apos;2. Stretch&apos; ELSE &apos;3. Out of reach&apos; END' />
       </column>
       <column caption='Enough listings' datatype='boolean' name='[Calc_Enough]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 AND [size_band]=&apos;5-10 marla&apos; THEN 1 ELSE 0 END)}&gt;=30' />
       </column>
-      <column caption='Median monthly rent (PKR)' datatype='real' name='[Calc_Rent]' role='measure' type='quantitative'>
+      <column caption='Rent' datatype='real' name='[Calc_Rent]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='MEDIAN(IF [purpose]=&apos;For Rent&apos; THEN [price] END)' />
       </column>
-      <column caption='Instalment to buy (PKR)' datatype='real' name='[Calc_SaleInst]' role='measure' type='quantitative'>
+      <column caption='Mortgage' datatype='real' name='[Calc_SaleInst]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND(MAX(MEDIAN(IF [purpose]=&apos;For Sale&apos; THEN [price] END)-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)),0)' />
       </column>
       <column caption='Years to save a 25% deposit' datatype='real' name='[Calc_Years]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='ROUND(MEDIAN([price])*0.25/([Parameters].[Parameter 2]*12*0.2),1)' />
       </column>
+      <column caption='Monthly rent plus staple food (PKR)' datatype='real' name='[Calc_Cost]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ROUND((MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)),0)' />
+      </column>
+      <column caption='Rent ads behind this bar' datatype='integer' name='[Calc_Rentals]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN 1 ELSE 0 END)' />
+      </column>
+      <column caption='Asking price (PKR million)' datatype='real' name='[Calc_PriceM]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[price]/1000000' />
+      </column>
+      <column caption='House size (marla)' datatype='string' name='[Calc_SizeStep]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [area_marla]&lt;=3 THEN &apos;1. 1-3&apos; ELSEIF [area_marla]&lt;=5 THEN &apos;2. 4-5&apos; ELSEIF [area_marla]&lt;=7 THEN &apos;3. 6-7&apos; ELSEIF [area_marla]&lt;=10 THEN &apos;4. 8-10&apos; ELSEIF [area_marla]&lt;=15 THEN &apos;5. 11-15&apos; ELSEIF [area_marla]&lt;=20 THEN &apos;6. 16-20&apos; ELSEIF [area_marla]&lt;=30 THEN &apos;7. 21-30&apos; ELSEIF [area_marla]&lt;=40 THEN &apos;8. 31-40&apos; END' />
+      </column>
+      <column caption='Size has 10+ ads in the city' datatype='boolean' name='[Calc_SizeOK]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[area_marla]&lt;=40 AND {FIXED [city],[Calc_SizeStep]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=10' />
+      </column>
+      <column caption='Area has 100+ sale listings' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; THEN 1 ELSE 0 END)}&gt;=100' />
+      </column>
+      <column caption='Area (city)' datatype='string' name='[Calc_AreaName]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[location]+&apos; (&apos;+[city]+&apos;)&apos;' />
+      </column>
+      <column caption='Map label' datatype='string' name='[Calc_MapLabel]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='CASE ATTR([city]) WHEN &apos;Peshawar&apos; THEN &apos;Peshawar&apos;+&apos;            &apos;+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos;+&apos;            &apos; WHEN &apos;Islamabad&apos; THEN &apos;            &apos;+&apos;Islamabad&apos;+CHAR(10)+&apos;            &apos;+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos; WHEN &apos;Karachi&apos; THEN &apos;Karachi&apos;+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos;+CHAR(10)+&apos; &apos;+CHAR(10)+&apos; &apos; ELSE ATTR([city])+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos; END' />
+      </column>
+      <column caption='Area has 30+ listings' datatype='boolean' name='[Calc_Area30]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=30' />
+      </column>
       <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
       <column-instance column='[Calc_Verdict]' derivation='User' name='[usr:Calc_Verdict:nk]' pivot='key' type='nominal' />
+      <column-instance column='[kw_brand_new]' derivation='None' name='[none:kw_brand_new:nk]' pivot='key' type='nominal' />
       <drill-paths>
+        <drill-path name='City, Area'>
+          <field>[city]</field>
+          <field>[location]</field>
+        </drill-path>
         <drill-path name='province, city'>
           <field>[province]</field>
           <field>[city]</field>
@@ -647,6 +690,42 @@
             </map>
             <map to='#B91C1C'>
               <bucket>&quot;3. Out of reach&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:city:nk]' type='palette'>
+            <map to='#257de0'>
+              <bucket>&quot;Islamabad&quot;</bucket>
+            </map>
+            <map to='#f47230'>
+              <bucket>&quot;Karachi&quot;</bucket>
+            </map>
+            <map to='#00b894'>
+              <bucket>&quot;Lahore&quot;</bucket>
+            </map>
+            <map to='#a3246b'>
+              <bucket>&quot;Peshawar&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:kw_brand_new:nk]' type='palette'>
+            <map to='#94A3B8'>
+              <bucket>false</bucket>
+            </map>
+            <map to='#4F46E5'>
+              <bucket>true</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#94A3B8'>
+              <bucket>&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Change:qk]&quot;</bucket>
+            </map>
+            <map to='#4F46E5'>
+              <bucket>&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Real:qk]&quot;</bucket>
+            </map>
+            <map to='#94A3B8'>
+              <bucket>&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Rent:qk]&quot;</bucket>
+            </map>
+            <map to='#4F46E5'>
+              <bucket>&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_SaleInst:qk]&quot;</bucket>
             </map>
           </encoding>
         </style-rule>
@@ -706,7 +785,7 @@
     </datasource>
     <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
       <aliases enabled='yes' />
-      <column caption='Budget (PKR M per marla)' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='3'>
+      <column caption='Budget, M' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='3'>
         <calculation class='tableau' formula='3' />
         <range granularity='1' max='10' min='1' />
       </column>
@@ -722,18 +801,77 @@
         <calculation class='tableau' formula='20' />
         <range granularity='1' max='25' min='8' />
       </column>
+      <column caption='Pay rise 2019 to 2022, % (assumption; prices rose about 50%)' datatype='integer' name='[Parameter 5]' param-domain-type='range' role='measure' type='quantitative' value='50'>
+        <calculation class='tableau' formula='50' />
+        <range granularity='5' max='80' min='0' />
+      </column>
+    </datasource>
+    <datasource caption='food_basket' inline='true' name='federated.foodbasket0001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='essentials_basket' name='textscan.foodbasket0001'>
+            <connection class='textscan' directory='C:/Users/Shuja/Downloads/Data Vis Project/data/external' filename='essentials_basket.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.foodbasket0001' name='essentials_basket.csv' table='[essentials_basket#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_PK' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='month' ordinal='1' />
+            <column datatype='string' name='city' ordinal='2' />
+            <column datatype='real' name='basket_pkr' ordinal='3' />
+            <column datatype='integer' name='items' ordinal='4' />
+          </columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Month' datatype='date' name='[Calc_Date]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='MAKEDATE([year],[month],1)' />
+      </column>
+      <column caption='Monthly staple food cost (PKR)' datatype='real' name='[basket_pkr]' role='measure' type='quantitative' />
+      <column caption='City' datatype='string' name='[city]' role='dimension' type='nominal' />
+      <column caption='Month number' datatype='integer' name='[month]' role='dimension' type='ordinal' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='ordinal' />
+      <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:city:nk]' type='palette'>
+            <map to='#257de0'>
+              <bucket>&quot;Islamabad&quot;</bucket>
+            </map>
+            <map to='#f47230'>
+              <bucket>&quot;Karachi&quot;</bucket>
+            </map>
+            <map to='#00b894'>
+              <bucket>&quot;Lahore&quot;</bucket>
+            </map>
+            <map to='#a3246b'>
+              <bucket>&quot;Peshawar&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <object-graph>
+        <objects>
+          <object caption='essentials_basket.csv' id='essentials_basket.csv_0001'>
+            <properties context=''>
+        <relation connection='textscan.foodbasket0001' name='essentials_basket.csv' table='[essentials_basket#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_PK' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='month' ordinal='1' />
+            <column datatype='string' name='city' ordinal='2' />
+            <column datatype='real' name='basket_pkr' ordinal='3' />
+            <column datatype='integer' name='items' ordinal='4' />
+          </columns>
+        </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
     </datasource>
   </datasources>
   <actions>
-    <action caption='Filter by city (Bar City)' name='[Action1_city]'>
-      <activation auto-clear='true' type='on-select' />
-      <source dashboard='Page A - Market Overview' type='sheet' worksheet='Bar City' />
-      <command command='tsc:tsl-filter'>
-        <param name='special-fields' value='all' />
-        <param name='target' value='Page A - Market Overview' />
-      </command>
-    </action>
-    <action caption='Filter by city (Map)' name='[Action2_city]'>
+    <action caption='Filter by city (Map)' name='[Action1_city]'>
       <activation auto-clear='true' type='on-select' />
       <source dashboard='Page A - Market Overview' type='sheet' worksheet='Map' />
       <command command='tsc:tsl-filter'>
@@ -741,25 +879,9 @@
         <param name='target' value='Page A - Market Overview' />
       </command>
     </action>
-    <action caption='Filter by city (Rent Yield)' name='[Action3_city]'>
-      <activation auto-clear='true' type='on-select' />
-      <source dashboard='Page C - Affordability' type='sheet' worksheet='Rent Yield' />
-      <command command='tsc:tsl-filter'>
-        <param name='special-fields' value='all' />
-        <param name='target' value='Page C - Affordability' />
-      </command>
-    </action>
-    <action caption='Filter by city (Deposit Years)' name='[Action4_city]'>
+    <action caption='Filter by city (Deposit Years)' name='[Action2_city]'>
       <activation auto-clear='true' type='on-select' />
       <source dashboard='Home Finder - Can we afford it?' type='sheet' worksheet='Deposit Years' />
-      <command command='tsc:tsl-filter'>
-        <param name='special-fields' value='all' />
-        <param name='target' value='Home Finder - Can we afford it?' />
-      </command>
-    </action>
-    <action caption='Filter by city (Rent or Buy)' name='[Action5_city]'>
-      <activation auto-clear='true' type='on-select' />
-      <source dashboard='Home Finder - Can we afford it?' type='sheet' worksheet='Rent or Buy' />
       <command command='tsc:tsl-filter'>
         <param name='special-fields' value='all' />
         <param name='target' value='Home Finder - Can we afford it?' />
@@ -771,7 +893,7 @@
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Median PKR M/marla</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>2022 median price per marla (PKR million)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -781,21 +903,35 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Median price per marla (PKR M)' datatype='real' name='[Calc_KPI_Median]' role='measure' type='quantitative'>
-              <calculation class='tableau' formula='ROUND(MEDIAN([price_per_marla])/1000000,2)' />
+              <calculation class='tableau' formula='ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/1000000,2)' />
             </column>
             <column-instance column='[Calc_KPI_Median]' derivation='User' name='[usr:Calc_KPI_Median:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
           <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Median:qk]' value='n#,##0.00' />
             <format attr='font-size' value='26' />
             <format attr='font-weight' value='bold' />
             <format attr='color' value='#4F46E5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -812,13 +948,13 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{FBA993C3-5AC7-41F0-9D49-B08AE229AC54}' />
+      <simple-id uuid='{7C035B8B-6857-4C3D-B48F-E19C46EB3C86}' />
     </worksheet>
     <worksheet name='KPI Listings'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Listings</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Houses for sale, 2022</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -828,12 +964,25 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
@@ -841,6 +990,10 @@
             <format attr='font-size' value='26' />
             <format attr='font-weight' value='bold' />
             <format attr='color' value='#4F46E5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -857,13 +1010,13 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{24BC0450-BFFF-41B8-A25F-073BDF025D5D}' />
+      <simple-id uuid='{0C61E616-17B5-4853-A877-361F4111C71F}' />
     </worksheet>
     <worksheet name='KPI Change'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Change vs 2019, %</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Price change since 2019 (%)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -873,22 +1026,35 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
-            <column caption='Nominal change 2019 to 2022 (%)' datatype='real' name='[Calc_KPI_Change]' role='measure' type='quantitative'>
+            <column caption='As listed' datatype='real' name='[Calc_KPI_Change]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla] END)-1)*100,1)' />
             </column>
             <column-instance column='[Calc_KPI_Change]' derivation='User' name='[usr:Calc_KPI_Change:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
           <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Change:qk]' value='n+#,##0.0;-#,##0.0' />
             <format attr='font-size' value='26' />
             <format attr='font-weight' value='bold' />
             <format attr='color' value='#4F46E5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -905,13 +1071,13 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{AA3B2AB3-0072-4CF8-8351-C18A82A83BC2}' />
+      <simple-id uuid='{B7B46325-CE5B-4952-9915-BFA511EB39B6}' />
     </worksheet>
     <worksheet name='KPI Budget'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>In budget, %</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>2022 ads within your budget (%)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -921,14 +1087,18 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Property Id' datatype='integer' name='[property_id]' role='dimension' type='ordinal' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Listings within budget (%)' datatype='real' name='[Calc_Budget_Share]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND(SUM(IF [price_per_marla]&lt;=[Parameters].[Parameter 1]*1000000 THEN 1 ELSE 0 END)/COUNT([property_id])*100,1)' />
             </column>
             <column-instance column='[Calc_Budget_Share]' derivation='User' name='[usr:Calc_Budget_Share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <datasource-dependencies datasource='Parameters'>
-            <column caption='Budget (PKR M per marla)' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='3'>
+            <column caption='Budget, M' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='3'>
               <calculation class='tableau' formula='3' />
               <range granularity='1' max='10' min='1' />
             </column>
@@ -936,13 +1106,27 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
           <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Budget_Share:qk]' value='n#,##0.0' />
             <format attr='font-size' value='26' />
             <format attr='font-weight' value='bold' />
             <format attr='color' value='#4F46E5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -959,13 +1143,13 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{DD8D727A-90E2-423B-AC3A-B80E562A904C}' />
+      <simple-id uuid='{4611E27B-3487-4D4D-9E3F-A713D9CA5675}' />
     </worksheet>
     <worksheet name='Map'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Price per marla is highest around the big three metros</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>2022 median price per marla by city (PKR)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -975,31 +1159,48 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
             <column caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
+            <column caption='Median price per marla (PKR M)' datatype='real' name='[Calc_KPI_Median]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/1000000,2)' />
+            </column>
+            <column caption='Map label' datatype='string' name='[Calc_MapLabel]' role='measure' type='nominal'>
+              <calculation class='tableau' formula='CASE ATTR([city]) WHEN &apos;Peshawar&apos; THEN &apos;Peshawar&apos;+&apos;            &apos;+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos;+&apos;            &apos; WHEN &apos;Islamabad&apos; THEN &apos;            &apos;+&apos;Islamabad&apos;+CHAR(10)+&apos;            &apos;+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos; WHEN &apos;Karachi&apos; THEN &apos;Karachi&apos;+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos;+CHAR(10)+&apos; &apos;+CHAR(10)+&apos; &apos; ELSE ATTR([city])+CHAR(10)+STR(INT(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))/100))+&apos;.&apos;+RIGHT(&apos;0&apos;+STR(INT(ROUND(MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/10000,0))%100),2)+&apos;M&apos; END' />
+            </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
             <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
             <column-instance column='[latitude]' derivation='Avg' name='[avg:latitude:qk]' pivot='key' type='quantitative' />
             <column-instance column='[longitude]' derivation='Avg' name='[avg:longitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_KPI_Median]' derivation='User' name='[usr:Calc_KPI_Median:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_MapLabel]' derivation='User' name='[usr:Calc_MapLabel:nk]' pivot='key' type='nominal' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
           <style-rule element='mark'>
             <format attr='mark-labels-show' value='true' />
             <format attr='mark-labels-cull' value='false' />
-            <encoding attr='color' field='[med:price_per_marla:qk]' type='interpolated'>
-              <color-palette custom='true' name='Zameen Teal' type='ordered-sequential'>
-                <color>#E0E7FF</color>
-                <color>#6366F1</color>
-                <color>#1E1B4B</color>
-              </color-palette>
-            </encoding>
+            <format attr='size' value='2' />
           </style-rule>
         </style>
         <panes>
@@ -1009,17 +1210,31 @@
             </view>
             <mark class='Circle' />
             <encodings>
-              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
-              <size column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
               <lod column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
-              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_MapLabel:nk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Median:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
             </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>2022 median price per marla (PKR million): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Median:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:latitude:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:longitude:qk]</cols>
       </table>
-      <simple-id uuid='{457A1C4E-FD78-4399-B328-A6D9480CEC11}' />
+      <simple-id uuid='{7B700C9F-46F9-400E-BD3C-D909FB57C8B0}' />
     </worksheet>
     <worksheet name='Bar City'>
       <layout-options>
@@ -1035,19 +1250,33 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
             <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='cols' value='Median PKR per marla' />
+            <format attr='text-format' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='cols' value='n#,##0,,M;-#,##0,,M' />
+          </style-rule>
           <style-rule element='mark'>
             <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
               <map to='#94A3B8'>
@@ -1057,6 +1286,15 @@
                 <bucket>2022</bucket>
               </map>
             </encoding>
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
           </style-rule>
         </style>
         <panes>
@@ -1068,19 +1306,36 @@
             <encodings>
               <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]' />
               <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
             </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Year: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Median price per marla (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
-        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
-        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
+        <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{ACA51E7D-7217-45D8-8BD9-7B8CE5471128}' />
+      <simple-id uuid='{21EDBDD8-845D-418E-845C-2271BFA1C831}' />
     </worksheet>
     <worksheet name='Histogram'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Most houses sell between PKR 1.5M and 4M per marla</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Most houses list at PKR 1.5M to 4M per marla (bars are PKR 0.5M bands, labelled by their start)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1090,12 +1345,15 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
             <column caption='Price per marla band (PKR M)' datatype='real' name='[Calc_Bin]' role='dimension' type='quantitative'>
               <calculation class='tableau' formula='FLOOR([price_per_marla]/500000)*0.5' />
             </column>
             <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Bin]' derivation='None' name='[none:Calc_Bin:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Bin]' derivation='None' name='[none:Calc_Bin:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
@@ -1104,11 +1362,27 @@
             <min>0</min>
             <max>8</max>
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' scope='rows' value='Number of listings' />
+          </style-rule>
           <style-rule element='mark'>
             <format attr='mark-color' value='#4F46E5' />
+            <format attr='size' value='2' />
+            <format attr='has-stroke' value='true' />
+            <format attr='stroke-color' value='#FFFFFF' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1120,9 +1394,9 @@
           </pane>
         </panes>
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]</rows>
-        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Bin:qk]</cols>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Bin:ok]</cols>
       </table>
-      <simple-id uuid='{9D0988C0-528D-45D2-9FB2-2C675D371C04}' />
+      <simple-id uuid='{84EC181D-F469-4DDF-92FE-0AAB621535E9}' />
     </worksheet>
     <worksheet name='KPI Real'>
       <layout-options>
@@ -1138,25 +1412,38 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Year' datatype='integer' name='[year]' role='dimension' type='ordinal' />
             <column caption='Month' datatype='integer' name='[month]' role='dimension' type='ordinal' />
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
-            <column caption='Real change 2019 to 2022 (%)' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
+            <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
             </column>
             <column-instance column='[Calc_KPI_Real]' derivation='User' name='[usr:Calc_KPI_Real:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' filter-group='7'>
+            <groupfilter function='level-members' level='[none:size_band:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
           <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Real:qk]' value='n+#,##0.0;-#,##0.0' />
             <format attr='font-size' value='26' />
             <format attr='font-weight' value='bold' />
             <format attr='color' value='#4F46E5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1173,13 +1460,13 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{5E712287-0867-4B73-95EA-3A6804012748}' />
+      <simple-id uuid='{6BE778D7-E020-4535-8010-ACF17DAE00C2}' />
     </worksheet>
     <worksheet name='Scatter'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Bigger houses cost more in total (2022)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Above 20 marla, Lahore is cheapest of the big three (2022)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1189,16 +1476,22 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
-            <column caption='Area Marla' datatype='real' name='[area_marla]' role='measure' type='quantitative' />
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
             <column caption='Price' datatype='integer' name='[price]' role='measure' type='quantitative' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
-            <column caption='Property Id' datatype='integer' name='[property_id]' role='dimension' type='ordinal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
-            <column-instance column='[area_marla]' derivation='None' name='[none:area_marla:qk]' pivot='key' type='quantitative' />
-            <column-instance column='[price]' derivation='None' name='[none:price:qk]' pivot='key' type='quantitative' />
+            <column caption='House size (marla)' datatype='string' name='[Calc_SizeStep]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [area_marla]&lt;=3 THEN &apos;1. 1-3&apos; ELSEIF [area_marla]&lt;=5 THEN &apos;2. 4-5&apos; ELSEIF [area_marla]&lt;=7 THEN &apos;3. 6-7&apos; ELSEIF [area_marla]&lt;=10 THEN &apos;4. 8-10&apos; ELSEIF [area_marla]&lt;=15 THEN &apos;5. 11-15&apos; ELSEIF [area_marla]&lt;=20 THEN &apos;6. 16-20&apos; ELSEIF [area_marla]&lt;=30 THEN &apos;7. 21-30&apos; ELSEIF [area_marla]&lt;=40 THEN &apos;8. 31-40&apos; END' />
+            </column>
+            <column caption='Size has 10+ ads in the city' datatype='boolean' name='[Calc_SizeOK]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[area_marla]&lt;=40 AND {FIXED [city],[Calc_SizeStep]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=10' />
+            </column>
+            <column-instance column='[Calc_SizeStep]' derivation='None' name='[none:Calc_SizeStep:nk]' pivot='key' type='nominal' />
+            <column-instance column='[price]' derivation='Median' name='[med:price:qk]' pivot='key' type='quantitative' />
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
-            <column-instance column='[property_id]' derivation='None' name='[none:property_id:ok]' pivot='key' type='ordinal' />
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calc_SizeOK]' derivation='None' name='[none:Calc_SizeOK:nk]' pivot='key' type='nominal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
@@ -1206,33 +1499,61 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
             <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
-          <aggregation value='false' />
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_SizeOK:nk]'>
+            <groupfilter function='member' level='[none:Calc_SizeOK:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price:qk]' scope='rows' value='Median asking price (PKR)' />
+          </style-rule>
+          <style-rule element='mark'>
+            <format attr='mark-markers-mode' value='all' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
         </style>
         <panes>
           <pane selection-relaxation-option='selection-relaxation-allow'>
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Circle' />
+            <mark class='Line' />
             <encodings>
               <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
-              <lod column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:property_id:ok]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
             </encodings>
-            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='true' exclude-intercept='false' fit='linear' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>House size (marla): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_SizeStep:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Median asking price (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
-        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:price:qk]</rows>
-        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:area_marla:qk]</cols>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price:qk]</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_SizeStep:nk]</cols>
       </table>
-      <simple-id uuid='{DE86EC4B-C17F-4971-9B1F-2F40BE75B6FA}' />
+      <simple-id uuid='{3B4A5264-30F9-4FC5-AC6F-ABC6D6B9A7D2}' />
     </worksheet>
     <worksheet name='By Size'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Price per marla by size (M = marla)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Under 5 marla is cheapest per marla (house size in marla; grey 2019, indigo 2022)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1243,10 +1564,10 @@
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
-            <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='House size' datatype='string' name='[Calc_Size]' role='dimension' type='nominal'>
-              <calculation class='tableau' formula='CASE [size_band] WHEN &apos;Under 5 marla&apos; THEN &apos;1. &lt;5 M&apos; WHEN &apos;5-10 marla&apos; THEN &apos;2. 5-10 M&apos; WHEN &apos;10-20 marla&apos; THEN &apos;3. 10-20 M&apos; ELSE &apos;4. 20+ M&apos; END' />
+              <calculation class='tableau' formula='CASE [size_band] WHEN &apos;Under 5 marla&apos; THEN &apos;1. under 5&apos; WHEN &apos;5-10 marla&apos; THEN &apos;2. 5-10&apos; WHEN &apos;10-20 marla&apos; THEN &apos;3. 10-20&apos; ELSE &apos;4. 20+&apos; END' />
             </column>
             <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Size]' derivation='None' name='[none:Calc_Size:nk]' pivot='key' type='nominal' />
@@ -1258,6 +1579,9 @@
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='rows' value='Median PKR per marla' />
+          </style-rule>
           <style-rule element='mark'>
             <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
               <map to='#94A3B8'>
@@ -1267,6 +1591,15 @@
                 <bucket>2022</bucket>
               </map>
             </encoding>
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
           </style-rule>
         </style>
         <panes>
@@ -1277,19 +1610,20 @@
             <mark class='Bar' />
             <encodings>
               <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
             </encodings>
           </pane>
         </panes>
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Size:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{1C69CE91-42E8-4663-9F78-BE5C78E59415}' />
+      <simple-id uuid='{482F4D43-2097-4CF9-B95F-FEF7BEBD659D}' />
     </worksheet>
     <worksheet name='Amenities'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Do nearby schools raise the price? (2022)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Near 10+ schools: 13% dearer per marla, but at the same size each school adds only about 0.5%</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1303,7 +1637,7 @@
             <column caption='Nearby Schools' datatype='integer' name='[nearby_schools]' role='measure' type='quantitative' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Schools nearby' datatype='string' name='[Calc_Schools]' role='dimension' type='nominal'>
-              <calculation class='tableau' formula='IF [nearby_schools]=0 THEN &apos;1. none&apos; ELSEIF [nearby_schools]&lt;=3 THEN &apos;2. 1-3&apos; ELSEIF [nearby_schools]&lt;=9 THEN &apos;3. 4-9&apos; ELSE &apos;4. 10+&apos; END' />
+              <calculation class='tableau' formula='IF ISNULL([nearby_schools]) THEN &apos;5. not recorded&apos; ELSEIF [nearby_schools]=0 THEN &apos;1. none&apos; ELSEIF [nearby_schools]&lt;=3 THEN &apos;2. 1-3&apos; ELSEIF [nearby_schools]&lt;=9 THEN &apos;3. 4-9&apos; ELSE &apos;4. 10+&apos; END' />
             </column>
             <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Schools]' derivation='None' name='[none:Calc_Schools:nk]' pivot='key' type='nominal' />
@@ -1315,12 +1649,29 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
             <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Schools:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Calc_Schools:nk]' />
+              <groupfilter function='member' level='[none:Calc_Schools:nk]' member='&quot;5. not recorded&quot;' />
+            </groupfilter>
+          </filter>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='rows' value='Median PKR per marla' />
+          </style-rule>
           <style-rule element='mark'>
             <format attr='mark-color' value='#4F46E5' />
             <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
           </style-rule>
         </style>
         <panes>
@@ -1337,7 +1688,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Schools:nk]</cols>
       </table>
-      <simple-id uuid='{50253CD4-5B8F-4A4D-9E7C-7CF49DCFF180}' />
+      <simple-id uuid='{F1F03662-94CB-46B7-BF40-03C67B5571D7}' />
     </worksheet>
     <worksheet name='Agencies'>
       <layout-options>
@@ -1375,12 +1726,26 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_BigAgency:nk]'>
             <groupfilter function='member' level='[none:Calc_BigAgency:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:agency:nk]' direction='DESC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]' />
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]' scope='cols' value='% above or below the city median' />
+          </style-rule>
           <style-rule element='mark'>
             <format attr='mark-color' value='#4F46E5' />
             <format attr='mark-labels-show' value='true' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]' value='n+#,##0;-#,##0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:agency:nk]' value='220' />
           </style-rule>
         </style>
         <panes>
@@ -1397,13 +1762,13 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:agency:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]</cols>
       </table>
-      <simple-id uuid='{51C2625F-F425-4266-B267-61C118B93C72}' />
+      <simple-id uuid='{DB1911C7-625D-4E3C-8169-5D3365E858E4}' />
     </worksheet>
     <worksheet name='Real vs Nominal'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Price per marla, nominal (left) and after inflation (right). Grey = 2019, indigo = 2022</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Prices rose 26% to 52% as listed. After inflation only Karachi clearly fell (% change 2019 to 2022)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1418,29 +1783,50 @@
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Year' datatype='integer' name='[year]' role='dimension' type='ordinal' />
             <column caption='Month' datatype='integer' name='[month]' role='dimension' type='ordinal' />
-            <column caption='Real price per marla (2022 rupees)' datatype='real' name='[Calc_Real]' role='measure' type='quantitative'>
-              <calculation class='tableau' formula='[price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END)' />
+            <column caption='As listed' datatype='real' name='[Calc_KPI_Change]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla] END)-1)*100,1)' />
+            </column>
+            <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
             </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
-            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
-            <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
-            <column-instance column='[Calc_Real]' derivation='Median' name='[med:Calc_Real:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_KPI_Change]' derivation='User' name='[usr:Calc_KPI_Change:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_KPI_Real]' derivation='User' name='[usr:Calc_KPI_Real:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Islamabad&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Karachi&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Lahore&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Change:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_KPI_Real:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' scope='cols' value='% change in price per marla, 2019 to 2022' />
+          </style-rule>
           <style-rule element='mark'>
-            <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
-              <map to='#94A3B8'>
-                <bucket>2019</bucket>
-              </map>
-              <map to='#4F46E5'>
-                <bucket>2022</bucket>
-              </map>
-            </encoding>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' value='n+#,##0;-#,##0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1448,22 +1834,23 @@
             <view>
               <breakdown value='auto' />
             </view>
-            <mark class='Circle' />
+            <mark class='Bar' />
             <encodings>
-              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]' />
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' />
             </encodings>
           </pane>
         </panes>
-        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
-        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk] + [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:Calc_Real:qk])</cols>
+        <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{4B3FCA68-2BE6-4AE8-B130-52BA56653428}' />
+      <simple-id uuid='{6FAFF68E-B776-4C96-A57B-C190984D81CD}' />
     </worksheet>
     <worksheet name='Rent Yield'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Yearly rent as % of house price (no rentals in Peshawar)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Karachi rent return fell from 4.7% to 3.0% of price (no Peshawar rentals)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1484,9 +1871,19 @@
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
             <column-instance column='[Calc_Yield]' derivation='User' name='[usr:Calc_Yield:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Islamabad&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Karachi&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Lahore&quot;' />
+            </groupfilter>
+          </filter>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Yield:qk]' scope='rows' value='Yearly rent as % of price' />
+          </style-rule>
           <style-rule element='mark'>
             <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
               <map to='#94A3B8'>
@@ -1496,6 +1893,13 @@
                 <bucket>2022</bucket>
               </map>
             </encoding>
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Yield:qk]' value='n#,##0.0' />
           </style-rule>
         </style>
         <panes>
@@ -1513,13 +1917,13 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Yield:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{CABB77E4-B6FC-47AA-91AD-0A87F53183E1}' />
+      <simple-id uuid='{90459195-E9EF-4FE4-A99F-498008FCD71A}' />
     </worksheet>
     <worksheet name='Affordability'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Rent (5-10 marla) plus 11 staple foods, as % of your income (2022)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Rent plus food rose 32% to 36% from 2019 to 2022. Harder or easier depends on pay</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1531,34 +1935,64 @@
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
             <column caption='Price' datatype='integer' name='[price]' role='measure' type='quantitative' />
             <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
-            <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Rent and staple food as % of income' datatype='real' name='[Calc_RentShare]' role='measure' type='quantitative'>
-              <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12981 WHEN &apos;Karachi&apos; THEN 14501 WHEN &apos;Lahore&apos; THEN 11566 WHEN &apos;Peshawar&apos; THEN 12834 END)/[Parameters].[Parameter 2]*100' />
+              <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END))/(IF MIN([snapshot_year])=2019 THEN [Parameters].[Parameter 2]/(1+[Parameters].[Parameter 5]/100) ELSE [Parameters].[Parameter 2] END)*100' />
+            </column>
+            <column caption='Monthly rent plus staple food (PKR)' datatype='real' name='[Calc_Cost]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND((MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN [price] END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)),0)' />
+            </column>
+            <column caption='Rent ads behind this bar' datatype='integer' name='[Calc_Rentals]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN 1 ELSE 0 END)' />
             </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
             <column-instance column='[Calc_RentShare]' derivation='User' name='[usr:Calc_RentShare:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Cost]' derivation='User' name='[usr:Calc_Cost:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Rentals]' derivation='User' name='[usr:Calc_Rentals:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <datasource-dependencies datasource='Parameters'>
             <column caption='Monthly household income (PKR)' datatype='integer' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='150000'>
               <calculation class='tableau' formula='150000' />
               <range granularity='10000' max='600000' min='50000' />
             </column>
+            <column caption='Pay rise 2019 to 2022, % (assumption; prices rose about 50%)' datatype='integer' name='[Parameter 5]' param-domain-type='range' role='measure' type='quantitative' value='50'>
+              <calculation class='tableau' formula='50' />
+              <range granularity='5' max='80' min='0' />
+            </column>
           </datasource-dependencies>
-          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
-            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Islamabad&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Karachi&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Lahore&quot;' />
+            </groupfilter>
           </filter>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]' scope='rows' value='% of monthly income' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
+              <map to='#94A3B8'>
+                <bucket>2019</bucket>
+              </map>
+              <map to='#4F46E5'>
+                <bucket>2022</bucket>
+              </map>
+            </encoding>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
           <style-rule element='cell'>
             <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]' value='n#,##0' />
           </style-rule>
-          <style-rule element='mark'>
-            <format attr='mark-color' value='#4F46E5' />
-            <format attr='mark-labels-show' value='true' />
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1568,20 +2002,42 @@
             </view>
             <mark class='Bar' />
             <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]' />
               <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Cost:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Rentals:qk]' />
             </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Year: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Rent and food as % of income: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Monthly cost (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Cost:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Rent ads behind this bar: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Rentals:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]</rows>
-        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</cols>
+        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{9AC50400-E977-498C-ADB2-604E457D726B}' />
+      <simple-id uuid='{3F75381F-57C4-438E-A38A-26AA051AC613}' />
     </worksheet>
     <worksheet name='Home Finder'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Where can we buy a 5-10 marla house? Instalment as % of income, by area (cheapest first)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Monthly income needed to buy, by area. Green: yours covers it. Amber: up to 1.5 times yours. Red: more</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1591,12 +2047,16 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
             <column caption='Price' datatype='integer' name='[price]' role='measure' type='quantitative' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
-            <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='Monthly income needed (PKR)' datatype='real' name='[Calc_IncomeNeeded]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND((MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/0.4,0)' />
+            </column>
             <column caption='Instalment as % of income' datatype='real' name='[Calc_InstShare]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND((MAX(MEDIAN([price])-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)))/[Parameters].[Parameter 2]*100,0)' />
             </column>
@@ -1608,11 +2068,13 @@
             </column>
             <column-instance column='[location]' derivation='None' name='[none:location:nk]' pivot='key' type='nominal' />
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_IncomeNeeded]' derivation='User' name='[usr:Calc_IncomeNeeded:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_InstShare]' derivation='User' name='[usr:Calc_InstShare:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Verdict]' derivation='User' name='[usr:Calc_Verdict:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Enough]' derivation='None' name='[none:Calc_Enough:nk]' pivot='key' type='nominal' />
             <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <datasource-dependencies datasource='Parameters'>
             <column caption='Monthly household income (PKR)' datatype='integer' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='150000'>
@@ -1640,10 +2102,13 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Enough:nk]'>
             <groupfilter function='member' level='[none:Calc_Enough:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
-          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk]' direction='ASC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]' />
+          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk]' direction='ASC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]' />
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]' scope='cols' value='Monthly income needed, PKR' />
+          </style-rule>
           <style-rule element='mark'>
             <encoding attr='color' field='[usr:Calc_Verdict:nk]' type='palette'>
               <map to='#15803D'>
@@ -1659,7 +2124,11 @@
             <format attr='mark-labels-show' value='true' />
           </style-rule>
           <style-rule element='cell'>
-            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]' value='n#,##0' />
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]' value='n#,##0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1670,20 +2139,44 @@
             <mark class='Bar' />
             <encodings>
               <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Verdict:nk]' />
-              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
             </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Area: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Monthly income needed (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Instalment as % of your income: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Verdict: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Verdict:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk])</rows>
-        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_InstShare:qk]</cols>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]</cols>
       </table>
-      <simple-id uuid='{B9C3691A-42D6-463D-BA0A-992280666459}' />
+      <simple-id uuid='{EFC06619-46F5-4D59-A1F6-09F8E86BD2A4}' />
     </worksheet>
     <worksheet name='Rent or Buy'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Monthly cost: renting (left) against a mortgage (right)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>A mortgage costs several times the rent (PKR; no Peshawar rentals)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1697,11 +2190,11 @@
             <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
-            <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
-            <column caption='Median monthly rent (PKR)' datatype='real' name='[Calc_Rent]' role='measure' type='quantitative'>
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='Rent' datatype='real' name='[Calc_Rent]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='MEDIAN(IF [purpose]=&apos;For Rent&apos; THEN [price] END)' />
             </column>
-            <column caption='Instalment to buy (PKR)' datatype='real' name='[Calc_SaleInst]' role='measure' type='quantitative'>
+            <column caption='Mortgage' datatype='real' name='[Calc_SaleInst]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND(MAX(MEDIAN(IF [purpose]=&apos;For Sale&apos; THEN [price] END)-[Parameters].[Parameter 3],0)*([Parameters].[Parameter 4]/1200)/(1-POWER(1+([Parameters].[Parameter 4]/1200),-240)),0)' />
             </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
@@ -1726,12 +2219,33 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]'>
             <groupfilter function='member' level='[none:size_band:nk]' member='&quot;5-10 marla&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Rent:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_SaleInst:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]</column>
+          </slices>
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' scope='cols' value='PKR per month' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
           <style-rule element='mark'>
-            <format attr='mark-color' value='#4F46E5' />
             <format attr='mark-labels-show' value='true' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' value='n#,##0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1740,18 +2254,22 @@
               <breakdown value='auto' />
             </view>
             <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]' />
+            </encodings>
           </pane>
         </panes>
-        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
-        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Rent:qk] + [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_SaleInst:qk])</cols>
+        <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{6F333D21-6009-4F17-9D9F-D81A9C14194C}' />
+      <simple-id uuid='{859AF5FE-6F56-4B7F-BE65-FBBE529BC0B7}' />
     </worksheet>
     <worksheet name='Deposit Years'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Years to save a 25% deposit (saving 20% of income)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Peshawar and Lahore need the fewest years to save a 25% deposit</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1761,11 +2279,12 @@
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
             <column caption='Price' datatype='integer' name='[price]' role='measure' type='quantitative' />
             <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
             <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
-            <column caption='Size Band' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Years to save a 25% deposit' datatype='real' name='[Calc_Years]' role='measure' type='quantitative'>
               <calculation class='tableau' formula='ROUND(MEDIAN([price])*0.25/([Parameters].[Parameter 2]*12*0.2),1)' />
             </column>
@@ -1773,6 +2292,7 @@
             <column-instance column='[Calc_Years]' derivation='User' name='[usr:Calc_Years:qk]' pivot='key' type='quantitative' />
             <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
             <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <datasource-dependencies datasource='Parameters'>
             <column caption='Monthly household income (PKR)' datatype='integer' name='[Parameter 2]' param-domain-type='range' role='measure' type='quantitative' value='150000'>
@@ -1789,12 +2309,23 @@
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]'>
             <groupfilter function='member' level='[none:size_band:nk]' member='&quot;5-10 marla&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
+          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' direction='ASC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]' />
           <aggregation value='true' />
         </view>
         <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]' scope='cols' value='Years' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]' value='n#,##0.0' />
+          </style-rule>
           <style-rule element='mark'>
             <format attr='mark-color' value='#4F46E5' />
             <format attr='mark-labels-show' value='true' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
           </style-rule>
         </style>
         <panes>
@@ -1804,20 +2335,408 @@
             </view>
             <mark class='Bar' />
             <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
               <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
             </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Years to save the deposit: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
           </pane>
         </panes>
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]</cols>
       </table>
-      <simple-id uuid='{F4B04852-181A-4CC7-B058-209CA5636A5C}' />
+      <simple-id uuid='{F70B4B46-1BD9-485E-AB77-8BA1F7C3EEC9}' />
+    </worksheet>
+    <worksheet name='Same Size'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Same size, cities within 6%: price per marla, 5-10 marla (2022)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
+            <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]'>
+            <groupfilter function='member' level='[none:size_band:nk]' member='&quot;5-10 marla&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='rows' value='Median PKR per marla' />
+          </style-rule>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Median price per marla, 5-10 marla houses (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</cols>
+      </table>
+      <simple-id uuid='{3540F489-1EB4-41DA-A405-3ECF4318B151}' />
+    </worksheet>
+    <worksheet name='New Premium'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Brand-new ads ask 13% to 31% more per marla (2022)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
+            <column caption='Ad says brand new' datatype='boolean' name='[kw_brand_new]' role='dimension' type='nominal' />
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[kw_brand_new]' derivation='None' name='[none:kw_brand_new:nk]' pivot='key' type='nominal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
+            <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='rows' value='Median PKR per marla' />
+          </style-rule>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Ad says brand new: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Median price per marla (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
+        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk])</cols>
+      </table>
+      <simple-id uuid='{052985A9-5A27-48B2-8C43-7F8AF2BE6B4C}' />
+    </worksheet>
+    <worksheet name='Area Ranking'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>The area matters most: 5 times from cheapest to dearest (100+ listings)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
+            <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
+            <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='Area (city)' datatype='string' name='[Calc_AreaName]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[location]+&apos; (&apos;+[city]+&apos;)&apos;' />
+            </column>
+            <column caption='Area has 100+ sale listings' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; THEN 1 ELSE 0 END)}&gt;=100' />
+            </column>
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_AreaName]' derivation='None' name='[none:Calc_AreaName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Area100]' derivation='None' name='[none:Calc_Area100:nk]' pivot='key' type='nominal' />
+            <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
+            <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Area100:nk]'>
+            <groupfilter function='member' level='[none:Calc_Area100:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]' direction='ASC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='cols' value='Median PKR per marla' />
+          </style-rule>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]' value='220' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>Area: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Median price per marla (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Listings behind this number: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
+      </table>
+      <simple-id uuid='{EF951DF6-1A85-4D12-933E-29E524E4F47A}' />
+    </worksheet>
+    <worksheet name='City to Area'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>2022 price per marla. Point at the City heading and press + to open its areas (30+ listings)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
+            <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
+            <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='Area has 30+ listings' datatype='boolean' name='[Calc_Area30]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=30' />
+            </column>
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calc_Area30]' derivation='None' name='[none:Calc_Area30:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
+            <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Area30:nk]'>
+            <groupfilter function='member' level='[none:Calc_Area30:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <sort class='computed' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk]' direction='DESC' using='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' scope='cols' value='Median PKR per marla' />
+          </style-rule>
+          <style-rule element='mark'>
+            <format attr='mark-color' value='#4F46E5' />
+            <format attr='mark-labels-show' value='true' />
+            <format attr='mark-labels-cull' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' value='n#,##0,,.00M;-#,##0,,.00M' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
+        <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
+      </table>
+      <simple-id uuid='{7C49A9DC-0ED4-45EE-983F-7441BE94A3A3}' />
+    </worksheet>
+    <worksheet name='Food Trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Staple food rose 46% to 66% from 2019 to 2022 (PBS prices; some months missing)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='food_basket' name='federated.foodbasket0001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.foodbasket0001'>
+            <column caption='Month' datatype='date' name='[Calc_Date]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='MAKEDATE([year],[month],1)' />
+            </column>
+            <column caption='Monthly staple food cost (PKR)' datatype='real' name='[basket_pkr]' role='measure' type='quantitative' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' type='nominal' />
+            <column caption='Month number' datatype='integer' name='[month]' role='dimension' type='ordinal' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='ordinal' />
+            <column-instance column='[Calc_Date]' derivation='None' name='[none:Calc_Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[basket_pkr]' derivation='Sum' name='[sum:basket_pkr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.foodbasket0001].[none:city:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.foodbasket0001].[sum:basket_pkr:qk]</rows>
+        <cols>[federated.foodbasket0001].[none:Calc_Date:qk]</cols>
+      </table>
+      <simple-id uuid='{8213277C-9A0F-430E-80D6-D3471E7C6A4F}' />
     </worksheet>
   </worksheets>
   <dashboards>
     <dashboard name='Home Finder - Can we afford it?'>
       <style />
-      <size maxheight='1700' maxwidth='1400' minheight='1700' minwidth='1400' sizing-mode='fixed' />
+      <size maxheight='1750' maxwidth='1400' minheight='1750' minwidth='1400' sizing-mode='fixed' />
       <datasources>
         <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
         <datasource name='Parameters' />
@@ -1825,7 +2744,90 @@
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='11000' id='38' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='3000' id='71' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='65' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>Home Finder</caption>
+              <button-caption-font-style fontcolor='#FFFFFF' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#4F46E5' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='66' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>A: Market</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='67' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>B: Price drivers</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='68' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>C: Affordability</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='69' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>D: Areas</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='70' type-v2='empty' w='1000' x='99000' y='0' />
+        </zone>
+        <zone h='11000' id='72' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Can our family afford a home here?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Set your income, savings and loan rate. 5-10 marla houses, 2022 asking prices, 20-year loan, areas with 30+ listings</run>
@@ -1835,8 +2837,8 @@
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='5000' id='42' param='horz' type-v2='layout-flow' w='100000' x='0' y='6000' fixed-size='80' is-fixed='true'>
-        <zone h='5000' id='39' w='34000' x='0' y='6000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
+        <zone h='5000' id='76' param='horz' type-v2='layout-flow' w='100000' x='0' y='6000' fixed-size='80' is-fixed='true'>
+        <zone h='5000' id='73' w='34000' x='0' y='6000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -1845,7 +2847,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='5000' id='40' w='33000' x='34000' y='6000' param='[Parameters].[Parameter 3]' type-v2='paramctrl'>
+        <zone h='5000' id='74' w='33000' x='34000' y='6000' param='[Parameters].[Parameter 3]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -1854,27 +2856,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='5000' id='41' w='33000' x='67000' y='6000' param='[Parameters].[Parameter 4]' type-v2='paramctrl'>
-          <zone-style>
-            <format attr='border-color' value='#E1E6EB' />
-            <format attr='border-style' value='solid' />
-            <format attr='border-width' value='1' />
-            <format attr='margin' value='6' />
-            <format attr='background-color' value='#FFFFFF' />
-          </zone-style>
-        </zone>
-        </zone>
-        <zone h='17000' id='45' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='300' is-fixed='true'>
-        <zone h='17000' id='43' name='Rent or Buy' w='56000' x='0' y='11000'>
-          <zone-style>
-            <format attr='border-color' value='#E1E6EB' />
-            <format attr='border-style' value='solid' />
-            <format attr='border-width' value='1' />
-            <format attr='margin' value='6' />
-            <format attr='background-color' value='#FFFFFF' />
-          </zone-style>
-        </zone>
-        <zone h='17000' id='44' name='Deposit Years' w='44000' x='56000' y='11000'>
+        <zone h='5000' id='75' w='33000' x='67000' y='6000' param='[Parameters].[Parameter 4]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -1884,7 +2866,27 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='72000' id='46' name='Home Finder' w='100000' x='0' y='28000'>
+        <zone h='17000' id='79' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='300' is-fixed='true'>
+        <zone h='17000' id='77' name='Rent or Buy' w='56000' x='0' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='17000' id='78' name='Deposit Years' w='44000' x='56000' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        </zone>
+        <zone h='72000' id='80' name='Home Finder' w='100000' x='0' y='28000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -1914,11 +2916,11 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{2477A162-757A-465D-8490-8C0251250B06}' />
+      <simple-id uuid='{3B38332F-F24C-4BEF-A7E7-3E50A08DD60B}' />
     </dashboard>
     <dashboard name='Page A - Market Overview'>
       <style />
-      <size maxheight='840' maxwidth='1400' minheight='840' minwidth='1400' sizing-mode='fixed' />
+      <size maxheight='1550' maxwidth='1400' minheight='1550' minwidth='1400' sizing-mode='fixed' />
       <datasources>
         <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
         <datasource name='Parameters' />
@@ -1926,7 +2928,90 @@
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='11000' id='17' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='3000' id='24' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='18' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>Home Finder</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='19' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>A: Market</caption>
+              <button-caption-font-style fontcolor='#FFFFFF' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#4F46E5' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='20' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>B: Price drivers</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='21' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>C: Affordability</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='22' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>D: Areas</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='23' type-v2='empty' w='1000' x='99000' y='0' />
+        </zone>
+        <zone h='11000' id='25' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Pakistan Property Market: what does a marla cost?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Houses for sale  |  Zameen.com 2019 vs 2022  |  PKR per marla (225 sq ft)  |  outliers removed</run>
@@ -1936,7 +3021,7 @@
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='20000' id='18' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='150' is-fixed='true'>
+        <zone h='20000' id='26' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='150' is-fixed='true'>
         <zone h='20000' id='11' name='KPI Median' w='16000' x='0' y='11000' fixed-size='220' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
@@ -1982,7 +3067,16 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='20000' id='16' w='20000' x='80000' y='11000' param='[Parameters].[Parameter 1]' type-v2='paramctrl'>
+        <zone h='20000' id='16' w='10000' x='80000' y='11000' param='[Parameters].[Parameter 1]' type-v2='paramctrl'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='20000' id='17' name='Bar City' w='10000' x='90000' y='11000' mode='checkdropdown' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:size_band:nk]' type-v2='filter'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -1992,8 +3086,8 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='40000' id='21' param='horz' type-v2='layout-flow' w='100000' x='0' y='31000'>
-        <zone h='40000' id='19' name='Map' w='58000' x='0' y='31000'>
+        <zone h='40000' id='29' param='horz' type-v2='layout-flow' w='100000' x='0' y='31000' fixed-size='440' is-fixed='true'>
+        <zone h='40000' id='27' name='Map' w='58000' x='0' y='31000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2002,7 +3096,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='40000' id='20' name='Bar City' w='42000' x='58000' y='31000' fixed-size='560' is-fixed='true'>
+        <zone h='40000' id='28' name='Bar City' w='42000' x='58000' y='31000' fixed-size='560' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2012,7 +3106,16 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='29000' id='22' name='Histogram' w='100000' x='0' y='71000'>
+        <zone h='29000' id='30' name='Histogram' w='100000' x='0' y='71000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='29000' id='31' name='City to Area' w='100000' x='0' y='71000' fixed-size='480' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2042,16 +3145,17 @@
                 <zone fixed-size='220' h='12000' id='907' is-fixed='true' name='Map' w='98400' x='800' y='61000' />
                 <zone fixed-size='220' h='12000' id='908' is-fixed='true' name='Bar City' w='98400' x='800' y='73000' />
                 <zone fixed-size='220' h='12000' id='909' is-fixed='true' name='Histogram' w='98400' x='800' y='85000' />
+                <zone fixed-size='220' h='12000' id='910' is-fixed='true' name='City to Area' w='98400' x='800' y='97000' />
               </zone>
             </zone>
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{6F6DCD25-9051-4EC3-9F38-7756DD258022}' />
+      <simple-id uuid='{08F19A4A-C429-40F4-96E9-C85EF4E8B41A}' />
     </dashboard>
     <dashboard name='Page B - What Drives Price'>
       <style />
-      <size maxheight='840' maxwidth='1400' minheight='840' minwidth='1400' sizing-mode='fixed' />
+      <size maxheight='890' maxwidth='1400' minheight='890' minwidth='1400' sizing-mode='fixed' />
       <datasources>
         <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
         <datasource name='Parameters' />
@@ -2059,7 +3163,90 @@
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='11000' id='23' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='3000' id='38' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='32' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>Home Finder</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='33' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>A: Market</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='34' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>B: Price drivers</caption>
+              <button-caption-font-style fontcolor='#FFFFFF' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#4F46E5' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='35' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>C: Affordability</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='36' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>D: Areas</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='37' type-v2='empty' w='1000' x='99000' y='0' />
+        </zone>
+        <zone h='11000' id='39' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>What drives the price?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Size, location, nearby schools and who is selling</run>
@@ -2069,8 +3256,8 @@
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='45000' id='27' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000'>
-        <zone h='45000' id='24' name='Scatter' w='42000' x='0' y='11000'>
+        <zone h='45000' id='43' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000'>
+        <zone h='45000' id='40' name='Scatter' w='42000' x='0' y='11000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2079,7 +3266,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='45000' id='25' name='Scatter' w='8000' x='42000' y='11000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' type-v2='color' fixed-size='130' is-fixed='true'>
+        <zone h='45000' id='41' name='Scatter' w='8000' x='42000' y='11000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' type-v2='color' fixed-size='130' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2088,7 +3275,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='45000' id='26' name='By Size' w='50000' x='50000' y='11000'>
+        <zone h='45000' id='42' name='By Size' w='50000' x='50000' y='11000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2098,8 +3285,8 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='44000' id='30' param='horz' type-v2='layout-flow' w='100000' x='0' y='56000'>
-        <zone h='44000' id='28' name='Amenities' w='50000' x='0' y='56000' fixed-size='600' is-fixed='true'>
+        <zone h='44000' id='46' param='horz' type-v2='layout-flow' w='100000' x='0' y='56000'>
+        <zone h='44000' id='44' name='Amenities' w='50000' x='0' y='56000' fixed-size='600' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2108,7 +3295,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='44000' id='29' name='Agencies' w='50000' x='50000' y='56000'>
+        <zone h='44000' id='45' name='Agencies' w='50000' x='50000' y='56000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2140,19 +3327,103 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{435093FB-A813-48E7-8354-AD2B8B6F7AE9}' />
+      <simple-id uuid='{5DCE170C-6480-4A93-BBE9-4A048088C1C4}' />
     </dashboard>
     <dashboard name='Page C - Affordability'>
       <style />
-      <size maxheight='840' maxwidth='1400' minheight='840' minwidth='1400' sizing-mode='fixed' />
+      <size maxheight='1270' maxwidth='1400' minheight='1270' minwidth='1400' sizing-mode='fixed' />
       <datasources>
         <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
         <datasource name='Parameters' />
+        <datasource caption='food_basket' name='federated.foodbasket0001' />
       </datasources>
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='11000' id='31' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='3000' id='53' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='47' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>Home Finder</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='48' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>A: Market</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='49' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>B: Price drivers</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='50' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>C: Affordability</caption>
+              <button-caption-font-style fontcolor='#FFFFFF' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#4F46E5' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='51' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>D: Areas</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='52' type-v2='empty' w='1000' x='99000' y='0' />
+        </zone>
+        <zone h='11000' id='54' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Where can a middle-class family afford to live?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Inflation-adjusted prices, rent against price, and rent plus food against your income</run>
@@ -2162,7 +3433,7 @@
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='40000' id='32' name='Real vs Nominal' w='100000' x='0' y='11000'>
+        <zone h='40000' id='55' name='Real vs Nominal' w='100000' x='0' y='11000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2171,8 +3442,8 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='49000' id='37' param='horz' type-v2='layout-flow' w='100000' x='0' y='51000'>
-        <zone h='49000' id='33' name='Rent Yield' w='50000' x='0' y='51000'>
+        <zone h='49000' id='61' param='horz' type-v2='layout-flow' w='100000' x='0' y='51000'>
+        <zone h='49000' id='56' name='Rent Yield' w='50000' x='0' y='51000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2181,8 +3452,8 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='49000' id='36' param='vert' type-v2='layout-flow' w='50000' x='50000' y='51000'>
-        <zone h='8000' id='34' w='50000' x='50000' y='51000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
+        <zone h='49000' id='60' param='vert' type-v2='layout-flow' w='50000' x='50000' y='51000'>
+        <zone h='8000' id='57' w='50000' x='50000' y='51000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2191,7 +3462,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='41000' id='35' name='Affordability' w='50000' x='50000' y='59000'>
+        <zone h='8000' id='58' w='50000' x='50000' y='59000' param='[Parameters].[Parameter 5]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2200,6 +3471,35 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
+        <zone h='33000' id='59' name='Affordability' w='50000' x='50000' y='67000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        </zone>
+        </zone>
+        <zone h='40000' id='64' param='horz' type-v2='layout-flow' w='100000' x='0' y='60000' fixed-size='360' is-fixed='true'>
+        <zone h='40000' id='62' name='Food Trend' w='90000' x='0' y='60000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='40000' id='63' name='Food Trend' w='10000' x='90000' y='60000' pane-specification-id='0' param='[federated.foodbasket0001].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
         </zone>
         </zone>
           <zone-style>
@@ -2218,12 +3518,188 @@
                 <zone fixed-size='220' h='12000' id='902' is-fixed='true' name='Real vs Nominal' w='98400' x='800' y='1000' />
                 <zone fixed-size='220' h='12000' id='903' is-fixed='true' name='Rent Yield' w='98400' x='800' y='13000' />
                 <zone fixed-size='220' h='12000' id='904' is-fixed='true' name='Affordability' w='98400' x='800' y='25000' />
+                <zone fixed-size='220' h='12000' id='905' is-fixed='true' name='Food Trend' w='98400' x='800' y='37000' />
               </zone>
             </zone>
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{13F9B92A-B49E-4108-B924-3B08B94433E8}' />
+      <simple-id uuid='{5B6E53AC-1BC2-4E07-89F5-27571AE0E319}' />
+    </dashboard>
+    <dashboard name='Page D - Areas and Condition'>
+      <style />
+      <size maxheight='1420' maxwidth='1400' minheight='1420' minwidth='1400' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+        <datasource name='Parameters' />
+      </datasources>
+      <zones>
+        <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
+        <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
+        <zone h='3000' id='87' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='81' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>Home Finder</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='82' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>A: Market</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='83' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>B: Price drivers</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='84' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>C: Affordability</caption>
+              <button-caption-font-style fontcolor='#0F172A' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#FFFFFF' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='85' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+          <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
+            <button-visual-state>
+              <caption>D: Areas</caption>
+              <button-caption-font-style fontcolor='#FFFFFF' fontname='Tableau Bold' fontsize='11' />
+              <format attr='background-color' value='#4F46E5' />
+            </button-visual-state>
+          </button>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='3000' id='86' type-v2='empty' w='1000' x='99000' y='0' />
+        </zone>
+        <zone h='11000' id='88' type-v2='text' w='100000' x='0' y='0'>
+          <formatted-text>
+            <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Does the area matter more than the city?&#10;</run>
+            <run fontcolor='#A5B4FC' fontsize='10'>Same-size comparison, the premium for new houses, and every area with 100+ sale listings</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='background-color' value='#0F172A' />
+            <format attr='margin' value='10' />
+          </zone-style>
+        </zone>
+        <zone h='32000' id='92' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='330' is-fixed='true'>
+        <zone h='32000' id='89' name='Same Size' w='45000' x='0' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='32000' id='90' name='New Premium' w='45000' x='45000' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='32000' id='91' name='New Premium' w='10000' x='90000' y='11000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        </zone>
+        <zone h='57000' id='95' param='horz' type-v2='layout-flow' w='100000' x='0' y='43000' fixed-size='900' is-fixed='true'>
+        <zone h='57000' id='93' name='Area Ranking' w='90000' x='0' y='43000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='57000' id='94' name='Area Ranking' w='10000' x='90000' y='43000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        </zone>
+          <zone-style>
+            <format attr='background-color' value='#E9EEF5' />
+            <format attr='margin' value='12' />
+          </zone-style>
+        </zone>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout name='Phone'>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='900' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='901' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='220' h='12000' id='902' is-fixed='true' name='Same Size' w='98400' x='800' y='1000' />
+                <zone fixed-size='220' h='12000' id='903' is-fixed='true' name='New Premium' w='98400' x='800' y='13000' />
+                <zone fixed-size='220' h='12000' id='904' is-fixed='true' name='Area Ranking' w='98400' x='800' y='25000' />
+              </zone>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{FDBE36D5-4F12-4D45-BBC3-74279D57014C}' />
     </dashboard>
   </dashboards>
   <windows saved-dpi-scale-factor='1.25' source-height='37'>
@@ -2403,6 +3879,28 @@
         </edge>
       </cards>
     </window>
+    <window class='worksheet' name='City to Area'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
     <window class='worksheet' name='Scatter'>
       <cards>
         <edge name='left'>
@@ -2557,6 +4055,94 @@
         </edge>
       </cards>
     </window>
+    <window class='worksheet' name='Food Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Same Size'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='New Premium'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Area Ranking'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
     <window class='worksheet' name='Home Finder'>
       <cards>
         <edge name='left'>
@@ -2649,8 +4235,12 @@
         <viewpoint name='Histogram'>
           <zoom type='entire-view' />
         </viewpoint>
+        <viewpoint name='City to Area'>
+          <zoom type='fit-width' />
+        </viewpoint>
       </viewpoints>
       <active id='-1' />
+      <simple-id uuid='{13AF2363-D6AC-58EB-85C9-DAF12AD17072}' />
     </window>
     <window class='dashboard' name='Page B - What Drives Price'>
       <viewpoints>
@@ -2668,6 +4258,7 @@
         </viewpoint>
       </viewpoints>
       <active id='-1' />
+      <simple-id uuid='{5B2A2669-918A-5ACA-8370-87B74A9ECB96}' />
     </window>
     <window class='dashboard' name='Page C - Affordability'>
       <viewpoints>
@@ -2680,8 +4271,27 @@
         <viewpoint name='Affordability'>
           <zoom type='entire-view' />
         </viewpoint>
+        <viewpoint name='Food Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
       </viewpoints>
       <active id='-1' />
+      <simple-id uuid='{15C07297-051E-53EC-BBD5-05C70FF84BFB}' />
+    </window>
+    <window class='dashboard' name='Page D - Areas and Condition'>
+      <viewpoints>
+        <viewpoint name='Same Size'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='New Premium'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Area Ranking'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{E05C1D5E-9CFD-5484-8757-E95E466DEECC}' />
     </window>
     <window class='dashboard' maximized='true' name='Home Finder - Can we afford it?'>
       <viewpoints>
@@ -2696,6 +4306,7 @@
         </viewpoint>
       </viewpoints>
       <active id='-1' />
+      <simple-id uuid='{29643783-A3ED-589D-BCA9-3F8065D2C3BF}' />
     </window>
   </windows>
 </workbook>
