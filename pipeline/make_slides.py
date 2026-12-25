@@ -69,20 +69,20 @@ slide("Demo: can our family afford a home?", ["Set income, savings and loan rate
       notes="Do this live: move income to 500,000 and show areas turning amber and green. "
             "How: Tableau parameters plus calculated fields for the loan instalment over 20 years on the price minus the savings entered. "
             " Only areas with 30 or more listings. (1.5 minutes)")
-slide("Market overview", ["3.29M median per marla in 2022", "+43.8% in rupees since 2019", "-3.7% after inflation", "Click a city on the map to filter"],
+slide("Market overview", ["3.29M median per marla in 2022", "+43.8% in rupees since 2019", "-4.7% after inflation", "Click a city on the map to filter"],
       S / "dashboard_page_a.png",
-      notes="How: KPI tiles are calculated fields; the budget control is a parameter. The inflation result depends "
-            "on which CPI months are used, and some months are estimated, so call it roughly flat. (50 seconds)")
+      notes="How: KPI tiles are calculated fields; the budget control is a parameter. Each ad is adjusted by the inflation index "
+            "of its own month. Karachi clearly fell; the other two cities are about flat. (50 seconds)")
 slide("Drill down: city to area", ["Press + on City", "Areas with 30+ listings"], S / "drill_down.png",
       notes="How: a Tableau hierarchy of City and Location. This is the drill-down: overview first, then detail. (30 seconds)")
 slide("What drives price", ["Area alone explains 76%", "With city, year and rooms: 81%", "Schools matter little once size is fixed",
                             "Agency figures compare asking prices only"], S / "page_b.png",
       notes="How: a linear regression on log price with an 80/20 train and test split gave the 76% and 81%. "
             "Do not say any agency overcharges: we did not control for the exact area. (50 seconds)")
-slide("Area matters, and so does condition", ["Same size, same price: the three big cities are within 3%", "Brand-new ads ask 13-31% more", "Dearest area is 5.3 times the cheapest"],
+slide("Area matters, and so does condition", ["Same size, same price: the three big cities are within 3%", "Brand-new ads ask 13-31% more", "Dearest area is 3.5 times the cheapest (2022)"],
       S / "page_d.png",
       notes="How: a fourth dashboard page built from the same cleaned data. The same-size chart keeps only 5-10 marla houses in 2022. "
-            "The area ranking uses areas with 100 or more sale listings, so one odd ad cannot decide the median. (40 seconds)")
+            "The area ranking uses areas with 50 or more sale listings in 2022, so one odd ad cannot decide the median. (40 seconds)")
 slide("Food cost over time", ["11 staple foods per city", "Family of about six (our assumption)", "Karachi: food +66%, house prices +26%"],
       S / "food_trend.png",
       notes="How: we took 43 monthly Pakistan Bureau of Statistics price reports from the Internet Archive, "
@@ -90,15 +90,20 @@ slide("Food cost over time", ["11 staple foods per city", "Family of about six (
 slide("Did it get harder? It depends on pay", ["Rent plus food rose 32% to 36%", "If pay rose 50%, the share of income fell", "If pay stayed flat, Karachi went from 32% to 43%"],
       S / "page_c.png",
       notes="Move the pay slider on page C from 50 to 0 to show both cases. Pay is not in our data, so we do not claim one of them. (50 seconds)")
+slide("A typical household's budget", ["Middle urban household, government survey", "Small listed rental + food, bills, school, health",
+                                       "2022: Karachi 87%, Lahore 91%, Islamabad 145%", "Listed rentals lean towards better-off homes"],
+      S / "page_c.png",
+      notes="How: income and spending from the PBS household survey, 4th fifth of urban households. 2022 is our estimate between "
+            "the 2018-19 and 2024-25 rounds. Say that Islamabad has only 13 ads in 2022. (50 seconds)")
 slide("Answer: rent plus food", ["Islamabad 52% of PKR 150,000", "Lahore 48%", "Karachi 43%: cheapest of the three",
                                  "Peshawar: no rental data"], S / "page_c.png",
-      notes="This answers the question for a renting family. Utilities, transport and school fees are not included. (50 seconds)")
+      notes="This answers the question for a renting family. This chart has food and rent only; the previous slide adds bills, school and health. (50 seconds)")
 slide("Recommendations", ["Renting on a middle income: Karachi is cheapest of the three", "Buying: compare price per marla by area, not by city alone",
                           "Lenders: at an assumed 20% rate, a 20-year loan is out of reach at PKR 150,000", "Planners: look at deposit time, 12 to 18 years"],
       notes="Each recommendation points back to one chart. (40 seconds)")
 slide("Limits and next steps", ["Asking prices, not sale prices", "Two snapshots only, so no forecasting",
-                                "Loan rate and food basket are assumptions", "Some inflation months are estimated",
-                                "Next: full monthly CPI, more household costs"],
+                                "Loan rate and food basket are assumptions", "Household figures are by province; 2022 is estimated",
+                                "Next: transport costs, newer listings"],
       notes="Say the limits before you are asked. (30 seconds)")
 p.save(ROOT / "docs/Zameen_Presentation.pptx")
 print("slides", len(p.slides._sldIdLst))

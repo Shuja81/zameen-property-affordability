@@ -23,17 +23,17 @@ A data visualization project that takes two years of Zameen.com house listings, 
 
 ## Key findings
 
-**Prices rose sharply in rupees; after inflation the picture is close to flat.** Median asking price per marla, houses for sale, outliers excluded:
+**Prices rose sharply in rupees; after inflation they were flat or lower.** Median asking price per marla, houses for sale, outliers excluded:
 
 | City | 2019 | 2022 | Change in rupees | Change after inflation |
 |---|---:|---:|---:|---:|
-| Islamabad | 2.42M | 3.58M | +47.9% | 0.0% |
-| Karachi | 2.81M | 3.54M | +25.9% | -13.1% |
-| Lahore | 2.14M | 3.25M | +51.9% | +1.3% |
+| Islamabad | 2.42M | 3.58M | +47.9% | -0.7% |
+| Karachi | 2.81M | 3.54M | +25.9% | -12.7% |
+| Lahore | 2.14M | 3.25M | +51.9% | 0.0% |
 | Peshawar | no data | 3.30M | n/a | n/a |
-| **All** | 2.29M | 3.29M | **+43.8%** | **-3.7%** |
+| **All** | 2.29M | 3.29M | **+43.8%** | **-4.7%** |
 
-The after-inflation column uses the dashboard's CPI months. With annual CPI averages instead, the figures are Islamabad +9.4%, Karachi -6.9%, Lahore +12.3%. Only Karachi's fall holds under both, so treat the real change as unsettled until monthly CPI is added.
+Each advert is adjusted by the index of the month it was posted. With one average index per listing period instead, the figures are Islamabad +4.5%, Karachi -11.0%, Lahore +7.3%, so only Karachi's fall holds under both.
 
 ![CPI sensitivity](docs/analysis/12_cpi_sensitivity.png)
 
@@ -41,6 +41,7 @@ The after-inflation column uses the dashboard's CPI months. With annual CPI aver
 - **Cheapest to rent (2022):** a 5-10 marla house has a median monthly rent of PKR 50,000 in Karachi, 60,000 in Lahore and 65,000 in Islamabad. On a PKR 150,000 household income that is 33%, 40% and 43% of income. Karachi and Islamabad have small rental samples (83 and 74).
 - **Rent against price:** Karachi's yearly rent fell from 4.7% of the sale price to 3.0%.
 - **Nearby schools:** listings with 10 or more schools nearby have a median of 3.59M per marla, against 3.17M with none. This is an association, not proof of cause.
+- **Typical household (2022):** a listed home under 5 marla plus food, utilities, school and health takes 87% of a typical urban income in Karachi, 91% in Lahore and 145% in Islamabad (13 adverts). Listed rentals lean towards better-off homes.
 - **Marla definition does not change the ranking:** using 272.25 sq ft instead of 225 keeps the 2022 order (Islamabad, Karachi, Peshawar, Lahore).
 
 ## Home Finder: can our family afford a home here?
@@ -89,9 +90,10 @@ Pakistani house prices are quoted per property, in different units (marla, kanal
 |---|---|---|
 | Kaggle, *Zameen.com Property Data Pakistan* (huzefakhan), `Property.csv` | 2019 snapshot (Aug 2018 to Aug 2019) | 191,393 rows, 17 columns |
 | GitHub, `huzefakhan/Realstate-Data-set-2022-Zameen.com` | 2022 snapshot: 9 linked tables | 29,078 house listings, about 930k nearby places |
-| State Bank of Pakistan statistical supplement FY22 (PBS CPI, base 2015-16) | Inflation index | `data/external/cpi.csv` |
+| Pakistan Bureau of Statistics, historical index workbook (base 2015-16) | Monthly inflation index | `data/external/cpi.csv` |
+| Pakistan Bureau of Statistics, household survey (HIES) 2018-19 and 2024-25 | Income, utility, school and health spending | `data/external/household.csv` |
 
-**How the CPI was applied.** July 2021 to June 2022 use the published monthly index. The 2019 snapshot months use the FY19 annual average (117.18). July to September 2022 carry June 2022 forward. These are approximations; the `basis` column in the file records which applies to each month.
+**How the CPI was applied.** Every listing month uses the published monthly national index; there are no estimated months.
 
 ## Cleaning pipeline
 
@@ -179,7 +181,7 @@ From 2019 to 2022 the monthly cost of rent plus food rose 32% to 36%, against ge
 
 ![Food cost trend](docs/screenshots/food_trend.png)
 
-**Page D: areas and condition.** Same-size comparison across cities, the premium for new houses, and a ranking of every area with 100+ sale listings.
+**Page D: areas and condition.** Same-size comparison across cities, the premium for new houses, and a ranking of every area with 50+ sale listings in 2022.
 
 ![Page D](docs/screenshots/page_d.png)
 
@@ -203,6 +205,9 @@ From 2019 to 2022 the monthly cost of rent plus food rose 32% to 36%, against ge
 
 ```bash
 pip install pandas numpy matplotlib
+pip install openpyxl xlrd
+python pipeline/parse_cpi.py           # inflation index from the PBS workbook
+python pipeline/parse_hies.py          # typical household figures from the survey tables
 python pipeline/audit.py               # profiles the raw files
 python pipeline/clean_zameen.py        # builds data/clean/
 python tests/test_data.py              # 8 data-quality checks
@@ -219,7 +224,8 @@ python pipeline/analysis.py            # charts and price model
 | `pipeline/audit.py`, `analysis.py` | Raw audit, analysis, model, charts |
 | `tests/test_data.py` | Data-quality tests |
 | `data/clean/` | Cleaning log and quality scorecard (the large CSV is regenerated) |
-| `data/external/cpi.csv` | Inflation index |
+| `data/external/cpi.csv`, `household.csv` | Inflation index, household survey figures |
+| `pipeline/parse_cpi.py`, `parse_hies.py` | Build those two files |
 | `dashboards/` | Tableau workbook |
 | `docs/` | Diagram and screenshots |
 
@@ -230,20 +236,22 @@ python pipeline/analysis.py            # charts and price model
 - The 2022 data is houses only, so 2019 is limited to houses too.
 - Peshawar has 97 sale listings in 2022 and none in 2019.
 - 2022 has few rentals (1,556 rows), especially in Islamabad and Karachi.
-- The inflation adjustment uses annual and carried-forward values for some months.
+- Household income and spending are by province, not city (Islamabad uses urban Punjab), and the 2022 values are estimates between two survey rounds.
+- The Islamabad 2022 small-home rent rests on 13 adverts.
 - The 2019 data has no descriptions, so its duplicate rule is stricter than for 2022.
-- **The daily-essentials half covers 11 staple foods only.** Prices come from 43 monthly PBS weekly-price annexes (Internet Archive copies). The quantities for a family of about six are our assumption, and utilities, transport, school fees and health are not included.
+- **The daily-essentials half covers 11 staple foods only.** Prices come from 43 monthly PBS weekly-price annexes (Internet Archive copies). The quantities for a family of about six are our assumption, and transport, water, phone and clothing are not counted.
 
 ## Status and roadmap
 
 | Item | Status |
 |---|---|
 | Data collection and cleaning | Done |
-| Inflation adjustment | Done (approximate for some months) |
+| Inflation adjustment | Done (monthly index) |
 | Exploratory analysis, model, insights, slides | Done |
 | Page A and the Home Finder page | Done |
-| Pages B and C | Done |
+| Pages B, C and D | Done |
 | Essentials basket from PBS weekly price reports | Done: in Page C |
+| Typical household budget from the PBS household survey | Done: in Page C |
 | Packaged `.twbx` and final report | Done (submitted directly, not stored in git) |
 
 ## Team

@@ -582,10 +582,10 @@
         <calculation class='tableau' formula='MEDIAN([price_per_marla])/1000000' />
       </column>
       <column caption='Real price per marla (2022 rupees)' datatype='real' name='[Calc_Real]' role='measure' type='quantitative'>
-        <calculation class='tableau' formula='[price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END)' />
+        <calculation class='tableau' formula='[price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END)' />
       </column>
       <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
-        <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
+        <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)-1)*100,1)' />
       </column>
       <column caption='House size' datatype='string' name='[Calc_Size]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='CASE [size_band] WHEN &apos;Under 5 marla&apos; THEN &apos;1. under 5&apos; WHEN &apos;5-10 marla&apos; THEN &apos;2. 5-10&apos; WHEN &apos;10-20 marla&apos; THEN &apos;3. 10-20&apos; ELSE &apos;4. 20+&apos; END' />
@@ -635,6 +635,21 @@
       <column caption='Rent ads behind this bar' datatype='integer' name='[Calc_Rentals]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='SUM(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;5-10 marla&apos; THEN 1 ELSE 0 END)' />
       </column>
+      <column caption='Small-home rent and basics as % of typical income' datatype='real' name='[Calc_TypShare]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN [price] END)+((IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 5591 WHEN &apos;Karachi&apos; THEN 4810 WHEN &apos;Lahore&apos; THEN 5591 WHEN &apos;Peshawar&apos; THEN 7397 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 9071 WHEN &apos;Karachi&apos; THEN 7008 WHEN &apos;Lahore&apos; THEN 9071 WHEN &apos;Peshawar&apos; THEN 10898 END END)))/(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 41043 WHEN &apos;Karachi&apos; THEN 39559 WHEN &apos;Lahore&apos; THEN 41043 WHEN &apos;Peshawar&apos; THEN 49138 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 60148 WHEN &apos;Karachi&apos; THEN 55696 WHEN &apos;Lahore&apos; THEN 60148 WHEN &apos;Peshawar&apos; THEN 73522 END END)*100' />
+      </column>
+      <column caption='Typical monthly household income (PKR)' datatype='real' name='[Calc_TypIncome]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 41043 WHEN &apos;Karachi&apos; THEN 39559 WHEN &apos;Lahore&apos; THEN 41043 WHEN &apos;Peshawar&apos; THEN 49138 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 60148 WHEN &apos;Karachi&apos; THEN 55696 WHEN &apos;Lahore&apos; THEN 60148 WHEN &apos;Peshawar&apos; THEN 73522 END END)' />
+      </column>
+      <column caption='Monthly rent, under 5 marla (PKR)' datatype='real' name='[Calc_TypRent]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ROUND(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN [price] END),0)' />
+      </column>
+      <column caption='Food, utilities, school and health (PKR)' datatype='real' name='[Calc_TypBasics]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ROUND(((IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 5591 WHEN &apos;Karachi&apos; THEN 4810 WHEN &apos;Lahore&apos; THEN 5591 WHEN &apos;Peshawar&apos; THEN 7397 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 9071 WHEN &apos;Karachi&apos; THEN 7008 WHEN &apos;Lahore&apos; THEN 9071 WHEN &apos;Peshawar&apos; THEN 10898 END END)),0)' />
+      </column>
+      <column caption='Rent ads behind this bar' datatype='integer' name='[Calc_TypAds]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN 1 ELSE 0 END)' />
+      </column>
       <column caption='Asking price (PKR million)' datatype='real' name='[Calc_PriceM]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='[price]/1000000' />
       </column>
@@ -644,8 +659,8 @@
       <column caption='Size has 10+ ads in the city' datatype='boolean' name='[Calc_SizeOK]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='[area_marla]&lt;=40 AND {FIXED [city],[Calc_SizeStep]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=10' />
       </column>
-      <column caption='Area has 100+ sale listings' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
-        <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; THEN 1 ELSE 0 END)}&gt;=100' />
+      <column caption='Area has 50+ sale listings in 2022' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=50' />
       </column>
       <column caption='Area (city)' datatype='string' name='[Calc_AreaName]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='[location]+&apos; (&apos;+[city]+&apos;)&apos;' />
@@ -870,6 +885,9 @@
       </object-graph>
     </datasource>
   </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
   <actions>
     <action caption='Filter by city (Map)' name='[Action1_city]'>
       <activation auto-clear='true' type='on-select' />
@@ -948,7 +966,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{7C035B8B-6857-4C3D-B48F-E19C46EB3C86}' />
+      <simple-id uuid='{46D8626A-A995-4C94-827A-20E9475480C5}' />
     </worksheet>
     <worksheet name='KPI Listings'>
       <layout-options>
@@ -1010,7 +1028,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{0C61E616-17B5-4853-A877-361F4111C71F}' />
+      <simple-id uuid='{D66A0445-86E9-4489-8061-03EAFDA0C1EE}' />
     </worksheet>
     <worksheet name='KPI Change'>
       <layout-options>
@@ -1071,7 +1089,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{B7B46325-CE5B-4952-9915-BFA511EB39B6}' />
+      <simple-id uuid='{94DB5173-6F76-4EF9-8B6A-653734EC4813}' />
     </worksheet>
     <worksheet name='KPI Budget'>
       <layout-options>
@@ -1143,7 +1161,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{4611E27B-3487-4D4D-9E3F-A713D9CA5675}' />
+      <simple-id uuid='{E7A70AA2-B5AB-4FA5-8DE6-937EF12E3944}' />
     </worksheet>
     <worksheet name='Map'>
       <layout-options>
@@ -1158,6 +1176,9 @@
           <datasources>
             <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
           </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
             <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
@@ -1234,7 +1255,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:latitude:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:longitude:qk]</cols>
       </table>
-      <simple-id uuid='{7B700C9F-46F9-400E-BD3C-D909FB57C8B0}' />
+      <simple-id uuid='{D83B10A3-BDDA-4634-A4A8-B6DB7B25694D}' />
     </worksheet>
     <worksheet name='Bar City'>
       <layout-options>
@@ -1329,13 +1350,13 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{21EDBDD8-845D-418E-845C-2271BFA1C831}' />
+      <simple-id uuid='{C28937C7-76A4-48FF-9320-8B1F01B8D6A5}' />
     </worksheet>
     <worksheet name='Histogram'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Most houses list at PKR 1.5M to 4M per marla (bars are PKR 0.5M bands, labelled by their start)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Most 2022 houses list at PKR 1.5M to 4M per marla (bars are PKR 0.5M bands, labelled by their start)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -1347,9 +1368,11 @@
           <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
             <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
             <column caption='Listing Count' datatype='integer' name='[listing_count]' role='measure' type='quantitative' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Price per marla band (PKR M)' datatype='real' name='[Calc_Bin]' role='dimension' type='quantitative'>
               <calculation class='tableau' formula='FLOOR([price_per_marla]/500000)*0.5' />
             </column>
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
             <column-instance column='[listing_count]' derivation='Sum' name='[sum:listing_count:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Bin]' derivation='None' name='[none:Calc_Bin:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Bin]' derivation='None' name='[none:Calc_Bin:ok]' pivot='key' type='ordinal' />
@@ -1357,6 +1380,9 @@
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
           <filter class='quantitative' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Bin:qk]' included-values='in-range'>
             <min>0</min>
@@ -1396,7 +1422,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Bin:ok]</cols>
       </table>
-      <simple-id uuid='{84EC181D-F469-4DDF-92FE-0AAB621535E9}' />
+      <simple-id uuid='{CABDADA7-BAE5-4116-9C3C-0403B03B3A83}' />
     </worksheet>
     <worksheet name='KPI Real'>
       <layout-options>
@@ -1418,7 +1444,7 @@
             <column caption='Month' datatype='integer' name='[month]' role='dimension' type='ordinal' />
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
             <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
-              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
+              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)-1)*100,1)' />
             </column>
             <column-instance column='[Calc_KPI_Real]' derivation='User' name='[usr:Calc_KPI_Real:qk]' pivot='key' type='quantitative' />
             <column-instance column='[size_band]' derivation='None' name='[none:size_band:nk]' pivot='key' type='nominal' />
@@ -1460,7 +1486,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{6BE778D7-E020-4535-8010-ACF17DAE00C2}' />
+      <simple-id uuid='{8C04D82C-EAC9-421F-BAAC-AC3C9922251A}' />
     </worksheet>
     <worksheet name='Scatter'>
       <layout-options>
@@ -1547,7 +1573,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_SizeStep:nk]</cols>
       </table>
-      <simple-id uuid='{3B4A5264-30F9-4FC5-AC6F-ABC6D6B9A7D2}' />
+      <simple-id uuid='{5BA5F07C-286D-429B-AC1D-0578F27D0217}' />
     </worksheet>
     <worksheet name='By Size'>
       <layout-options>
@@ -1617,7 +1643,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Size:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{482F4D43-2097-4CF9-B95F-FEF7BEBD659D}' />
+      <simple-id uuid='{F15C3CCB-FB72-4C47-9536-E5FD28E6E664}' />
     </worksheet>
     <worksheet name='Amenities'>
       <layout-options>
@@ -1688,7 +1714,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Schools:nk]</cols>
       </table>
-      <simple-id uuid='{F1F03662-94CB-46B7-BF40-03C67B5571D7}' />
+      <simple-id uuid='{AFD9524F-E393-4EE5-85FF-6A01D7F4683C}' />
     </worksheet>
     <worksheet name='Agencies'>
       <layout-options>
@@ -1762,7 +1788,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:agency:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]</cols>
       </table>
-      <simple-id uuid='{DB1911C7-625D-4E3C-8169-5D3365E858E4}' />
+      <simple-id uuid='{27DF11CA-E77C-4247-9DF5-20CB14DF1CA8}' />
     </worksheet>
     <worksheet name='Real vs Nominal'>
       <layout-options>
@@ -1787,7 +1813,7 @@
               <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla] END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla] END)-1)*100,1)' />
             </column>
             <column caption='After inflation' datatype='real' name='[Calc_KPI_Real]' role='measure' type='quantitative'>
-              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*175.71/(CASE [year]*100+[month] WHEN 201807 THEN 117.18 WHEN 201808 THEN 117.18 WHEN 201809 THEN 117.18 WHEN 201810 THEN 117.18 WHEN 201811 THEN 117.18 WHEN 201812 THEN 117.18 WHEN 201901 THEN 117.18 WHEN 201902 THEN 117.18 WHEN 201903 THEN 117.18 WHEN 201904 THEN 117.18 WHEN 201905 THEN 117.18 WHEN 201906 THEN 117.18 WHEN 201907 THEN 117.18 WHEN 201908 THEN 117.18 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.5 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 175.71 WHEN 202208 THEN 175.71 WHEN 202209 THEN 175.71 END) END)-1)*100,1)' />
+              <calculation class='tableau' formula='ROUND((MEDIAN(IF [snapshot_year]=2022 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)/MEDIAN(IF [snapshot_year]=2019 THEN [price_per_marla]*185.68/(CASE [year]*100+[month] WHEN 201807 THEN 114.3 WHEN 201808 THEN 113.9 WHEN 201809 THEN 113.9 WHEN 201810 THEN 116.3 WHEN 201811 THEN 116.2 WHEN 201812 THEN 115.8 WHEN 201901 THEN 116.1 WHEN 201902 THEN 117.1 WHEN 201903 THEN 119.5 WHEN 201904 THEN 120.3 WHEN 201905 THEN 121.0 WHEN 201906 THEN 121.6 WHEN 201907 THEN 123.9 WHEN 201908 THEN 125.9 WHEN 201909 THEN 126.86 WHEN 201910 THEN 129.16 WHEN 201911 THEN 130.9 WHEN 201912 THEN 130.45 WHEN 202001 THEN 133.04 WHEN 202002 THEN 131.64 WHEN 202003 THEN 131.69 WHEN 202004 THEN 130.59 WHEN 202005 THEN 131.01 WHEN 202006 THEN 132.08 WHEN 202007 THEN 135.38 WHEN 202008 THEN 136.23 WHEN 202009 THEN 138.32 WHEN 202010 THEN 140.67 WHEN 202011 THEN 141.83 WHEN 202012 THEN 140.86 WHEN 202101 THEN 140.56 WHEN 202102 THEN 143.09 WHEN 202103 THEN 143.61 WHEN 202104 THEN 145.09 WHEN 202105 THEN 145.24 WHEN 202106 THEN 144.82 WHEN 202107 THEN 146.76 WHEN 202108 THEN 147.61 WHEN 202109 THEN 150.74 WHEN 202110 THEN 153.61 WHEN 202111 THEN 158.18 WHEN 202112 THEN 158.16 WHEN 202201 THEN 158.78 WHEN 202202 THEN 160.61 WHEN 202203 THEN 161.88 WHEN 202204 THEN 164.49 WHEN 202205 THEN 165.23 WHEN 202206 THEN 175.71 WHEN 202207 THEN 183.34 WHEN 202208 THEN 187.84 WHEN 202209 THEN 185.68 END) END)-1)*100,1)' />
             </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_KPI_Change]' derivation='User' name='[usr:Calc_KPI_Change:qk]' pivot='key' type='quantitative' />
@@ -1844,7 +1870,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{6FAFF68E-B776-4C96-A57B-C190984D81CD}' />
+      <simple-id uuid='{3F1526D4-07D9-4A89-AFDF-4D37C44BFB11}' />
     </worksheet>
     <worksheet name='Rent Yield'>
       <layout-options>
@@ -1917,13 +1943,13 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Yield:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{90459195-E9EF-4FE4-A99F-498008FCD71A}' />
+      <simple-id uuid='{78D26A24-0F62-49B5-BEC7-A1CEFCF6EF22}' />
     </worksheet>
     <worksheet name='Affordability'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>Rent plus food rose 32% to 36% from 2019 to 2022. Harder or easier depends on pay</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Rent (5-10 marla) plus food rose 32% to 36% from 2019 to 2022. Harder or easier depends on pay</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -2031,7 +2057,127 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{3F75381F-57C4-438E-A38A-26AA051AC613}' />
+      <simple-id uuid='{FCD70471-A7D7-4356-A1BA-B7D1BBBFFF9D}' />
+    </worksheet>
+    <worksheet name='Typical Budget'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>Listed rent (under 5 marla) plus food, bills, school and health: 87% to 157% of a typical urban income (Islamabad 2022: only 13 ads)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1lsoc8j0ble4gd1b4lydj0tk3a76'>
+            <column caption='Price' datatype='integer' name='[price]' role='measure' type='quantitative' />
+            <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='House size' datatype='string' name='[size_band]' role='dimension' type='nominal' />
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
+            <column caption='Small-home rent and basics as % of typical income' datatype='real' name='[Calc_TypShare]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN [price] END)+((IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 5591 WHEN &apos;Karachi&apos; THEN 4810 WHEN &apos;Lahore&apos; THEN 5591 WHEN &apos;Peshawar&apos; THEN 7397 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 9071 WHEN &apos;Karachi&apos; THEN 7008 WHEN &apos;Lahore&apos; THEN 9071 WHEN &apos;Peshawar&apos; THEN 10898 END END)))/(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 41043 WHEN &apos;Karachi&apos; THEN 39559 WHEN &apos;Lahore&apos; THEN 41043 WHEN &apos;Peshawar&apos; THEN 49138 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 60148 WHEN &apos;Karachi&apos; THEN 55696 WHEN &apos;Lahore&apos; THEN 60148 WHEN &apos;Peshawar&apos; THEN 73522 END END)*100' />
+            </column>
+            <column caption='Typical monthly household income (PKR)' datatype='real' name='[Calc_TypIncome]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 41043 WHEN &apos;Karachi&apos; THEN 39559 WHEN &apos;Lahore&apos; THEN 41043 WHEN &apos;Peshawar&apos; THEN 49138 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 60148 WHEN &apos;Karachi&apos; THEN 55696 WHEN &apos;Lahore&apos; THEN 60148 WHEN &apos;Peshawar&apos; THEN 73522 END END)' />
+            </column>
+            <column caption='Monthly rent, under 5 marla (PKR)' datatype='real' name='[Calc_TypRent]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND(MEDIAN(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN [price] END),0)' />
+            </column>
+            <column caption='Food, utilities, school and health (PKR)' datatype='real' name='[Calc_TypBasics]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ROUND(((IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 8833 WHEN &apos;Karachi&apos; THEN 8377 WHEN &apos;Lahore&apos; THEN 7462 WHEN &apos;Peshawar&apos; THEN 8181 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 12882 WHEN &apos;Karachi&apos; THEN 13924 WHEN &apos;Lahore&apos; THEN 11419 WHEN &apos;Peshawar&apos; THEN 12593 END END)+(IF MIN([snapshot_year])=2019 THEN CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 5591 WHEN &apos;Karachi&apos; THEN 4810 WHEN &apos;Lahore&apos; THEN 5591 WHEN &apos;Peshawar&apos; THEN 7397 END ELSE CASE ATTR([city]) WHEN &apos;Islamabad&apos; THEN 9071 WHEN &apos;Karachi&apos; THEN 7008 WHEN &apos;Lahore&apos; THEN 9071 WHEN &apos;Peshawar&apos; THEN 10898 END END)),0)' />
+            </column>
+            <column caption='Rent ads behind this bar' datatype='integer' name='[Calc_TypAds]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [purpose]=&apos;For Rent&apos; AND [size_band]=&apos;Under 5 marla&apos; THEN 1 ELSE 0 END)' />
+            </column>
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[snapshot_year]' derivation='None' name='[none:snapshot_year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calc_TypShare]' derivation='User' name='[usr:Calc_TypShare:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_TypIncome]' derivation='User' name='[usr:Calc_TypIncome:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_TypRent]' derivation='User' name='[usr:Calc_TypRent:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_TypBasics]' derivation='User' name='[usr:Calc_TypBasics:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_TypAds]' derivation='User' name='[usr:Calc_TypAds:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Islamabad&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Karachi&quot;' />
+              <groupfilter function='member' level='[none:city:nk]' member='&quot;Lahore&quot;' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]' scope='rows' value='% of typical income (100 = all of it)' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[none:snapshot_year:ok]' type='palette'>
+              <map to='#94A3B8'>
+                <bucket>2019</bucket>
+              </map>
+              <map to='#4F46E5'>
+                <bucket>2022</bucket>
+              </map>
+            </encoding>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]' value='n#,##0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]' />
+              <text column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypIncome:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypRent:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypBasics:qk]' />
+              <tooltip column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypAds:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#64748B'>City: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Year: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Share of typical income (%): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Typical monthly income (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypIncome:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Monthly rent (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypRent:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Food, utilities, school, health (PKR): </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypBasics:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+                <run fontcolor='#64748B'>Rent ads behind this bar: </run>
+                <run bold='true'>&lt;[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypAds:qk]&gt;</run>
+                <run>&#198;&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+          </pane>
+        </panes>
+        <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]</rows>
+        <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
+      </table>
+      <simple-id uuid='{9EFFC418-A9D6-4E8B-8FBC-33649880B818}' />
     </worksheet>
     <worksheet name='Home Finder'>
       <layout-options>
@@ -2170,7 +2316,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]</cols>
       </table>
-      <simple-id uuid='{EFC06619-46F5-4D59-A1F6-09F8E86BD2A4}' />
+      <simple-id uuid='{191EAA84-A280-45BF-9200-90024DD591E7}' />
     </worksheet>
     <worksheet name='Rent or Buy'>
       <layout-options>
@@ -2263,7 +2409,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{859AF5FE-6F56-4B7F-BE65-FBBE529BC0B7}' />
+      <simple-id uuid='{51A76C0F-05DD-4090-81EF-ED6CDD64EF14}' />
     </worksheet>
     <worksheet name='Deposit Years'>
       <layout-options>
@@ -2357,7 +2503,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]</cols>
       </table>
-      <simple-id uuid='{F70B4B46-1BD9-485E-AB77-8BA1F7C3EEC9}' />
+      <simple-id uuid='{4F0BDE79-4687-4061-93A8-95EA43D8372F}' />
     </worksheet>
     <worksheet name='Same Size'>
       <layout-options>
@@ -2440,7 +2586,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</cols>
       </table>
-      <simple-id uuid='{3540F489-1EB4-41DA-A405-3ECF4318B151}' />
+      <simple-id uuid='{29B91A11-0817-4DDE-9F97-145D665805E8}' />
     </worksheet>
     <worksheet name='New Premium'>
       <layout-options>
@@ -2523,13 +2669,13 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk])</cols>
       </table>
-      <simple-id uuid='{052985A9-5A27-48B2-8C43-7F8AF2BE6B4C}' />
+      <simple-id uuid='{F6DACA44-8899-478F-B76D-81CBEBE38DBB}' />
     </worksheet>
     <worksheet name='Area Ranking'>
       <layout-options>
         <title>
           <formatted-text>
-            <run bold='true' fontcolor='#0F172A' fontsize='10'>The area matters most: 5 times from cheapest to dearest (100+ listings)</run>
+            <run bold='true' fontcolor='#0F172A' fontsize='10'>The area matters most: 3.5 times from cheapest to dearest in 2022 (areas with 50+ listings)</run>
           </formatted-text>
         </title>
       </layout-options>
@@ -2544,11 +2690,12 @@
             <column caption='Location' datatype='string' name='[location]' role='dimension' type='nominal' />
             <column caption='Price Per Marla' datatype='real' name='[price_per_marla]' role='measure' type='quantitative' />
             <column caption='Purpose' datatype='string' name='[purpose]' role='dimension' type='nominal' />
+            <column caption='Snapshot Year' datatype='integer' name='[snapshot_year]' role='dimension' type='quantitative' />
             <column caption='Area (city)' datatype='string' name='[Calc_AreaName]' role='dimension' type='nominal'>
               <calculation class='tableau' formula='[location]+&apos; (&apos;+[city]+&apos;)&apos;' />
             </column>
-            <column caption='Area has 100+ sale listings' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
-              <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; THEN 1 ELSE 0 END)}&gt;=100' />
+            <column caption='Area has 50+ sale listings in 2022' datatype='boolean' name='[Calc_Area100]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='{FIXED [city],[location]: SUM(IF [purpose]=&apos;For Sale&apos; AND [snapshot_year]=2022 THEN 1 ELSE 0 END)}&gt;=50' />
             </column>
             <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
             <column-instance column='[price_per_marla]' derivation='Median' name='[med:price_per_marla:qk]' pivot='key' type='quantitative' />
@@ -2558,6 +2705,9 @@
           </datasource-dependencies>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[purpose]'>
             <groupfilter function='member' level='[purpose]' member='&quot;For Sale&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok]'>
+            <groupfilter function='member' level='[none:snapshot_year:ok]' member='2022' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
           <filter class='categorical' column='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Area100:nk]'>
             <groupfilter function='member' level='[none:Calc_Area100:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
@@ -2613,7 +2763,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{EF951DF6-1A85-4D12-933E-29E524E4F47A}' />
+      <simple-id uuid='{1264E604-5505-4853-B344-A71080B6DA66}' />
     </worksheet>
     <worksheet name='City to Area'>
       <layout-options>
@@ -2681,7 +2831,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{7C49A9DC-0ED4-45EE-983F-7441BE94A3A3}' />
+      <simple-id uuid='{F0F65F50-8896-4475-8889-7C9AEAE4F64E}' />
     </worksheet>
     <worksheet name='Food Trend'>
       <layout-options>
@@ -2730,7 +2880,7 @@
         <rows>[federated.foodbasket0001].[sum:basket_pkr:qk]</rows>
         <cols>[federated.foodbasket0001].[none:Calc_Date:qk]</cols>
       </table>
-      <simple-id uuid='{8213277C-9A0F-430E-80D6-D3471E7C6A4F}' />
+      <simple-id uuid='{40A13253-A7A2-4180-B7FC-95A7CFC03414}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -2744,8 +2894,8 @@
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='3000' id='71' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
-        <zone h='3000' id='65' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='72' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='66' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
             <button-visual-state>
               <caption>Home Finder</caption>
@@ -2761,7 +2911,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='66' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='67' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
             <button-visual-state>
               <caption>A: Market</caption>
@@ -2777,7 +2927,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='67' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='68' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
             <button-visual-state>
               <caption>B: Price drivers</caption>
@@ -2793,7 +2943,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='68' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='69' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
             <button-visual-state>
               <caption>C: Affordability</caption>
@@ -2809,7 +2959,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='69' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='70' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
             <button-visual-state>
               <caption>D: Areas</caption>
@@ -2825,9 +2975,9 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='70' type-v2='empty' w='1000' x='99000' y='0' />
+        <zone h='3000' id='71' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='72' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='73' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Can our family afford a home here?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Set your income, savings and loan rate. 5-10 marla houses, 2022 asking prices, 20-year loan, areas with 30+ listings</run>
@@ -2837,8 +2987,8 @@
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='5000' id='76' param='horz' type-v2='layout-flow' w='100000' x='0' y='6000' fixed-size='80' is-fixed='true'>
-        <zone h='5000' id='73' w='34000' x='0' y='6000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
+        <zone h='5000' id='77' param='horz' type-v2='layout-flow' w='100000' x='0' y='6000' fixed-size='80' is-fixed='true'>
+        <zone h='5000' id='74' w='34000' x='0' y='6000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2847,7 +2997,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='5000' id='74' w='33000' x='34000' y='6000' param='[Parameters].[Parameter 3]' type-v2='paramctrl'>
+        <zone h='5000' id='75' w='33000' x='34000' y='6000' param='[Parameters].[Parameter 3]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2856,27 +3006,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='5000' id='75' w='33000' x='67000' y='6000' param='[Parameters].[Parameter 4]' type-v2='paramctrl'>
-          <zone-style>
-            <format attr='border-color' value='#E1E6EB' />
-            <format attr='border-style' value='solid' />
-            <format attr='border-width' value='1' />
-            <format attr='margin' value='6' />
-            <format attr='background-color' value='#FFFFFF' />
-          </zone-style>
-        </zone>
-        </zone>
-        <zone h='17000' id='79' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='300' is-fixed='true'>
-        <zone h='17000' id='77' name='Rent or Buy' w='56000' x='0' y='11000'>
-          <zone-style>
-            <format attr='border-color' value='#E1E6EB' />
-            <format attr='border-style' value='solid' />
-            <format attr='border-width' value='1' />
-            <format attr='margin' value='6' />
-            <format attr='background-color' value='#FFFFFF' />
-          </zone-style>
-        </zone>
-        <zone h='17000' id='78' name='Deposit Years' w='44000' x='56000' y='11000'>
+        <zone h='5000' id='76' w='33000' x='67000' y='6000' param='[Parameters].[Parameter 4]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2886,7 +3016,27 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='72000' id='80' name='Home Finder' w='100000' x='0' y='28000'>
+        <zone h='17000' id='80' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='300' is-fixed='true'>
+        <zone h='17000' id='78' name='Rent or Buy' w='56000' x='0' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='17000' id='79' name='Deposit Years' w='44000' x='56000' y='11000'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        </zone>
+        <zone h='72000' id='81' name='Home Finder' w='100000' x='0' y='28000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -2916,7 +3066,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{3B38332F-F24C-4BEF-A7E7-3E50A08DD60B}' />
+      <simple-id uuid='{D89DFC69-17B5-46ED-BD62-CF0FD6ED7B0D}' />
     </dashboard>
     <dashboard name='Page A - Market Overview'>
       <style />
@@ -3151,7 +3301,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{08F19A4A-C429-40F4-96E9-C85EF4E8B41A}' />
+      <simple-id uuid='{D4BE8363-3EB4-49BF-9ED3-FDAEB918E8DA}' />
     </dashboard>
     <dashboard name='Page B - What Drives Price'>
       <style />
@@ -3327,11 +3477,11 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{5DCE170C-6480-4A93-BBE9-4A048088C1C4}' />
+      <simple-id uuid='{964C054F-62DA-47A7-9190-BCE238EDAE5E}' />
     </dashboard>
     <dashboard name='Page C - Affordability'>
       <style />
-      <size maxheight='1270' maxwidth='1400' minheight='1270' minwidth='1400' sizing-mode='fixed' />
+      <size maxheight='1640' maxwidth='1400' minheight='1640' minwidth='1400' sizing-mode='fixed' />
       <datasources>
         <datasource caption='zameen_clean' name='federated.1lsoc8j0ble4gd1b4lydj0tk3a76' />
         <datasource name='Parameters' />
@@ -3426,14 +3576,14 @@
         <zone h='11000' id='54' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Where can a middle-class family afford to live?&#10;</run>
-            <run fontcolor='#A5B4FC' fontsize='10'>Inflation-adjusted prices, rent against price, and rent plus food against your income</run>
+            <run fontcolor='#A5B4FC' fontsize='10'>Typical household budget, inflation-adjusted prices, rent against price, and rent plus food against your own income</run>
           </formatted-text>
           <zone-style>
             <format attr='background-color' value='#0F172A' />
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='40000' id='55' name='Real vs Nominal' w='100000' x='0' y='11000'>
+        <zone h='24000' id='55' name='Typical Budget' w='100000' x='0' y='9000' fixed-size='360' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3442,8 +3592,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='49000' id='61' param='horz' type-v2='layout-flow' w='100000' x='0' y='51000'>
-        <zone h='49000' id='56' name='Rent Yield' w='50000' x='0' y='51000'>
+        <zone h='30000' id='56' name='Real vs Nominal' w='100000' x='0' y='33000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3452,8 +3601,8 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='49000' id='60' param='vert' type-v2='layout-flow' w='50000' x='50000' y='51000'>
-        <zone h='8000' id='57' w='50000' x='50000' y='51000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
+        <zone h='37000' id='62' param='horz' type-v2='layout-flow' w='100000' x='0' y='63000'>
+        <zone h='37000' id='57' name='Rent Yield' w='50000' x='0' y='63000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3462,7 +3611,8 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='8000' id='58' w='50000' x='50000' y='59000' param='[Parameters].[Parameter 5]' type-v2='paramctrl'>
+        <zone h='37000' id='61' param='vert' type-v2='layout-flow' w='50000' x='50000' y='63000'>
+        <zone h='6000' id='58' w='50000' x='50000' y='63000' param='[Parameters].[Parameter 2]' type-v2='paramctrl'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3471,7 +3621,16 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='33000' id='59' name='Affordability' w='50000' x='50000' y='67000'>
+        <zone h='6000' id='59' w='50000' x='50000' y='69000' param='[Parameters].[Parameter 5]' type-v2='paramctrl'>
+          <zone-style>
+            <format attr='border-color' value='#E1E6EB' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='margin' value='6' />
+            <format attr='background-color' value='#FFFFFF' />
+          </zone-style>
+        </zone>
+        <zone h='25000' id='60' name='Affordability' w='50000' x='50000' y='75000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3482,8 +3641,8 @@
         </zone>
         </zone>
         </zone>
-        <zone h='40000' id='64' param='horz' type-v2='layout-flow' w='100000' x='0' y='60000' fixed-size='360' is-fixed='true'>
-        <zone h='40000' id='62' name='Food Trend' w='90000' x='0' y='60000'>
+        <zone h='30000' id='65' param='horz' type-v2='layout-flow' w='100000' x='0' y='70000' fixed-size='360' is-fixed='true'>
+        <zone h='30000' id='63' name='Food Trend' w='90000' x='0' y='70000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3492,7 +3651,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='40000' id='63' name='Food Trend' w='10000' x='90000' y='60000' pane-specification-id='0' param='[federated.foodbasket0001].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+        <zone h='30000' id='64' name='Food Trend' w='10000' x='90000' y='70000' pane-specification-id='0' param='[federated.foodbasket0001].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3515,16 +3674,17 @@
           <zones>
             <zone h='100000' id='900' type-v2='layout-basic' w='100000' x='0' y='0'>
               <zone h='98000' id='901' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
-                <zone fixed-size='220' h='12000' id='902' is-fixed='true' name='Real vs Nominal' w='98400' x='800' y='1000' />
-                <zone fixed-size='220' h='12000' id='903' is-fixed='true' name='Rent Yield' w='98400' x='800' y='13000' />
-                <zone fixed-size='220' h='12000' id='904' is-fixed='true' name='Affordability' w='98400' x='800' y='25000' />
-                <zone fixed-size='220' h='12000' id='905' is-fixed='true' name='Food Trend' w='98400' x='800' y='37000' />
+                <zone fixed-size='220' h='12000' id='902' is-fixed='true' name='Typical Budget' w='98400' x='800' y='1000' />
+                <zone fixed-size='220' h='12000' id='903' is-fixed='true' name='Real vs Nominal' w='98400' x='800' y='13000' />
+                <zone fixed-size='220' h='12000' id='904' is-fixed='true' name='Rent Yield' w='98400' x='800' y='25000' />
+                <zone fixed-size='220' h='12000' id='905' is-fixed='true' name='Affordability' w='98400' x='800' y='37000' />
+                <zone fixed-size='220' h='12000' id='906' is-fixed='true' name='Food Trend' w='98400' x='800' y='49000' />
               </zone>
             </zone>
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{5B6E53AC-1BC2-4E07-89F5-27571AE0E319}' />
+      <simple-id uuid='{6F2C6DD7-DD1B-4691-9DEB-345B543454E0}' />
     </dashboard>
     <dashboard name='Page D - Areas and Condition'>
       <style />
@@ -3536,8 +3696,8 @@
       <zones>
         <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
         <zone h='100000' id='8' type-v2='layout-flow' param='vert' w='100000' x='0' y='0'>
-        <zone h='3000' id='87' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
-        <zone h='3000' id='81' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='88' param='horz' type-v2='layout-flow' w='100000' x='0' y='0' fixed-size='44' is-fixed='true'>
+        <zone h='3000' id='82' type-v2='dashboard-object' w='20000' x='0' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{29643783-A3ED-589D-BCA9-3F8065D2C3BF}&quot;' button-type='text'>
             <button-visual-state>
               <caption>Home Finder</caption>
@@ -3553,7 +3713,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='82' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='83' type-v2='dashboard-object' w='20000' x='20000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{13AF2363-D6AC-58EB-85C9-DAF12AD17072}&quot;' button-type='text'>
             <button-visual-state>
               <caption>A: Market</caption>
@@ -3569,7 +3729,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='83' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='84' type-v2='dashboard-object' w='20000' x='40000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{5B2A2669-918A-5ACA-8370-87B74A9ECB96}&quot;' button-type='text'>
             <button-visual-state>
               <caption>B: Price drivers</caption>
@@ -3585,7 +3745,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='84' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='85' type-v2='dashboard-object' w='20000' x='60000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{15C07297-051E-53EC-BBD5-05C70FF84BFB}&quot;' button-type='text'>
             <button-visual-state>
               <caption>C: Affordability</caption>
@@ -3601,7 +3761,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='85' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
+        <zone h='3000' id='86' type-v2='dashboard-object' w='20000' x='80000' y='0' fixed-size='200' is-fixed='true'>
           <button action='tabdoc:goto-sheet window-id=&quot;{E05C1D5E-9CFD-5484-8757-E95E466DEECC}&quot;' button-type='text'>
             <button-visual-state>
               <caption>D: Areas</caption>
@@ -3617,20 +3777,20 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='3000' id='86' type-v2='empty' w='1000' x='99000' y='0' />
+        <zone h='3000' id='87' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='88' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='89' type-v2='text' w='100000' x='0' y='0'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Does the area matter more than the city?&#10;</run>
-            <run fontcolor='#A5B4FC' fontsize='10'>Same-size comparison, the premium for new houses, and every area with 100+ sale listings</run>
+            <run fontcolor='#A5B4FC' fontsize='10'>Same-size comparison, the premium for new houses, and every area with 50+ sale listings in 2022</run>
           </formatted-text>
           <zone-style>
             <format attr='background-color' value='#0F172A' />
             <format attr='margin' value='10' />
           </zone-style>
         </zone>
-        <zone h='32000' id='92' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='330' is-fixed='true'>
-        <zone h='32000' id='89' name='Same Size' w='45000' x='0' y='11000'>
+        <zone h='32000' id='93' param='horz' type-v2='layout-flow' w='100000' x='0' y='11000' fixed-size='330' is-fixed='true'>
+        <zone h='32000' id='90' name='Same Size' w='45000' x='0' y='11000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3639,7 +3799,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='32000' id='90' name='New Premium' w='45000' x='45000' y='11000'>
+        <zone h='32000' id='91' name='New Premium' w='45000' x='45000' y='11000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3648,7 +3808,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='32000' id='91' name='New Premium' w='10000' x='90000' y='11000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+        <zone h='32000' id='92' name='New Premium' w='10000' x='90000' y='11000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3658,8 +3818,8 @@
           </zone-style>
         </zone>
         </zone>
-        <zone h='57000' id='95' param='horz' type-v2='layout-flow' w='100000' x='0' y='43000' fixed-size='900' is-fixed='true'>
-        <zone h='57000' id='93' name='Area Ranking' w='90000' x='0' y='43000'>
+        <zone h='57000' id='96' param='horz' type-v2='layout-flow' w='100000' x='0' y='43000' fixed-size='900' is-fixed='true'>
+        <zone h='57000' id='94' name='Area Ranking' w='90000' x='0' y='43000'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3668,7 +3828,7 @@
             <format attr='background-color' value='#FFFFFF' />
           </zone-style>
         </zone>
-        <zone h='57000' id='94' name='Area Ranking' w='10000' x='90000' y='43000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
+        <zone h='57000' id='95' name='Area Ranking' w='10000' x='90000' y='43000' pane-specification-id='0' param='[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]' type-v2='color' fixed-size='140' is-fixed='true'>
           <zone-style>
             <format attr='border-color' value='#E1E6EB' />
             <format attr='border-style' value='solid' />
@@ -3699,7 +3859,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{FDBE36D5-4F12-4D45-BBC3-74279D57014C}' />
+      <simple-id uuid='{90E42924-00A7-4895-9A0E-069CF6B938AD}' />
     </dashboard>
   </dashboards>
   <windows saved-dpi-scale-factor='1.25' source-height='37'>
@@ -3968,6 +4128,28 @@
       </cards>
     </window>
     <window class='worksheet' name='Agencies'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Typical Budget'>
       <cards>
         <edge name='left'>
           <strip size='160'>
@@ -4262,6 +4444,9 @@
     </window>
     <window class='dashboard' name='Page C - Affordability'>
       <viewpoints>
+        <viewpoint name='Typical Budget'>
+          <zoom type='entire-view' />
+        </viewpoint>
         <viewpoint name='Real vs Nominal'>
           <zoom type='entire-view' />
         </viewpoint>

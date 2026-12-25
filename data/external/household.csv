@@ -1,0 +1,9 @@
+city,year,income,utilities,school_health,basis
+Islamabad,2019,41043,2858,2733,HIES 2018-19
+Islamabad,2022,60148,5313,3758,"estimate, 0.55 of the way to HIES 2024-25"
+Lahore,2019,41043,2858,2733,HIES 2018-19
+Lahore,2022,60148,5313,3758,"estimate, 0.55 of the way to HIES 2024-25"
+Karachi,2019,39559,2392,2418,HIES 2018-19
+Karachi,2022,55696,4330,2678,"estimate, 0.55 of the way to HIES 2024-25"
+Peshawar,2019,49138,3423,3974,HIES 2018-19
+Peshawar,2022,73522,6003,4895,"estimate, 0.55 of the way to HIES 2024-25"

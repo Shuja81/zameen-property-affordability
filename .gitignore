@@ -39,3 +39,6 @@ pipeline/report_figures.py
 pipeline/build_workbook.py
 pipeline/findings_charts.py
 pipeline/make_architecture.py
+
+# presentation prep notes (kept locally)
+docs/DEFENCE_GUIDE.md

@@ -1,30 +1,52 @@
 year_month,cpi,basis
-2018-07,117.18,FY19 annual average
-2018-08,117.18,FY19 annual average
-2018-09,117.18,FY19 annual average
-2018-10,117.18,FY19 annual average
-2018-11,117.18,FY19 annual average
-2018-12,117.18,FY19 annual average
-2019-01,117.18,FY19 annual average
-2019-02,117.18,FY19 annual average
-2019-03,117.18,FY19 annual average
-2019-04,117.18,FY19 annual average
-2019-05,117.18,FY19 annual average
-2019-06,117.18,FY19 annual average
-2019-07,117.18,FY19 annual average
-2019-08,117.18,FY19 annual average
-2021-07,146.76,monthly (SBP table 3.1)
-2021-08,147.61,monthly (SBP table 3.1)
-2021-09,150.74,monthly (SBP table 3.1)
-2021-10,153.61,monthly (SBP table 3.1)
-2021-11,158.18,monthly (SBP table 3.1)
-2021-12,158.16,monthly (SBP table 3.1)
-2022-01,158.78,monthly (SBP table 3.1)
-2022-02,160.61,monthly (SBP table 3.1)
-2022-03,161.88,monthly (SBP table 3.1)
-2022-04,164.5,monthly (SBP table 3.1)
-2022-05,165.23,monthly (SBP table 3.1)
-2022-06,175.71,monthly (SBP table 3.1)
-2022-07,175.71,Jun-22 carried forward
-2022-08,175.71,Jun-22 carried forward
-2022-09,175.71,Jun-22 carried forward
+2018-07,114.3,monthly (PBS historical index)
+2018-08,113.9,monthly (PBS historical index)
+2018-09,113.9,monthly (PBS historical index)
+2018-10,116.3,monthly (PBS historical index)
+2018-11,116.2,monthly (PBS historical index)
+2018-12,115.8,monthly (PBS historical index)
+2019-01,116.1,monthly (PBS historical index)
+2019-02,117.1,monthly (PBS historical index)
+2019-03,119.5,monthly (PBS historical index)
+2019-04,120.3,monthly (PBS historical index)
+2019-05,121.0,monthly (PBS historical index)
+2019-06,121.6,monthly (PBS historical index)
+2019-07,123.9,monthly (PBS historical index)
+2019-08,125.9,monthly (PBS historical index)
+2019-09,126.86,monthly (PBS historical index)
+2019-10,129.16,monthly (PBS historical index)
+2019-11,130.9,monthly (PBS historical index)
+2019-12,130.45,monthly (PBS historical index)
+2020-01,133.04,monthly (PBS historical index)
+2020-02,131.64,monthly (PBS historical index)
+2020-03,131.69,monthly (PBS historical index)
+2020-04,130.59,monthly (PBS historical index)
+2020-05,131.01,monthly (PBS historical index)
+2020-06,132.08,monthly (PBS historical index)
+2020-07,135.38,monthly (PBS historical index)
+2020-08,136.23,monthly (PBS historical index)
+2020-09,138.32,monthly (PBS historical index)
+2020-10,140.67,monthly (PBS historical index)
+2020-11,141.83,monthly (PBS historical index)
+2020-12,140.86,monthly (PBS historical index)
+2021-01,140.56,monthly (PBS historical index)
+2021-02,143.09,monthly (PBS historical index)
+2021-03,143.61,monthly (PBS historical index)
+2021-04,145.09,monthly (PBS historical index)
+2021-05,145.24,monthly (PBS historical index)
+2021-06,144.82,monthly (PBS historical index)
+2021-07,146.76,monthly (PBS historical index)
+2021-08,147.61,monthly (PBS historical index)
+2021-09,150.74,monthly (PBS historical index)
+2021-10,153.61,monthly (PBS historical index)
+2021-11,158.18,monthly (PBS historical index)
+2021-12,158.16,monthly (PBS historical index)
+2022-01,158.78,monthly (PBS historical index)
+2022-02,160.61,monthly (PBS historical index)
+2022-03,161.88,monthly (PBS historical index)
+2022-04,164.49,monthly (PBS historical index)
+2022-05,165.23,monthly (PBS historical index)
+2022-06,175.71,monthly (PBS historical index)
+2022-07,183.34,monthly (PBS historical index)
+2022-08,187.84,monthly (PBS historical index)
+2022-09,185.68,monthly (PBS historical index)
