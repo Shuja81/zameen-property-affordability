@@ -2,7 +2,6 @@
 raw/
 *.zip
 *.rar
-Property.csv.zip
 # Big generated table: regenerate with pipeline/clean_zameen.py
 data/clean/zameen_clean.csv
 # Tableau extracts / temp
@@ -11,27 +10,17 @@ data/clean/zameen_clean.csv
 ~$*
 __pycache__/
 
-# course paperwork and local-only files
-Lab 14 Manual.pdf
-Zameen Project Plan*.docx
+# local-only files
 *.docx
-Property.csv.zip
 dashboards/base.twb
 dashboards/~*.twbr
 docs/figures/
 docs/*.docx
 
-# Lab 14 report builders and old screenshots (kept locally, not part of the project)
-pipeline/make_report.py
-pipeline/make_figures.py
-docs/screenshots/dashboard_page_a_final.jpg
-docs/screenshots/dashboard_page_a_v*.jpg
 docs/screenshots/nust_seecs_header.png
-docs/screenshots/tableau_*
 
 # packaged workbook: rebuild with pipeline/package_twbx.py
 *.twbx
-pipeline/make_lab15.py
 pipeline/make_final_report.py
 pipeline/report_figures.py
 
