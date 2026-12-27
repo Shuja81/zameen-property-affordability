@@ -42,3 +42,5 @@ pipeline/make_architecture.py
 
 # presentation prep notes (kept locally)
 docs/DEFENCE_GUIDE.md
+data/clean/zameen_clean_python.csv
+docs/WORK_DIVISION.md

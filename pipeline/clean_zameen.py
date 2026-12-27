@@ -139,7 +139,7 @@ df["listing_count"] = 1
 # Tableau reads the CSV by column position, so CPI columns go last
 late = [c for c in ("cpi", "price_per_marla_real") if c in df.columns]
 df = df[[c for c in df.columns if c not in late] + late]
-df.drop(columns=["area", "description"]).to_csv(OUT / "zameen_clean.csv", index=False)
+df.drop(columns=["area", "description"]).to_csv(OUT / "zameen_clean_python.csv", index=False)  # cross-check only; the Prep flow writes zameen_clean.csv
 pd.DataFrame(log).to_csv(OUT / "cleaning_log.csv", index=False)
 sc = []
 for y, raw in raw_counts.items():

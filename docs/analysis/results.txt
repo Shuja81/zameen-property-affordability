@@ -33,67 +33,67 @@ year_month
 2022-01       82
 2022-02      119
 2022-03      395
-2022-04      895
-2022-05      741
+2022-04      897
+2022-05      742
 2022-06     1610
-2022-07     1849
-2022-08    11973
-2022-09     9298
+2022-07     1848
+2022-08    11967
+2022-09     9302
 
 == cheapest areas
-                                           median  size
-city    location                                       
-Lahore  Hamza Town                   1.550505e+06   100
-Karachi Bin Qasim Town               2.031250e+06   101
-Lahore  Ferozepur Road               2.211538e+06   155
-Karachi Gadap Town                   2.232992e+06   428
-        Korangi                      2.338542e+06   210
-Lahore  Eden                         2.500000e+06   141
-        Al Rehman Garden             2.500000e+06   290
-        Central Park Housing Scheme  2.550000e+06   266
-        Marghzar Officers Colony     2.600000e+06   115
-        GT Road                      2.612500e+06   342
+                                      median  size
+city      location                                
+Lahore    Hamza Town            1.550505e+06   100
+          Shahdara              1.620000e+06    69
+          Lahore Motorway City  1.750000e+06    87
+Karachi   Orangi Town           1.750000e+06    97
+Lahore    Chungi Amar Sadhu     1.846667e+06    50
+Karachi   Bin Qasim Town        2.031250e+06   101
+Islamabad Soan Garden           2.046429e+06    50
+Lahore    Bedian Road           2.160000e+06    90
+          Ferozepur Road        2.211538e+06   155
+Karachi   Gadap Town            2.232992e+06   428
 
 == dearest areas
-                                    median  size
-city    location                                
-Lahore  Model Town            3.658333e+06   232
-        DHA 11 Rahbar         3.800000e+06   363
-        DHA Defence           3.875000e+06  4913
-        Askari                3.970588e+06   316
-        Gulberg               4.000000e+06   201
-Karachi Gulistan-e-Jauhar     4.000000e+06   472
-        Federal B Area        4.166667e+06   184
-        Cantt                 4.233333e+06   137
-        Gulshan-e-Iqbal Town  4.572917e+06   346
-        DHA Defence           5.312500e+06   470
+                                      median  size
+city      location                                
+Islamabad DHA Defence           3.875000e+06    71
+Lahore    DHA Defence           3.875000e+06  4913
+          Askari                3.970588e+06   316
+Karachi   Gulistan-e-Jauhar     4.000000e+06   472
+Lahore    Gulberg               4.000000e+06   201
+Karachi   Federal B Area        4.166667e+06   184
+          Cantt                 4.233333e+06   137
+          Gulshan-e-Iqbal Town  4.572917e+06   346
+          DHA Defence           5.312500e+06   470
+          Jamshed Town          5.432692e+06    82
 
 == model comparison (R2 train, test)
             model  train  test
-        area only  0.755 0.757
-           + city  0.761 0.761
-           + year  0.792 0.794
-+ bedrooms, baths  0.810 0.812
+        area only  0.760 0.737
+           + city  0.766 0.741
+           + year  0.798 0.772
++ bedrooms, baths  0.815 0.791
 
 == final coefficients
-intercept             14.117
-log_area               0.989
+intercept             14.115
+log_area               0.993
 bedrooms               0.010
-baths                  0.093
-city=Islamabad        -0.001
-city=Karachi           0.206
-city=Peshawar          0.002
-snapshot_year=2022     0.350
+baths                  0.091
+city=Islamabad        -0.006
+city=Karachi           0.205
+city=Peshawar          0.010
+snapshot_year=2022     0.352
 
 == 2022 model with amenities
 train 0.874 test 0.874 n 22971
-intercept           14.5987
+intercept           14.5950
 log_area             1.0030
-bedrooms            -0.0398
-baths                0.1041
-nearby_schools       0.0051
-nearby_hospitals    -0.0036
+bedrooms            -0.0392
+baths                0.1042
+nearby_schools       0.0048
+nearby_hospitals    -0.0031
 nearby_parks         0.0023
-city=Islamabad       0.1072
-city=Karachi         0.0190
-city=Peshawar        0.0858
+city=Islamabad       0.1101
+city=Karachi         0.0205
+city=Peshawar        0.0652

@@ -2,7 +2,7 @@
 
 **Which Pakistani city is most affordable for a middle-class family, and how did that change between 2019 and 2022?**
 
-A data visualization project that takes two years of Zameen.com house listings, cleans them with a reproducible Python pipeline, adjusts for inflation, and presents the answers in a three-page Tableau dashboard.
+A data visualization project that takes two years of Zameen.com house listings, cleans them with a Tableau Prep flow, adjusts for inflation, and presents the answers in a three-page Tableau dashboard.
 
 ![System architecture](docs/architecture/system_architecture.png)
 
@@ -97,7 +97,7 @@ Pakistani house prices are quoted per property, in different units (marla, kanal
 
 ## Cleaning pipeline
 
-One script, `pipeline/clean_zameen.py`, logs the row count before and after every step to `data/clean/cleaning_log.csv`.
+The Tableau Prep flow `prep/zameen_cleaning.tfl` writes `data/clean/zameen_clean.csv`. `pipeline/clean_zameen.py` repeats the same steps as a cross-check and logs the row count of each step to `data/clean/cleaning_log.csv`.
 
 | Step | Rule | Rows after |
 |---|---|---:|
@@ -209,9 +209,11 @@ pip install openpyxl xlrd
 python pipeline/parse_cpi.py           # inflation index from the PBS workbook
 python pipeline/parse_hies.py          # typical household figures from the survey tables
 python pipeline/audit.py               # profiles the raw files
-python pipeline/clean_zameen.py        # builds data/clean/
+python pipeline/clean_zameen.py        # cross-check and cleaning log
+tableau-prep-cli.bat -t prep/zameen_cleaning.tfl   # builds data/clean/zameen_clean.csv
 python tests/test_data.py              # 8 data-quality checks
 python pipeline/analysis.py            # charts and price model
+python pipeline/eda_deep.py
 ```
 
 4. Open `dashboards/Zameen_Dashboard.twb` in Tableau. If it cannot find the data, point it at your copy of `data/clean/zameen_clean.csv`.

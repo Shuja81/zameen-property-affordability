@@ -75,5 +75,17 @@ claim("areas with 50+ sale ads in 2022", len(areas), 80, 0)
 claim("dearest area / cheapest area", areas["median"].max() / areas["median"].min(), 3.5, 0.05)
 claim("2022 ads between PKR 1.5M and 4M per marla, %", s22.price_per_marla.between(1.5e6, 4e6, inclusive="left").mean() * 100, 72, 1)
 
+# like for like and price to income (report section 7.6)
+k = sale.groupby(["city", "location", "size_band", "snapshot_year"]).price_per_marla_real.agg(["median", "size"]).unstack()
+k = k[(k["size"][2019] >= 20) & (k["size"][2022] >= 20)]
+ch = (k["median"][2022] / k["median"][2019] - 1) * 100
+claim("Karachi matched groups", len(ch.loc["Karachi"]), 47, 0)
+claim("Karachi matched groups that fell, %", (ch.loc["Karachi"] < 0).mean() * 100, 87, 1)
+claim("Karachi matched median change, %", ch.loc["Karachi"].median(), -14, 0.5)
+pay = pd.read_csv(ROOT / "data/external/household.csv").set_index(["city", "year"]).income
+mid = sale[sale.size_band == "5-10 marla"].groupby(["city", "snapshot_year"]).price.median()
+for c, y, v in [("Karachi", 2019, 32), ("Karachi", 2022, 39), ("Lahore", 2022, 24)]:
+    claim(f"{c} {y} years of income for 5-10 marla", mid[c, y] / (12 * pay[c, y]), v, 0.5)
+
 print(f"\n{len(failed)} claim(s) did not match" if failed else "\nAll claims match the data")
 raise SystemExit(1 if failed else 0)

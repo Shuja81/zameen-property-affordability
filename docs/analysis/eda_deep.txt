@@ -1,0 +1,26 @@
+== real change % with 95% bootstrap interval
+           change   low  high
+city                         
+Islamabad    -0.7  -7.2   6.2
+Karachi     -12.7 -14.2 -11.4
+Lahore        0.0  -0.9   0.5
+
+== like for like, 20+ ads each year
+           groups  median  share_fell
+city                                 
+Islamabad       4    13.2         0.0
+Karachi        47   -14.3        87.2
+Lahore        125    -1.8        59.2
+all: 176 groups, median -4.0%, 65% fell
+
+== Bahria Town share of Karachi 5-10 marla ads (%)
+snapshot_year
+2019    51.0
+2022    20.0
+
+== years of typical household income to buy a 5-10 marla house
+           2019  2022 all ads  2022 same areas  areas
+city                                                 
+Islamabad  27.4          32.6              NaN      2
+Karachi    32.2          38.9             29.3     11
+Lahore     24.4          24.2             25.1     45

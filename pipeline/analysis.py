@@ -82,13 +82,13 @@ ax.set_xticks(range(len(mm)), mm.index, rotation=90, fontsize=8); ax.legend(fram
 ax.set_title("Median price per marla by month (months with 100+ listings)"); ax.set_ylabel("PKR million")
 save("05_monthly_median.png")
 
-# 6 societies/locations: cheapest and dearest (2022, 100+ listings)
+# 6 societies/locations: cheapest and dearest (2022, 50+ listings)
 loc = s[s.snapshot_year == 2022].groupby(["city", "location"]).price_per_marla.agg(["median", "size"])
-loc = loc[loc["size"] >= 100].sort_values("median")
+loc = loc[loc["size"] >= 50].sort_values("median")
 pick = pd.concat([loc.head(10), loc.tail(10)])
 fig, ax = plt.subplots(figsize=(8.5, 6.5))
 ax.barh([f"{l}, {c}"[:45] for c, l in pick.index], pick["median"] / 1e6, color=[LIGHT] * len(loc.head(10)) + [NAVY] * len(loc.tail(10)))
-ax.set_title("10 cheapest and 10 dearest areas, 2022 (100+ listings)"); ax.set_xlabel("PKR million per marla")
+ax.set_title("10 cheapest and 10 dearest areas, 2022 (50+ listings)"); ax.set_xlabel("PKR million per marla")
 save("06_locations.png")
 log("cheapest areas", loc.head(10).to_string()); log("dearest areas", loc.tail(10).to_string())
 

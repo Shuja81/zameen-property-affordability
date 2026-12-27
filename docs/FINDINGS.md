@@ -43,6 +43,12 @@ A separate 2022 model with nearby amenities reaches 0.874 on 22,971 listings.
 
 **How far to trust it.** Train and test scores are close, so it is not overfitting. It describes asking prices, not sale prices, and it shows association, not cause. We do not forecast: there are only two snapshots with a two-year gap.
 
+## Testing the findings (`pipeline/eda_deep.py`)
+
+14. A 5-10 marla house costs 24 (Lahore) to 39 (Karachi) years of typical urban household income in 2022.
+15. Karachi's rise from 32 to 39 years comes from a different mix of areas. In the same areas it is about 29.
+16. Karachi's real fall holds up: 95% interval 11% to 14%, and 87% of matched area and size groups fell. Islamabad's change is too uncertain to call.
+
 ## Raw-data audit
 
 See `data/clean/audit_checks.csv` and `analysis/audit_missing.png`. Highlights: the numeric and text prices agree on all 29,078 rows of 2022; the `amenities` column holds price text on every row and was dropped; 1,543 houses say 0 bedrooms, meaning not stated.
