@@ -43,7 +43,7 @@ Semester project for CS 366 Data Visualization (Section A, Fall 2026), NUST Scho
 |---|---|
 | Tableau workbook | [dashboards/Zameen_Dashboard.twb](dashboards/Zameen_Dashboard.twb) |
 | Tableau Prep flow | [prep/zameen_cleaning.tfl](prep/zameen_cleaning.tfl) |
-| Presentation slides | [docs/Zameen_Presentation.pptx](docs/Zameen_Presentation.pptx) |
+| Presentation slides | [docs/Zameen_Presentation_PPT.pptx](docs/Zameen_Presentation_PPT.pptx) |
 | Insights and price model | [docs/FINDINGS.md](docs/FINDINGS.md) |
 | Detailed report | Submitted separately |
 
