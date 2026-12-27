@@ -966,7 +966,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{46D8626A-A995-4C94-827A-20E9475480C5}' />
+      <simple-id uuid='{A0B847AA-E48F-4D48-A51E-EC846AB5B9DC}' />
     </worksheet>
     <worksheet name='KPI Listings'>
       <layout-options>
@@ -1028,7 +1028,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{D66A0445-86E9-4489-8061-03EAFDA0C1EE}' />
+      <simple-id uuid='{1E06193C-326B-441B-B17E-BBA726C8E0FB}' />
     </worksheet>
     <worksheet name='KPI Change'>
       <layout-options>
@@ -1089,7 +1089,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{94DB5173-6F76-4EF9-8B6A-653734EC4813}' />
+      <simple-id uuid='{C2049DC2-8CF7-43D1-B2E1-899026FD05C6}' />
     </worksheet>
     <worksheet name='KPI Budget'>
       <layout-options>
@@ -1161,7 +1161,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{E7A70AA2-B5AB-4FA5-8DE6-937EF12E3944}' />
+      <simple-id uuid='{628B700A-C4A0-45F3-A09F-F139CFED1CC9}' />
     </worksheet>
     <worksheet name='Map'>
       <layout-options>
@@ -1255,7 +1255,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:latitude:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[avg:longitude:qk]</cols>
       </table>
-      <simple-id uuid='{D83B10A3-BDDA-4634-A4A8-B6DB7B25694D}' />
+      <simple-id uuid='{47D2C4FB-FE64-4962-AAF3-A43786B8AE9F}' />
     </worksheet>
     <worksheet name='Bar City'>
       <layout-options>
@@ -1350,7 +1350,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{C28937C7-76A4-48FF-9320-8B1F01B8D6A5}' />
+      <simple-id uuid='{D8984269-1570-4660-AC03-87CAFA89160C}' />
     </worksheet>
     <worksheet name='Histogram'>
       <layout-options>
@@ -1422,7 +1422,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[sum:listing_count:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Bin:ok]</cols>
       </table>
-      <simple-id uuid='{CABDADA7-BAE5-4116-9C3C-0403B03B3A83}' />
+      <simple-id uuid='{A10ED5E4-73DD-4BDB-9FBD-9608EE83E2EC}' />
     </worksheet>
     <worksheet name='KPI Real'>
       <layout-options>
@@ -1486,7 +1486,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{8C04D82C-EAC9-421F-BAAC-AC3C9922251A}' />
+      <simple-id uuid='{1C44E4F1-E7C8-47AD-AB9A-BAED7AA36AF9}' />
     </worksheet>
     <worksheet name='Scatter'>
       <layout-options>
@@ -1573,7 +1573,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_SizeStep:nk]</cols>
       </table>
-      <simple-id uuid='{5BA5F07C-286D-429B-AC1D-0578F27D0217}' />
+      <simple-id uuid='{31463642-E56C-4502-9EDE-DB40C48C51BC}' />
     </worksheet>
     <worksheet name='By Size'>
       <layout-options>
@@ -1643,7 +1643,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Size:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{F15C3CCB-FB72-4C47-9536-E5FD28E6E664}' />
+      <simple-id uuid='{650A6EB2-C57B-4364-8BD8-4AC8878C6E49}' />
     </worksheet>
     <worksheet name='Amenities'>
       <layout-options>
@@ -1714,7 +1714,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_Schools:nk]</cols>
       </table>
-      <simple-id uuid='{AFD9524F-E393-4EE5-85FF-6A01D7F4683C}' />
+      <simple-id uuid='{4830AFC4-213B-4AB6-8B0E-4F46677F6E58}' />
     </worksheet>
     <worksheet name='Agencies'>
       <layout-options>
@@ -1788,7 +1788,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:agency:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Premium:qk]</cols>
       </table>
-      <simple-id uuid='{27DF11CA-E77C-4247-9DF5-20CB14DF1CA8}' />
+      <simple-id uuid='{17328268-F57E-4857-B550-E9621AFB5A4F}' />
     </worksheet>
     <worksheet name='Real vs Nominal'>
       <layout-options>
@@ -1870,7 +1870,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{3F1526D4-07D9-4A89-AFDF-4D37C44BFB11}' />
+      <simple-id uuid='{620F53A6-B01B-4BAC-8BF6-0866BDFD7F26}' />
     </worksheet>
     <worksheet name='Rent Yield'>
       <layout-options>
@@ -1943,7 +1943,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Yield:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{78D26A24-0F62-49B5-BEC7-A1CEFCF6EF22}' />
+      <simple-id uuid='{0413919D-9A21-41BB-871A-ACB78D677E23}' />
     </worksheet>
     <worksheet name='Affordability'>
       <layout-options>
@@ -2057,7 +2057,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_RentShare:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{FCD70471-A7D7-4356-A1BA-B7D1BBBFFF9D}' />
+      <simple-id uuid='{A6DFEBDC-25CC-4B47-A6B4-BB865CD22FB8}' />
     </worksheet>
     <worksheet name='Typical Budget'>
       <layout-options>
@@ -2177,7 +2177,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_TypShare:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:snapshot_year:ok])</cols>
       </table>
-      <simple-id uuid='{9EFFC418-A9D6-4E8B-8FBC-33649880B818}' />
+      <simple-id uuid='{B2423A56-40BE-42BE-8F88-CE22ED2F8B49}' />
     </worksheet>
     <worksheet name='Home Finder'>
       <layout-options>
@@ -2316,7 +2316,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:location:nk])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_IncomeNeeded:qk]</cols>
       </table>
-      <simple-id uuid='{191EAA84-A280-45BF-9200-90024DD591E7}' />
+      <simple-id uuid='{CDB8B3E5-2E9E-409D-978D-105BA91A8675}' />
     </worksheet>
     <worksheet name='Rent or Buy'>
       <layout-options>
@@ -2409,7 +2409,7 @@
         <rows>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] / [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[:Measure Names])</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[Multiple Values]</cols>
       </table>
-      <simple-id uuid='{51A76C0F-05DD-4090-81EF-ED6CDD64EF14}' />
+      <simple-id uuid='{34B26401-5D13-4286-8C9A-E8DD587E2B5A}' />
     </worksheet>
     <worksheet name='Deposit Years'>
       <layout-options>
@@ -2503,7 +2503,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[usr:Calc_Years:qk]</cols>
       </table>
-      <simple-id uuid='{4F0BDE79-4687-4061-93A8-95EA43D8372F}' />
+      <simple-id uuid='{A4A4581B-8C67-479B-B3B0-0AE39B75F494}' />
     </worksheet>
     <worksheet name='Same Size'>
       <layout-options>
@@ -2586,7 +2586,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</cols>
       </table>
-      <simple-id uuid='{29B91A11-0817-4DDE-9F97-145D665805E8}' />
+      <simple-id uuid='{E1280316-B587-4E27-BA5B-395EA30E6E1E}' />
     </worksheet>
     <worksheet name='New Premium'>
       <layout-options>
@@ -2669,7 +2669,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</rows>
         <cols>([federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk] * [federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:kw_brand_new:nk])</cols>
       </table>
-      <simple-id uuid='{F6DACA44-8899-478F-B76D-81CBEBE38DBB}' />
+      <simple-id uuid='{D1B35948-880C-4E6D-A495-BE4B8529FF15}' />
     </worksheet>
     <worksheet name='Area Ranking'>
       <layout-options>
@@ -2763,7 +2763,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:Calc_AreaName:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{1264E604-5505-4853-B344-A71080B6DA66}' />
+      <simple-id uuid='{0BC31526-681B-4814-8D28-EF2CE06E7403}' />
     </worksheet>
     <worksheet name='City to Area'>
       <layout-options>
@@ -2831,7 +2831,7 @@
         <rows>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[none:city:nk]</rows>
         <cols>[federated.1lsoc8j0ble4gd1b4lydj0tk3a76].[med:price_per_marla:qk]</cols>
       </table>
-      <simple-id uuid='{F0F65F50-8896-4475-8889-7C9AEAE4F64E}' />
+      <simple-id uuid='{14CECE12-BDD1-41EE-845B-56CC30F6B697}' />
     </worksheet>
     <worksheet name='Food Trend'>
       <layout-options>
@@ -2880,7 +2880,7 @@
         <rows>[federated.foodbasket0001].[sum:basket_pkr:qk]</rows>
         <cols>[federated.foodbasket0001].[none:Calc_Date:qk]</cols>
       </table>
-      <simple-id uuid='{40A13253-A7A2-4180-B7FC-95A7CFC03414}' />
+      <simple-id uuid='{ED0D534B-86F0-49C5-851E-22FD4003309E}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -2977,7 +2977,7 @@
         </zone>
         <zone h='3000' id='71' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='73' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='73' type-v2='text' w='100000' x='0' y='0' fixed-size='80' is-fixed='true'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Can our family afford a home here?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Set your income, savings and loan rate. 5-10 marla houses, 2022 asking prices, 20-year loan, areas with 30+ listings</run>
@@ -3066,7 +3066,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{D89DFC69-17B5-46ED-BD62-CF0FD6ED7B0D}' />
+      <simple-id uuid='{5036C42C-F736-4554-8830-C33D261BC9BB}' />
     </dashboard>
     <dashboard name='Page A - Market Overview'>
       <style />
@@ -3161,7 +3161,7 @@
         </zone>
         <zone h='3000' id='23' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='25' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='25' type-v2='text' w='100000' x='0' y='0' fixed-size='80' is-fixed='true'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Pakistan Property Market: what does a marla cost?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Houses for sale  |  Zameen.com 2019 vs 2022  |  PKR per marla (225 sq ft)  |  outliers removed</run>
@@ -3301,7 +3301,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{D4BE8363-3EB4-49BF-9ED3-FDAEB918E8DA}' />
+      <simple-id uuid='{BD21FD0B-2CF4-49C2-A858-A996D06484FE}' />
     </dashboard>
     <dashboard name='Page B - What Drives Price'>
       <style />
@@ -3396,7 +3396,7 @@
         </zone>
         <zone h='3000' id='37' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='39' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='39' type-v2='text' w='100000' x='0' y='0' fixed-size='80' is-fixed='true'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>What drives the price?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Size, location, nearby schools and who is selling</run>
@@ -3477,7 +3477,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{964C054F-62DA-47A7-9190-BCE238EDAE5E}' />
+      <simple-id uuid='{615BA477-D3FE-408B-9AB7-2380FF927CDD}' />
     </dashboard>
     <dashboard name='Page C - Affordability'>
       <style />
@@ -3573,7 +3573,7 @@
         </zone>
         <zone h='3000' id='52' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='54' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='54' type-v2='text' w='100000' x='0' y='0' fixed-size='80' is-fixed='true'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Where can a middle-class family afford to live?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Typical household budget, inflation-adjusted prices, rent against price, and rent plus food against your own income</run>
@@ -3684,7 +3684,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{6F2C6DD7-DD1B-4691-9DEB-345B543454E0}' />
+      <simple-id uuid='{469C28DC-1D7F-4BC8-9980-0A460CB3719A}' />
     </dashboard>
     <dashboard name='Page D - Areas and Condition'>
       <style />
@@ -3779,7 +3779,7 @@
         </zone>
         <zone h='3000' id='87' type-v2='empty' w='1000' x='99000' y='0' />
         </zone>
-        <zone h='11000' id='89' type-v2='text' w='100000' x='0' y='0'>
+        <zone h='11000' id='89' type-v2='text' w='100000' x='0' y='0' fixed-size='80' is-fixed='true'>
           <formatted-text>
             <run bold='true' fontcolor='#FFFFFF' fontsize='20'>Does the area matter more than the city?&#10;</run>
             <run fontcolor='#A5B4FC' fontsize='10'>Same-size comparison, the premium for new houses, and every area with 50+ sale listings in 2022</run>
@@ -3859,7 +3859,7 @@
           </zones>
         </devicelayout>
       </devicelayouts>
-      <simple-id uuid='{90E42924-00A7-4895-9A0E-069CF6B938AD}' />
+      <simple-id uuid='{512DBED7-C6A9-4593-AA14-B80CCA60D1C3}' />
     </dashboard>
   </dashboards>
   <windows saved-dpi-scale-factor='1.25' source-height='37'>
