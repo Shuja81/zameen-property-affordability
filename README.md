@@ -64,7 +64,7 @@ Median asking price per marla, houses for sale, outliers excluded:
 - **Rent plus food:** on PKR 150,000 a month this takes 43% of income in Karachi, 48% in Lahore and 52% in Islamabad. Of these three, Karachi is the cheapest for a renting family.
 - **Typical household:** a listed home under 5 marla plus food, utilities, school and health takes 87% of a typical urban income in Karachi, 91% in Lahore and 145% in Islamabad.
 - **Location:** among areas with 50 or more sale listings, the dearest costs 3.5 times as much per marla as the cheapest.
-- **Size:** area alone explains 76% of the variation in price.
+- **Size:** area alone explains 74% of the variation in price.
 
 ## How far the findings can be trusted
 

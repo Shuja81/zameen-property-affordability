@@ -9,7 +9,7 @@ All figures are median asking prices for houses, outliers excluded. Each insight
 | 3 | Anomaly | Karachi fell in real terms under both inflation methods (-11% to -13%) | `analysis/12_cpi_sensitivity.png` | Slower nominal growth (25.9%) than other cities | Karachi buyers lost less ground than Lahore or Islamabad buyers |
 | 4 | Pattern | Lahore has the lowest 2022 price per marla of the three large samples (3.25M) | `analysis/02_box_city_year.png` | Large supply: most listings are Lahore | Best starting point for a budget buyer |
 | 5 | Pattern | Rent for a 5-10 marla house is lowest in Karachi (PKR 50k a month) | `analysis/11_rent_income.png` | Small rental sample (83) | Treat as indicative |
-| 6 | Relationship | Area alone explains 76% of price variation; city, year and rooms raise it to 81% | `analysis/07_model_r2.png` | Land is the main cost | Size budget first, then location |
+| 6 | Relationship | Area alone explains 74% of price variation; city, year and rooms raise it to 79% | `analysis/07_model_r2.png` | Land is the main cost | Size budget first, then location |
 | 7 | Relationship | For the same size (5-10 marla, 2022) the cities are close: Karachi 3.39M against Lahore 3.30M, about 3% apart. A model on both years pools in a 2019 gap and shows 23%, so the gap has closed | Dashboard Page D: Same Size; `analysis/results.txt` | Karachi grew slower (25.9%) than Lahore (51.9%) | Compare cities at the same size, and do not use pooled estimates for 2022 |
 | 8 | Relationship | Each extra bathroom goes with about 10% higher price. Houses with 10+ schools nearby list about 13% higher per marla than houses with none (3.59M against 3.17M), but with size and rooms held fixed each school adds only about 0.5% | `analysis/results.txt` | Baths signal newer, larger builds | Amenities matter far less than size |
 | 9 | Anomaly | Price is extremely skewed (skew 5.8; log price -0.1) | `analysis/01_price_distribution.png` | A few very expensive houses | Use medians and log scale, never means |
@@ -34,10 +34,10 @@ Ordinary least squares on log price, 80/20 random train and test split (seed 42)
 
 | Model | Test R-squared |
 |---|---:|
-| Area only | 0.757 |
-| + city | 0.761 |
-| + year | 0.794 |
-| + bedrooms and baths | 0.812 |
+| Area only | 0.737 |
+| + city | 0.741 |
+| + year | 0.772 |
+| + bedrooms and baths | 0.791 |
 
 A separate 2022 model with nearby amenities reaches 0.874 on 22,971 listings.
 

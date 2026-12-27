@@ -54,8 +54,8 @@ slide("Cleaned in Tableau Prep", ["125,040 rows merged, 104,538 kept", "Outliers
             "Challenge: listing IDs repeat between years, so the join uses ID and year.")
 slide("Prices rose, but not after inflation", ["+43.8% in rupees", "-4.7% after inflation"], S / "dashboard_page_a.png",
       notes="Click a city on the map to filter the page. We use medians because prices are very skewed.")
-slide("What drives price", ["Size alone explains 76%", "Schools add little once size is fixed"], S / "page_b.png",
-      notes="Regression on log price, tested on unseen listings: 76% with area alone, 81% with city, year and rooms.")
+slide("What drives price", ["Size alone explains 74%", "Schools add little once size is fixed"], S / "page_b.png",
+      notes="Regression on log price, tested on unseen listings: 74% with area alone, 79% with city, year and rooms.")
 slide("The area matters most", ["Dearest area is 3.5 times the cheapest", "Same size: big cities within 3%"], S / "page_d.png",
       notes="2022 listings, areas with 50 or more adverts. Brand-new adverts ask 13% to 31% more.")
 slide("Is the Karachi fall real?", ["11% to 14% lower after inflation", "87% of matched groups fell"], A / "14_like_for_like.png",
